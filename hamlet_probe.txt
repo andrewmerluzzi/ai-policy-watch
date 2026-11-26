@@ -1,0 +1,16 @@
+== /v1/locations
+ {
+ "data": [
+  {
+   "uuid": "str: fcea49eb-3917-45a3-806e-b3e3b16d29fc",
+   "type": "str: COUNTY",
+   "name": "str: Louisa",
+   "state_name": "str: Virginia",
+   "state_abbreviation": "str: VA",
+   "county_names": [],
+   "created_at": "str: 2026-06-11T22:08:57.758Z",
+   "updated_at": "str: 2026-06-11T22:08:57.758Z"
+  }
+ ],
+ "next_cursor": "str: eyJ1IjoiMjAyNi0wOS0yOCAxODozMzoyOS42NDQ0MSIsImkiOjU0Mzc3fQ"
+}

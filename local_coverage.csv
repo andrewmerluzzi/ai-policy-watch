@@ -1,0 +1,503 @@
+state,name,kind,census_geoid,legistar_client,hamlet
+MD,Aberdeen,city,2400125,,
+MD,Accident,town,2400225,,
+MD,Allegany,county,24001,,
+MD,Annapolis,city,2401600,annapolismd,yes
+MD,Anne Arundel,county,24003,,
+MD,Baltimore,city,24510,baltimore,yes
+MD,Baltimore,county,24005,,
+MD,Barclay,town,2404250,,
+MD,Barnesville,town,2404475,,
+MD,Barton,town,2404625,,
+MD,Bel Air,town,2405550,,yes
+MD,Berlin,town,2406800,,
+MD,Berwyn Heights,town,2406925,,
+MD,Betterton,town,2407200,,
+MD,Bladensburg,town,2407850,,
+MD,Boonsboro,town,2408625,,
+MD,Bowie,city,2408775,,yes
+MD,Brentwood,town,2409500,,yes
+MD,Brookeville,town,2410225,,
+MD,Brookview,town,2410575,,
+MD,Brunswick,city,2410900,,yes
+MD,Burkittsville,town,2411400,,
+MD,Calvert,county,24009,,yes
+MD,Cambridge,city,2412400,,
+MD,Capitol Heights,town,2413000,,yes
+MD,Caroline,county,24011,,yes
+MD,Carroll,county,24013,,yes
+MD,Cecil,county,24015,,
+MD,Cecilton,town,2414325,,
+MD,Centreville,town,2414950,,
+MD,Charles,county,24017,,yes
+MD,Charlestown,town,2415400,,
+MD,Chesapeake Beach,town,2415925,,yes
+MD,Chesapeake City,town,2415950,,
+MD,Chestertown,town,2416225,,
+MD,Cheverly,town,2416550,,
+MD,Chevy Chase,town,2416620,,
+MD,Chevy Chase Section Five,village,2416720,,
+MD,Chevy Chase Section Three,village,2416730,,
+MD,Chevy Chase View,town,2416775,,yes
+MD,Chevy Chase Village,town,2416787,,yes
+MD,Church Creek,town,2417050,,
+MD,Church Hill,town,2417100,,
+MD,Clear Spring,town,2417600,,
+MD,College Park,city,2418750,,
+MD,Colmar Manor,town,2418850,,
+MD,Cottage City,town,2420050,,
+MD,Crisfield,city,2420775,,
+MD,Cumberland,city,2421325,,
+MD,Deer Park,town,2422275,,
+MD,Delmar,town,2422600,,
+MD,Denton,town,2422725,,
+MD,District Heights,city,2423025,,
+MD,Dorchester,county,24019,,
+MD,Eagle Harbor,town,2424200,,
+MD,East New Market,town,2424450,,
+MD,Easton,town,2424475,,
+MD,Edmonston,town,2425425,,
+MD,Eldorado,town,2425600,,
+MD,Elkton,town,2425800,,
+MD,Emmitsburg,town,2426200,,
+MD,Fairmount Heights,town,2427400,,yes
+MD,Federalsburg,town,2427900,,
+MD,Forest Heights,town,2428725,,yes
+MD,Frederick,city,2430325,,
+MD,Frederick,county,24021,,yes
+MD,Friendsville,town,2430850,,
+MD,Frostburg,city,2430900,,
+MD,Fruitland,city,2430950,,
+MD,Funkstown,town,2431100,,
+MD,Gaithersburg,city,2431175,,
+MD,Galena,town,2431225,,
+MD,Galestown,town,2431250,,
+MD,Garrett,county,24023,,
+MD,Garrett Park,town,2431525,,
+MD,Glen Echo,town,2432900,,
+MD,Glenarden,city,2432500,,
+MD,Goldsboro,town,2433950,,
+MD,Grantsville,town,2434525,,
+MD,Greenbelt,city,2434775,,
+MD,Greensboro,town,2435200,,
+MD,Hagerstown,city,2436075,,
+MD,Hampstead,town,2436500,,yes
+MD,Hancock,town,2436600,,
+MD,Harford,county,24025,,yes
+MD,Havre de Grace,city,2437600,,
+MD,Hebron,town,2437875,,
+MD,Henderson,town,2437925,,
+MD,Highland Beach,town,2438500,,
+MD,Hillsboro,town,2439175,,
+MD,Howard,county,24027,,yes
+MD,Hurlock,town,2441125,,
+MD,Hyattsville,city,2441250,,yes
+MD,Indian Head,town,2441500,,
+MD,Keedysville,town,2443100,,
+MD,Kensington,town,2443500,,
+MD,Kent,county,24029,,
+MD,Kitzmiller,town,2444450,,
+MD,La Plata,town,2445750,,
+MD,Landover Hills,town,2445400,,
+MD,Laurel,city,2445900,,
+MD,Laytonsville,town,2446250,,
+MD,Leonardtown,town,2446475,,
+MD,Loch Lynn Heights,town,2447525,,
+MD,Lonaconing,town,2447875,,
+MD,Luke,town,2448775,,
+MD,Manchester,town,2449950,,yes
+MD,Mardela Springs,town,2450525,,
+MD,Martin's Additions,village,2450965,,
+MD,Marydel,town,2451025,,
+MD,Middletown,town,2452425,,
+MD,Midland,town,2452475,,
+MD,Millington,town,2452825,,
+MD,Montgomery,county,24031,,yes
+MD,Morningside,town,2453625,,
+MD,Mount Airy,town,2453875,,yes
+MD,Mount Rainier,city,2454275,,
+MD,Mountain Lake Park,town,2453800,,
+MD,Myersville,town,2454875,,
+MD,New Carrollton,city,2455400,,
+MD,New Market,town,2455650,,
+MD,New Windsor,town,2455925,,yes
+MD,North Beach,town,2456300,,
+MD,North Brentwood,town,2456375,,
+MD,North Chevy Chase,village,2456400,,
+MD,North East,town,2456450,,
+MD,Oakland,town,2457650,,
+MD,Ocean City,town,2458225,,
+MD,Oxford,town,2459450,,
+MD,Perryville,town,2461150,,
+MD,Pittsville,town,2462025,,
+MD,Pocomoke City,city,2462475,,
+MD,Poolesville,town,2462850,,yes
+MD,Port Deposit,town,2463075,,
+MD,Port Tobacco Village,town,2463225,,
+MD,Preston,town,2463825,,
+MD,Prince George's,county,24033,princegeorgescountymd,yes
+MD,Princess Anne,town,2464000,,
+MD,Queen Anne,town,2464500,,
+MD,Queen Anne's,county,24035,,yes
+MD,Queenstown,town,2464600,,
+MD,Ridgely,town,2466000,,
+MD,Rising Sun,town,2466275,,yes
+MD,Riverdale Park,town,2466635,,
+MD,Rock Hall,town,2467400,,
+MD,Rockville,city,2467675,rockvillemd,yes
+MD,Rosemont,village,2468600,,
+MD,Salisbury,city,2469925,,yes
+MD,Seat Pleasant,city,2470850,,yes
+MD,Secretary,town,2470900,,
+MD,Sharpsburg,town,2471600,,
+MD,Sharptown,town,2471650,,
+MD,Smithsburg,town,2472900,,
+MD,Snow Hill,town,2473075,,
+MD,Somerset,county,24039,,
+MD,Somerset,town,2473350,,
+MD,St. Mary's,county,24037,,
+MD,St. Michaels,town,2469825,,
+MD,Sudlersville,town,2475650,,
+MD,Sykesville,town,2476550,,yes
+MD,Takoma Park,city,2476650,,yes
+MD,Talbot,county,24041,,yes
+MD,Taneytown,city,2476725,,yes
+MD,Templeville,town,2477200,,
+MD,Thurmont,town,2477825,,yes
+MD,Trappe,town,2478575,,
+MD,Union Bridge,town,2479350,,
+MD,University Park,town,2479675,,
+MD,Upper Marlboro,town,2479875,,
+MD,Vienna,town,2480600,,
+MD,Walkersville,town,2481275,,
+MD,Washington,county,24043,,
+MD,Washington Grove,town,2481675,,
+MD,Westernport,town,2482750,,
+MD,Westminster,city,2483100,,yes
+MD,Wicomico,county,24045,,
+MD,Willards,town,2484950,,
+MD,Williamsport,town,2485100,,
+MD,Woodsboro,town,2486750,,
+MD,Worcester,county,24047,,
+VA,Abingdon,town,5100148,,yes
+VA,Accomac,town,5100180,,
+VA,Accomack,county,51001,,
+VA,Albemarle,county,51003,albemarle,yes
+VA,Alberta,town,5100724,,
+VA,Alexandria,city,51510,alexandria,yes
+VA,Alleghany,county,51005,,
+VA,Altavista,town,5101528,,
+VA,Amelia,county,51007,,
+VA,Amherst,county,51009,,
+VA,Amherst,town,5101672,,
+VA,Appalachia,town,5102040,,
+VA,Appomattox,county,51011,,
+VA,Appomattox,town,5102072,,
+VA,Arlington,county,51013,,yes
+VA,Ashland,town,5103368,,yes
+VA,Augusta,county,51015,,
+VA,Bath,county,51017,,
+VA,Bedford,county,51019,,
+VA,Bedford,town,5105544,,yes
+VA,Belle Haven,town,5105912,,
+VA,Berryville,town,5106968,,
+VA,Big Stone Gap,town,5107480,,
+VA,Blacksburg,town,5107784,,
+VA,Blackstone,town,5107832,,
+VA,Bland,county,51021,,
+VA,Bloxom,town,5108120,,
+VA,Bluefield,town,5108152,,
+VA,Boones Mill,town,5108584,,
+VA,Botetourt,county,51023,,yes
+VA,Bowling Green,town,5108888,,yes
+VA,Boyce,town,5108984,,
+VA,Boydton,town,5109016,,
+VA,Boykins,town,5109032,,
+VA,Branchville,town,5109208,,
+VA,Bridgewater,town,5109656,,
+VA,Bristol,city,51520,,yes
+VA,Broadway,town,5110040,,
+VA,Brodnax,town,5110072,,
+VA,Brookneal,town,5110296,,
+VA,Brunswick,county,51025,,
+VA,Buchanan,county,51027,,
+VA,Buchanan,town,5110744,,
+VA,Buckingham,county,51029,,
+VA,Buena Vista,city,51530,,
+VA,Burkeville,town,5111560,,
+VA,Campbell,county,51031,,
+VA,Cape Charles,town,5112808,,
+VA,Capron,town,5112904,,
+VA,Caroline,county,51033,,
+VA,Carroll,county,51035,,yes
+VA,Cedar Bluff,town,5113784,,
+VA,Charles City,county,51036,,
+VA,Charlotte,county,51037,,
+VA,Charlotte Court House,town,5114952,,
+VA,Charlottesville,city,51540,,
+VA,Chase City,town,5114984,,
+VA,Chatham,town,5115000,,
+VA,Cheriton,town,5115112,,
+VA,Chesapeake,city,51550,,yes
+VA,Chesterfield,county,51041,,
+VA,Chilhowie,town,5116480,,
+VA,Chincoteague,town,5116512,,
+VA,Christiansburg,town,5116608,,
+VA,Claremont,town,5116880,,
+VA,Clarke,county,51043,,
+VA,Clarksville,town,5116992,,
+VA,Cleveland,town,5117296,,
+VA,Clifton,town,5117376,,
+VA,Clifton Forge,town,5117440,,
+VA,Clinchco,town,5117504,,
+VA,Clinchport,town,5117536,,
+VA,Clintwood,town,5117552,,
+VA,Coeburn,town,5117952,,
+VA,Colonial Beach,town,5118400,,yes
+VA,Colonial Heights,city,51570,,yes
+VA,Courtland,town,5119600,,
+VA,Covington,city,51580,,
+VA,Craig,county,51045,,
+VA,Craigsville,town,5119904,,
+VA,Crewe,town,5120160,,
+VA,Culpeper,county,51047,,
+VA,Culpeper,town,5120752,,
+VA,Cumberland,county,51049,,
+VA,Damascus,town,5121184,,
+VA,Danville,city,51590,,
+VA,Dayton,town,5121648,,
+VA,Dendron,town,5122160,,
+VA,Dickenson,county,51051,,
+VA,Dillwyn,town,5122560,,
+VA,Dinwiddie,county,51053,,
+VA,Drakes Branch,town,5123376,,
+VA,Dublin,town,5123648,,
+VA,Duffield,town,5123680,,
+VA,Dumfries,town,5123760,,yes
+VA,Dungannon,town,5123952,,
+VA,Eastville,town,5124752,,
+VA,Edinburg,town,5125008,,
+VA,Elkton,town,5125408,,
+VA,Emporia,city,51595,,
+VA,Essex,county,51057,,
+VA,Exmore,town,5126416,,
+VA,Fairfax,city,51600,,yes
+VA,Fairfax,county,51059,,
+VA,Falls Church,city,51610,,yes
+VA,Farmville,town,5127440,,yes
+VA,Fauquier,county,51061,,yes
+VA,Fincastle,town,5127824,,
+VA,Floyd,county,51063,,
+VA,Floyd,town,5128544,,
+VA,Fluvanna,county,51065,,
+VA,Franklin,city,51620,,yes
+VA,Franklin,county,51067,,yes
+VA,Frederick,county,51069,,yes
+VA,Fredericksburg,city,51630,,yes
+VA,Fries,town,5129920,,
+VA,Front Royal,town,5129968,,
+VA,Galax,city,51640,,
+VA,Gate City,town,5130496,,
+VA,Giles,county,51071,,
+VA,Glade Spring,town,5131056,,
+VA,Glasgow,town,5131136,,
+VA,Glen Lyn,town,5131376,,
+VA,Gloucester,county,51073,,
+VA,Goochland,county,51075,,yes
+VA,Gordonsville,town,5131936,,
+VA,Goshen,town,5131968,,
+VA,Grayson,county,51077,,yes
+VA,Greene,county,51079,,yes
+VA,Greensville,county,51081,,
+VA,Gretna,town,5133232,,
+VA,Grottoes,town,5133488,,
+VA,Grundy,town,5133648,,
+VA,Halifax,county,51083,,yes
+VA,Halifax,town,5134064,,
+VA,Hallwood,town,5134176,,
+VA,Hamilton,town,5134240,,
+VA,Hampton,city,51650,hampton,yes
+VA,Hanover,county,51085,,
+VA,Harrisonburg,city,51660,harrisonburg-va,yes
+VA,Haymarket,town,5135976,,
+VA,Haysi,town,5136008,,
+VA,Henrico,county,51087,,yes
+VA,Henry,county,51089,,yes
+VA,Herndon,town,5136648,,
+VA,Highland,county,51091,,
+VA,Hillsboro,town,5137288,,
+VA,Hillsville,town,5137336,,
+VA,Honaker,town,5138280,,
+VA,Hopewell,city,51670,,yes
+VA,Hurt,town,5139224,,
+VA,Independence,town,5139528,,
+VA,Iron Gate,town,5140024,,
+VA,Irvington,town,5140088,,
+VA,Isle of Wight,county,51093,,
+VA,Ivor,town,5140232,,
+VA,James City,county,51095,,
+VA,Jarratt,town,5140536,,
+VA,Jonesville,town,5141272,,
+VA,Keller,town,5141656,,
+VA,Kenbridge,town,5141832,,
+VA,Keysville,town,5142264,,
+VA,Kilmarnock,town,5142424,,
+VA,King George,county,51099,,yes
+VA,King William,county,51101,,
+VA,King and Queen,county,51097,,
+VA,La Crosse,town,5143176,,
+VA,Lancaster,county,51103,,
+VA,Lawrenceville,town,5144520,,
+VA,Lebanon,town,5144696,,
+VA,Lee,county,51105,,
+VA,Leesburg,town,5144984,,yes
+VA,Lexington,city,51678,,
+VA,Loudoun,county,51107,,yes
+VA,Louisa,county,51109,,yes
+VA,Louisa,town,5147144,,
+VA,Lovettsville,town,5147208,,
+VA,Lunenburg,county,51111,,
+VA,Luray,town,5147528,,
+VA,Lynchburg,city,51680,,yes
+VA,Madison,county,51113,,
+VA,Madison,town,5148488,,
+VA,Manassas,city,51683,,yes
+VA,Manassas Park,city,51685,,
+VA,Marion,town,5149464,,yes
+VA,Martinsville,city,51690,,yes
+VA,Mathews,county,51115,,
+VA,McKenney,town,5148344,,
+VA,Mecklenburg,county,51117,,
+VA,Melfa,town,5150984,,
+VA,Middleburg,town,5151448,,
+VA,Middlesex,county,51119,,yes
+VA,Middletown,town,5151512,,
+VA,Mineral,town,5152120,,
+VA,Monterey,town,5152680,,
+VA,Montgomery,county,51121,,yes
+VA,Montross,town,5152952,,
+VA,Mount Crawford,town,5153864,,
+VA,Mount Jackson,town,5153992,,
+VA,Narrows,town,5154904,,
+VA,Nassawadox,town,5154984,,
+VA,Nelson,county,51125,,
+VA,New Castle,town,5155592,,
+VA,New Kent,county,51127,,
+VA,New Market,town,5155848,,
+VA,Newport News,city,51700,,
+VA,Newsoms,town,5156096,,
+VA,Nickelsville,town,5156304,,
+VA,Norfolk,city,51710,norfolkva,yes
+VA,Northampton,county,51131,,
+VA,Northumberland,county,51133,,
+VA,Norton,city,51720,,
+VA,Nottoway,county,51135,,
+VA,Occoquan,town,5158696,,
+VA,Onancock,town,5159336,,
+VA,Onley,town,5159384,,
+VA,Orange,county,51137,,yes
+VA,Orange,town,5159496,,
+VA,Page,county,51139,,
+VA,Painter,town,5160296,,
+VA,Pamplin City,town,5160488,,
+VA,Parksley,town,5160680,,
+VA,Patrick,county,51141,,
+VA,Pearisburg,town,5161208,,
+VA,Pembroke,town,5161336,,
+VA,Pennington Gap,town,5161560,,
+VA,Petersburg,city,51730,,yes
+VA,Phenix,town,5161896,,
+VA,Pittsylvania,county,51143,,yes
+VA,Pocahontas,town,5163288,,
+VA,Poquoson,city,51735,,yes
+VA,Port Royal,town,5163928,,
+VA,Portsmouth,city,51740,,yes
+VA,Pound,town,5164272,,
+VA,Powhatan,county,51145,,
+VA,Prince Edward,county,51147,,
+VA,Prince George,county,51149,,
+VA,Prince William,county,51153,,yes
+VA,Pulaski,county,51155,,
+VA,Pulaski,town,5164880,,
+VA,Purcellville,town,5165008,,
+VA,Quantico,town,5165120,,
+VA,Radford,city,51750,,yes
+VA,Rappahannock,county,51157,,
+VA,Remington,town,5166512,,
+VA,Rich Creek,town,5166896,,
+VA,Richlands,town,5166928,,
+VA,Richmond,city,51760,richmondva,yes
+VA,Richmond,county,51159,,
+VA,Ridgeway,town,5167208,,
+VA,Roanoke,city,51770,,yes
+VA,Roanoke,county,51161,,
+VA,Rockbridge,county,51163,,
+VA,Rockingham,county,51165,,yes
+VA,Rocky Mount,town,5168496,,
+VA,Round Hill,town,5169168,,
+VA,Rural Retreat,town,5169456,,
+VA,Russell,county,51167,,yes
+VA,Salem,city,51775,,yes
+VA,Saltville,town,5170096,,
+VA,Saxis,town,5170576,,
+VA,Scott,county,51169,,yes
+VA,Scottsburg,town,5170752,,
+VA,Scottsville,town,5170800,,
+VA,Shenandoah,county,51171,,yes
+VA,Shenandoah,town,5171776,,
+VA,Smithfield,town,5173200,,
+VA,Smyth,county,51173,,
+VA,South Boston,town,5173712,,
+VA,South Hill,town,5173904,,
+VA,Southampton,county,51175,,
+VA,Spotsylvania,county,51177,,yes
+VA,St. Paul,town,5169936,,
+VA,Stafford,county,51179,,
+VA,Stanardsville,town,5175008,,
+VA,Stanley,town,5175024,,
+VA,Staunton,city,51790,,
+VA,Stephens City,town,5175344,,
+VA,Stony Creek,town,5175840,,
+VA,Strasburg,town,5176000,,
+VA,Stuart,town,5176256,,
+VA,Suffolk,city,51800,,yes
+VA,Surry,county,51181,,yes
+VA,Surry,town,5176880,,
+VA,Sussex,county,51183,,
+VA,Tangier,town,5177520,,
+VA,Tappahannock,town,5177568,,
+VA,Tazewell,county,51185,,
+VA,Tazewell,town,5177792,,
+VA,The Plains,town,5178192,,
+VA,Timberville,town,5178736,,
+VA,Toms Brook,town,5179024,,
+VA,Troutdale,town,5179456,,
+VA,Troutville,town,5179472,,
+VA,Urbanna,town,5180272,,
+VA,Victoria,town,5181024,,
+VA,Vienna,town,5181072,vienna-va,
+VA,Vinton,town,5181280,,
+VA,Virgilina,town,5181312,,
+VA,Virginia Beach,city,51810,,
+VA,Wachapreague,town,5182320,,
+VA,Wakefield,town,5182384,,
+VA,Warren,county,51187,,
+VA,Warrenton,town,5183136,,
+VA,Warsaw,town,5183168,,
+VA,Washington,county,51191,,
+VA,Washington,town,5183248,,
+VA,Waverly,town,5183600,,
+VA,Waynesboro,city,51820,,yes
+VA,Weber City,town,5183808,,
+VA,West Point,town,5184960,,
+VA,Westmoreland,county,51193,,
+VA,White Stone,town,5185600,,
+VA,Williamsburg,city,51830,,
+VA,Winchester,city,51840,,
+VA,Windsor,town,5186784,,
+VA,Wise,county,51195,,yes
+VA,Wise,town,5187072,,
+VA,Woodstock,town,5187712,,yes
+VA,Wythe,county,51197,,yes
+VA,Wytheville,town,5188000,,
+VA,York,county,51199,,yes

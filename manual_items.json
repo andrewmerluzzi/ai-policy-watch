@@ -1,0 +1,41 @@
+[
+  {
+    "id": "manual-eo-3-2024",
+    "jurisdiction": "Prince George's County, MD",
+    "level": "County",
+    "type": "Executive order",
+    "number": "EO 3-2024",
+    "title": "Responsible Use of Artificial Intelligence",
+    "summary": "County Executive order directing the Office of Information Technology to set standards for responsible AI use, form an agency AI task force, apply cybersecurity and privacy protocols, and review AI contracts and legislation with Procurement and the Office of Law.",
+    "status": "In effect",
+    "body": "County Executive",
+    "date": "2024-04-19",
+    "topics": [
+      "Government use of AI",
+      "Data privacy and security"
+    ],
+    "url": "https://www.princegeorgescountymd.gov/departments-offices/news-events/news/alsobrooks-administration-issues-executive-order-responsible-use-artificial-intelligence",
+    "source": "County press release (manual entry)",
+    "place": "pg"
+  },
+  {
+    "id": "manual-pgcps-bp0123",
+    "jurisdiction": "Prince George's County Public Schools",
+    "level": "County",
+    "type": "Board policy",
+    "number": "BP 0123",
+    "title": "PGCPS Board Policy on Artificial Intelligence",
+    "summary": "Sets rules for staff and student AI use, requires platforms to be vetted before classroom use, calls for an AI work group on privacy, bias, transparency and vendor disclosure, and requires parental consent where applicable. Adopted April 2024 and amended June 2025.",
+    "status": "Amended 2025-06-26",
+    "body": "Board of Education",
+    "date": "2025-06-26",
+    "topics": [
+      "Children and youth safety",
+      "Education",
+      "Data privacy and security"
+    ],
+    "url": "https://epi.pgcps.org/offices/ograc/board-policies/board-policies-0000---basic-commitments/bp-0123---artificial-intelligence",
+    "source": "PGCPS policy page (manual entry)",
+    "place": "pg"
+  }
+]

@@ -1,0 +1,37 @@
+name: AI tracker weekly digest
+
+# Every Monday morning: posts the week's digest as a GitHub issue (everyone
+# watching the repository gets it by email) and, if SMTP secrets are set,
+# emails it to DIGEST_TO as well.
+on:
+  schedule:
+    - cron: "41 12 * * 1"      # Mondays about 7:41 Eastern in winter
+  workflow_dispatch:
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SMTP_HOST: ${{ secrets.SMTP_HOST }}
+      SMTP_PORT: ${{ secrets.SMTP_PORT }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+      DIGEST_FROM: ${{ secrets.DIGEST_FROM }}
+      DIGEST_TO: ${{ secrets.DIGEST_TO }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build digest
+        run: python digest.py --send
+      - name: Post as an issue
+        run: |
+          gh label create digest --color 2B48D4 --description "Weekly AI Policy Watch digest" 2>/dev/null || true
+          for n in $(gh issue list --label digest --state open --json number --jq '.[].number'); do gh issue close "$n"; done
+          gh issue create --title "$(cat digest_subject.txt)" --label digest --body-file digest.md

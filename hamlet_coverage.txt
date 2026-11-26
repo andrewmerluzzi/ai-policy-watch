@@ -1,0 +1,1141 @@
+Hamlet returned 102 locations in total.
+
+== MD: 38 locations
+  Annapolis: 40 bodies
+      - Civil Service Board
+      - Heritage Commission
+      - Police and Fire Retirement Plan Commission
+      - Education Commission
+      - Small Maritime Business Work Group
+      - Commission on Aging
+      - Recreation Advisory Board
+      - Annapolis Environmental Commission
+      - Human Relations Commission
+      - Charter Revision Commission
+      - Ethics Commission
+      - Task Force to Study the City Municipal Elections Laws
+      - Annapolis Ward Boundary and Redistricting Commission Task Force
+      - Historic Preservation Commission
+      - Salary Review Commission
+      - Audit Committee
+      - Housing & Human Welfare Committee
+      - Annapolis Conservancy Board
+      - Maritime Advisory Board
+      - Alcoholic Beverage Control Board
+      - Rules & City Government Committee
+      - Financial Advisory Commission
+      - Task Force to Study Marine Vessels
+      - Art in Public Places Commission
+      - Civilian Review Board - Advisory Panel
+      - Building Board of Appeals
+      - Board of Appeals
+      - Planning Commission
+      - Port Wardens
+      - Transportation Board
+      - Board of Supervisors of Elections
+      - Police Chief Search Committee
+      - Finance Committee
+      - Housing and Human Welfare Committee
+      - Transportation Committee
+      - Public Safety Committee
+      - Environmental Matters Committee
+      - City Council
+      - Affordable Housing and Community Equity Development Commission
+      - Economic Matters Committee
+  Baltimore: 17 bodies
+      - Council Committees
+      - Recreation and Parks Subcommittee
+      - Public Safety Committee
+      - Dept. of Public Works
+      - Comm. for Historical & Architectural Preservation
+      - Environmental Control Board
+      - Baltimore City Council
+      - Dept. of Health Division of Aging
+      - Board of Estimates
+      - Charter Review Special Committee
+      - Land Use & Transportation Committee
+      - Education, Youth, and Older Adults Committee
+      - Housing & Economic Development Committee
+      - Public Health & Environment Committee
+      - Labor & Workforce Committee
+      - Budget & Appropriations Committee
+      - Legislative Investigations Committee
+  Bel Air: 11 bodies
+      - Board of Election Judges
+      - Tree Committee
+      - Appearance and Beautification Committee
+      - Historic Preservation Commission
+      - Board of Ethics
+      - Board of Appeals
+      - Committee for Seniors & Citizens in Need
+      - Economic Community Development Commission
+      - Cultural Arts Commission
+      - Planning Commission
+      - Board of Town Commissioners
+  Bowie: 4 bodies
+      - Tentative Council Agenda
+      - Budget Follow Up Memoranda
+      - Weekly Status Reports
+      - City Council
+  Brentwood: 1 bodies
+      - Council Meetings Agendas
+  Brunswick: 12 bodies
+      - Mayor and Council
+      - Planning Commission
+      - Finance Commission
+      - Mayor and City Council
+      - Board of Appeals
+      - BHS New Build Committee
+      - DHCD Railroad Square Consulting Parties
+      - Finance and Utility Commission
+      - Finance Committee
+      - City Council
+      - Planning and Zoning Commission
+      - Board of Zoning Appeals
+  Calvert: 58 bodies
+      - Calvert County Redistricting Committee
+      - Agricultural Reconciliation Committee
+      - Architectural Review Committee - Dunkirk Town Center
+      - Administrative Charging Committee
+      - Housing Authority of Calvert County
+      - Animal Shelter Advisory Board
+      - Building Board of Calvert County
+      - Gambling Permit Review Committee
+      - Adult Guardianship Review Board
+      - Census 2020 Complete Count Committee
+      - Cove Point Light Station Commission
+      - Calvert County Blueprint Committee
+      - Board of Canvassers
+      - Compensation Review Board
+      - Electrical and Plumbing Board
+      - Employee Recognition Committee (ERC)
+      - Subdivision Evaluation Group (SEG)
+      - Technical Evaluation Group (TEG)
+      - Wellness Committee
+      - Architectural Review Committee - Lusby Town Center
+      - Architectural Review Committee - Huntingtown Town Center
+      - Architectural Review Committee - Owings Town Center
+      - Architectural Review Committee - Prince Frederick Town Center
+      - Architectural Review Committee - Solomons Town Center
+      - Architectural Review Committee - St. Leonard Town Center
+      - Calvert County Family Network Board of Directors
+      - Economic Development Authority
+      - Commission on Aging
+      - Social Services Advisory Board
+      - Emergency Medical Services Advisory Council
+      - Housing for All Task Force
+      - Board of Library Trustees
+      - Agricultural Preservation Advisory Committee
+      - Calvert Marine Museum Board of Governors
+      - Board of Parks & Recreation (Park Board)
+      - Waterman's Wharf Oversight Committee
+      - Board of County Commissioners
+      - Board of Directors POACRE
+      - Fire and Rescue Commission
+      - Economic Development Advisory Committee
+      - Heritage Committee
+      - Environmental Commission
+      - Student Safety and Well-Being Advisory Committee
+      - Board of Appeals
+      - Planning Commission
+      - Board of License Commissioners (Liquor Board)
+      - Board of Elections
+      - Calvert County Ethics Commission
+      - Employees' Retirement Savings Plan Board of Trustees
+      - Other Post-Employment Benefits Trust Fund Board of Trustees
+      - Employees' Retirement Plan Board of Trustees
+      - Sheriff's Office Pension Plan Board of Trustees
+      - Animal Matters Hearing Board
+      - Commission for Veterans and Military Families
+      - Commission for Women
+      - Police Accountability Board
+      - Agricultural Preservation Advisory Board
+      - Historic District Commission
+  Capitol Heights: 2 bodies
+      - Pre-Construction Meetings
+      - Town Council Sessions
+  Caroline: 20 bodies
+      - Basic Life Support (BLS) Committee
+      - Economic Development Advisory Board
+      - Board of Elections
+      - Animal Control and Welfare Board
+      - Board of Zoning Appeals
+      - Burial Sites Preservation Board
+      - Agricultural Advisory Board
+      - North County Water and Sewer Authority
+      - Length of Service Award Program (LOSAP) Committee
+      - Commissioner Compensation Advisory Committee
+      - Construction Trades Board
+      - Local Drug and Alcohol Abuse Council
+      - Solor Moratorium Work Groups
+      - Ethics Commission
+      - Agricultural Reconciliation Committee
+      - County Commissioners
+      - Police Accountability Board
+      - Planning Commission
+      - Recreation and Parks
+      - Liquor Board (Board of License Commissioners)
+  Carroll: 5 bodies
+      - Planning and Zoning
+      - Board of Carroll County Commissioners
+      - Environmental Advisory Council
+      - Board of County Commissioners
+      - Planning and Zoning Commission
+  Charles: 26 bodies
+      - Animal Matters Hearing Board
+      - Planning Commission
+      - Charles County Board of County Commissioners
+      - OPEB Committee
+      - Internal Audit Oversight Committee
+      - Board of Fire & Rescue
+      - Board of Appeals
+      - Ethics Commission
+      - Homeowner's Association Dispute Review Board
+      - Administrative Charging Committee
+      - Historic Preservation Commission
+      - Resilience Authority of Charles County
+      - Agricultural Land Preservation Advisory Board
+      - Board of Electrical Examiners
+      - Sheriff's Office Retirement Plan Committee
+      - Board of License Commissioners
+      - Nuisance Abatement Board
+      - Charles County Pension Plan Committee
+      - Commission for Veterans Affairs
+      - Police Accountability Review Board
+      - Local Emergency Planning Committee
+      - Board of Social Services
+      - Compensation Commission
+      - Charter Board
+      - Interfaith Commission
+      - Area Council on Aging
+  Chesapeake Beach: 2 bodies
+      - Town Council
+      - Planning Commission
+  Chevy Chase View: 2 bodies
+      - Stormwater Management
+      - Chevy Chase View Town Council
+  Chevy Chase Village: 24 bodies
+      - Former Committee - Budget Committee
+      - Parks & Greenspaces Committee
+      - Former Committee - Building Code Review Committee
+      - Historic Preservation Commission (LAP)
+      - Committee For Seniors
+      - Former Committee - Charter Revision Committee
+      - Pedestrian Safety Committee
+      - Environment & Energy Committee
+      - Tree Committee
+      - Public Safety Committee
+      - Board of Managers
+      - Financial Review Committee
+      - Former Committee - Board Sub-Committee to Review Village Commissions
+      - Friendship Heights Sector Plan Committee
+      - Western Grove Park Friends Group
+      - Former Committee - Audit Committee
+      - Building Facilities Commission
+      - Former Village Committee - Public Works Committee
+      - Stormwater Committee
+      - Traffic Committee
+      - Community Relations Committee
+      - Personnel Commission
+      - Election Supervisors
+      - Ethics Commission
+  Fairmount Heights: 5 bodies
+      - Town Agendas
+      - Staff Reports
+      - Town Meeting Minutes
+      - Minutes
+      - Mayor & Council Reports
+  Forest Heights: 1 bodies
+      - Town Council
+  Frederick: 51 bodies
+      - Council Member Carter's Newsletters
+      - Historic Preservation Plan Advisory Board
+      - Agritourism Workgroup
+      - Housing Element Advisory Group
+      - Green Infrastructure Advisory Group
+      - Adult Public Guardianship Review Board
+      - Local Management Board
+      - Administrative Charging Committee
+      - Data Centers Workgroup
+      - Bicycle and Pedestrian Advisory Commission
+      - Contractor Responsibility Board
+      - Council Member McKay's Press Releases
+      - Electrical Board
+      - Livable Frederick 5-Year Report
+      - Permits and Inspections Outreach Meetings
+      - Advisory Plumbing Board
+      - Investing in Workers and Workplaces
+      - Rustic Roads Commission
+      - Substance Abuse Council Agendas
+      - Sugarloaf Agendas
+      - Sustainable Monocacy Commission
+      - U.S. Semiquincentennial Commission
+      - Police Accountability Board Annual Report
+      - Agricultural Reconciliation Committee
+      - Affordable Housing Council
+      - Social Services Board (Past Minutes)
+      - Planning & Permitting Quarterly Community
+      - Scott Key Center Advisory Board
+      - Division of Solid Waste and Recycling
+      - Fire and Rescue Services Advisory Board
+      - Planning Commission
+      - Board of Appeals
+      - County Council
+      - County Executive
+      - Human Relations Commission
+      - Agriculture Business Council
+      - Police Accountability Board Agendas
+      - Agricultural Preservation Advisory Board
+      - Retirement Plan Committee
+      - Sustainability Commission
+      - Commission on Disabilities
+      - Behavioral Health Advisory Board
+      - Immigrant Affairs Commission Agendas
+      - Equity and Inclusion Commission
+      - Commission For Women
+      - Senior Services Advisory Board
+      - Social Services Board Agendas
+      - Veterans Advisory Council
+      - Business and Industry Cabinet
+      - Historic Preservation Commission
+      - Liquor Board Agendas/Minutes/Recordings
+  Hampstead: 3 bodies
+      - Town Council
+      - Planning and Zoning Commission
+      - Board of Zoning Appeals
+  Harford: 62 bodies
+      - Abingdon / Bel Air South / Emmorton CAB
+      - Board of Ethics
+      - Mental Health & Addictions Advisory Council
+      - Building Code - Board of Appeals
+      - Cultural Arts Board
+      - Audit Advisory Board
+      - Criminal Justice Coordinating Council
+      - Economic Development Advisory Board
+      - Towing Appeals Board
+      - Economic Development Advisory Board (EDAB) Loan Sub-Commitee
+      - Harford Center Board of Directors
+      - Harford Soil Conservation Board of Supervisors
+      - Public Library Board of Trustees
+      - Economic Development Agricultural Advisory Board
+      - Parks and Recreation Advisory Board
+      - Public Works Advisory Board
+      - Emergency Services Citizen Advisory Board
+      - Public Safety Advisory Board
+      - Healthy Community Planning Board
+      - Personnel Advisory Board
+      - Redistricting Commission
+      - Joppa / Joppatowne CAB
+      - Adequate Public Facilities Advisory Board
+      - Board of Electrical Examiners
+      - Community Input Meetings (CIM)
+      - Liquor Control Board
+      - Local Management Board
+      - Commission on Veteran's Affairs
+      - Council Worksessions with Municipalities
+      - Forest Hill Community Advisory Board
+      - HVAC Mechanical Board
+      - Board of Estimates
+      - Jarrettsville / Norrisville CAB
+      - Administrative Charging Committee
+      - Adult Public Guardianship Review Board
+      - Churchville / Creswell / Fountain Green CAB
+      - Citizens Care & Rehabilitation Board
+      - Deer Creek Scenic River Advisory Board
+      - Development Advisory Committee (DAC)
+      - Dublin / Darlington Community Advisory Board
+      - Edgewood / Joppa / Joppatowne CAB
+      - Edgewood Community Advisory Board
+      - Fallston Community Advisory Board
+      - Harford County Community Mediation Commission
+      - People's Counsel Citizens Advisory Board
+      - Whiteford / Cardiff / Pylesville / Street CAB
+      - Plumbing Board
+      - Board of Health
+      - Advisory Board on Aging
+      - Department of Social Services Advisory Board
+      - Office on Mental Health Core Service Agency of Harford County, Inc.
+      - Property Tax Assessment Appeal Board
+      - Historic Preservation Commission
+      - Agriculture Land Preservation Advisory Board
+      - Police Accountability Board
+      - Planning Advisory Board
+      - Environmental Advisory Board
+      - Commission on Disabilities
+      - Human Relations Commission
+      - Commission for Women
+      - Youth Commission
+      - County Council
+  Howard: 20 bodies
+      - Fueling Stations Task Force
+      - Human Rights and Trafficking Task Force
+      - Zoning Board
+      - Hearing Examiner
+      - Alcoholic Beverage Hearing Board
+      - Board of Appeals
+      - Board of License Commissioners
+      - Compensation Review Commission
+      - Howard County Council Cannabis Workgroup
+      - Racial Equity Task Force
+      - Charter Review Commission
+      - Mulching, Composting and Wood Processing Task Force
+      - Early Childhood Education Action Group
+      - Economic Opportunity and Prosperity Task Force
+      - Citizen's Election Fund
+      - Councilmanic Redistricting Commission
+      - HCPSS Budget Review Committee
+      - Hearing Examiner/Zoning Board
+      - County Council
+      - Committee on Community Policing
+  Hyattsville: 1 bodies
+      - Hyattsville City Council
+  Manchester: 3 bodies
+      - Town Council
+      - Planning and Zoning Commission
+      - Board of Zoning Appeals
+  Montgomery: 1 bodies
+      - Planning Board
+  Mount Airy: 14 bodies
+      - Flat Iron Task Force
+      - 2023 Master Plan
+      - Economic Development Commission
+      - Streets & Roads Commission
+      - Beautification Commission
+      - Main Street Safety Task Force
+      - Recycling & Sanitation Commission
+      - Water & Sewer Commission
+      - Board of Appeals
+      - Recreation and Parks Board
+      - Growth Development Task Force
+      - Sustainable Commission
+      - Town Council
+      - Planning Commission
+  New Windsor: 2 bodies
+      - Planning Commission
+      - Town Council
+  Poolesville: 7 bodies
+      - Board of Zoning Appeals
+      - Ethics Commission
+      - Fair Access
+      - Sustainable Poolesville
+      - Town Commissioners
+      - Parks Board
+      - Planning Commission
+  Prince George's: 44 bodies
+      - Rules/General Assembly Committee
+      - Joint Transportation, Housing and Environment (THE) Committee (Prince George’s County) and the Transportation, Infrastructure, Energy and Environment (T&E) Committee (Montgomery County)
+      - Community Housing Trust Task Force
+      - Accessory Dwelling Units Task Force
+      - Healthy Foods in Prince George's County Correctional Facilities Task Force
+      - Domestic Violence Workgroup
+      - Gun Violence Workgroup
+      - Qualified Data Center Task Force
+      - Holistic & Sustainable Solutions for Senior Citizens Task Force
+      - Board of Education
+      - LGBTQIA+ Issues Workgroup
+      - School Pedestrian Safety Workgroup
+      - Stormwater Pond Task Force
+      - Truancy Study Workgroup
+      - Black Maternal Health Advisory Fund Group
+      - Streamlining Development Review Workgroup
+      - Charter Review Commission
+      - Prince George's County Universal Design Implementation Workgroup
+      - Prince George's CARES and Health Reimbursement Task Force
+      - Redistricting Commission
+      - Planning, Zoning and Economic Development Committee
+      - Public Safety and Fiscal Management Committee
+      - Health, Education and Human Services Committee
+      - Transportation, Housing and the Environment Committee
+      - Plan Prince George's 2035 Implementation and Infrastructure Task Force
+      - Plan Prince George's 2035 Implementation Task Force
+      - County Council
+      - Committee of the Whole
+      - Board of Appeals
+      - District Council
+      - Planning, Housing and Economic Development Committee
+      - Government Operations and Fiscal Policy Committee
+      - General Assembly Committee
+      - Transportation, Infrastructure, Energy and Environment Committee
+      - Education and Workforce Development Committee
+      - Zoning Hearing Examiner
+      - Board of Health
+      - Cannabis Reinvestment and Restoration Board
+      - Literacy Commission
+      - Public Safety, Health and Human Services Committee
+      - Emergency Room Wait Time Task Force
+      - Foster Care Workgroup
+      - WSSC (Washington Suburban Sanitary Commission)
+      - Child Care Improvement Workgroup
+  Queen Anne's: 25 bodies
+      - Bicycle and Pedestrian Advisory Committee
+      - Parks & Recreation Advisory Board (PRAB)
+      - Animal Control Commission
+      - Bay Bridge Airport Advisory Board
+      - Ethics Commission
+      - Social Services Board
+      - Police Accountability Board
+      - Broadband Advisory Council
+      - Liquor Board
+      - Staff Technical Advisory Committee
+      - Administrative Charging Committee
+      - Council of Governments
+      - Kent Narrows Development Foundation
+      - Plumbing / HVAC Board
+      - Personnel Board
+      - Planning Commission
+      - Housing Authority
+      - Travel and Tourism Advisory Committee
+      - Department of Emergency Services Advisory Council
+      - Soil Conservation District Board of Supervisors
+      - Board of County Commissioners
+      - Economic Development Commission
+      - Economic Development Incentive Fund Commission
+      - Board of Appeals
+      - Commissioner
+  Rising Sun: 1 bodies
+      - Board of Commissioners
+  Rockville: 13 bodies
+      - Compensation Commission
+      - Transportation and Mobility Commission
+      - Cultural Arts Commission
+      - Charter Review Commission
+      - Education Commission
+      - Environment Commission
+      - Retirement Board
+      - Rockville Housing Enterprises
+      - Planning Commission
+      - Mayor and Council
+      - Historic District Commission
+      - Board of Appeals
+      - Youth Commission
+  Salisbury: 1 bodies
+      - City Council
+  Seat Pleasant: 2 bodies
+      - City Council
+      - CP
+  Sykesville: 3 bodies
+      - Town Council
+      - Planning Commission
+      - Board of Zoning Appeals
+  Takoma Park: 16 bodies
+      - Noise Control Board
+      - Tree Commission
+      - Arts & Humanities Committee
+      - Ethics Commission
+      - Commission on Landlord-Tenant Affairs (COLTA)
+      - Council Compensation Committee (2025)
+      - Grants Review Committee
+      - Recreation and Community Engagement Committee
+      - Reimagining Public Safety Task Force
+      - Police Chief's Advisory Board
+      - City Council
+      - Police Employees' Retirement Plan Committee
+      - Board of Elections
+      - Youth Council
+      - Sustainable Maryland Committee (Green Team)
+      - Emergency Preparedness Committee
+  Talbot: 6 bodies
+      - Short Term Rental Review Board
+      - County Council
+      - Planning Commission
+      - Talbot Comprehensive Plan Land Use Chapter
+      - Senior Citizens Task Force
+      - Public Works Advisory Board
+  Taneytown: 1 bodies
+      - Mayor and City Council
+  Thurmont: 11 bodies
+      - Planning and Zoning Commission
+      - Town Meeting
+      - Public Service Commission
+      - Thurmont Green Team
+      - Board of Appeals
+      - Charter Review Committee
+      - Thurmont Addiction Commission
+      - Thurmont Police Commission
+      - Thurmont Parks & Recreation Commission
+      - Board of Commissioners
+      - Planning & Zoning Commission
+  Westminster: 12 bodies
+      - Westminster Sign Ordinance Review Committee
+      - Westminster Tree Commission
+      - Westminster Mayor & Common Council Committee Meetings (Archive)
+      - Westminster Recreation and Parks Advisory Board
+      - Westminster Water & Sewer Allocation Committee
+      - Westminster Board of Zoning Appeals
+      - Westminster Administrative Adjustments
+      - Ethics Commission
+      - Westminster Historic District Commission
+      - Westminster Board of Elections
+      - Westminster Planning & Zoning Commission
+      - Mayor and Common Council
+
+== VA: 64 locations
+  Abingdon: 2 bodies
+      - Planning Commission
+      - Town Council
+  Albemarle: 1 bodies
+      - Board of Supervisors
+  Alexandria: 2 bodies
+      - Planning Commission
+      - City Council
+  Arlington: 2 bodies
+      - Planning Commission
+      - County Board
+  Ashland: 7 bodies
+      - Board of Zoning Appeals
+      - Public Art Commission
+      - Parks & Recreation and Public Art Commission Subcommittee
+      - Economic Development Authority
+      - Town Council
+      - Planning Commission
+      - Parks and Recreation Committee
+  Bedford: 5 bodies
+      - Board of Zoning Appeals
+      - Redevelopment & Housing Authority
+      - Town Council
+      - Economic Development Authority
+      - Planning Commission
+  Botetourt: 12 bodies
+      - Parks & Recreation Commission
+      - Board of Zoning Appeals
+      - Social Services Board
+      - Library Board of Trustees
+      - Botetourt County Citizen Commission for Preservation of Historical Properties
+      - Historic Greenfield Preservation Advisory Council
+      - Economic Development Authority
+      - Electoral Board
+      - Broadband Commission
+      - Planning Commission
+      - Board of Supervisors
+      - Board of Supervisors • Budget Subcommittee
+  Bowling Green: 1 bodies
+      - Town Council
+  Bristol: 1 bodies
+      - City Council
+  Carroll: 1 bodies
+      - Board of Supervisors
+  Chesapeake: 1 bodies
+      - City Council
+  Colonial Beach: 5 bodies
+      - Redevelopment & Housing Authority
+      - Parks & Recreation Advisory Commission
+      - Planning Commission
+      - Town Council
+      - Board of Zoning Appeals
+  Colonial Heights: 6 bodies
+      - Wetlands Board
+      - Architectural Review Board
+      - City Council
+      - Economic Development Authority
+      - Zoning Appeals
+      - Planning Commission
+  Dumfries: 1 bodies
+      - Town Council
+  Fairfax: 12 bodies
+      - School Board
+      - City Council
+      - Board of Zoning Appeals
+      - Board of Architectural Review
+      - Planning and Community Development
+      - Commission for Women
+      - Environmental Sustainability Committee
+      - Fairfax Village in the City Advisory Board
+      - HHCAB Committee
+      - Housing and Human Community Advisory Board
+      - Human Services Committee
+      - Planning Commission
+  Falls Church: 44 bodies
+      - Aurora House Citizens' Advisory Committee
+      - Campus Economic Development Working Group
+      - School Board Liaison Working Group
+      - Historical Commission
+      - Economic Development Authority Affordable Housing Subcommittee
+      - Electoral Board
+      - Retirement Board
+      - City Council & School Board Committee: Campus Coordinating Committee
+      - City Council Committee: Council
+      - City Council Committee: Campus Process Planning Committee
+      - City Council Committee: Campus Steering Committee
+      - City Council Committee: Economic Development
+      - City Council Committee: Appointments
+      - Library Board of Trustees
+      - Use of Force Review Committee
+      - City Employee Review Board
+      - Falls Church250 Committee
+      - Architectural Advisory Board
+      - Urban Forestry Commission
+      - Stormwater Task Force
+      - Solid Waste Management Plan Advisory Committee
+      - Public Utilities Commission
+      - Housing Commission
+      - Affordable Housing Workgroup
+      - Board of Equalization
+      - Library Construction Oversight Committee
+      - Economic Development Authority Business Supply Fund Committee
+      - Virginia Village Proposals Evaluation Committee
+      - City Council
+      - Planning Commission
+      - City Council with Citizens' Advisory Committee on Transportation
+      - Citizens Advisory Committee on Transportation
+      - Arts and Humanities Council of Falls Church
+      - Environmental Sustainability Council
+      - Human Services Advisory Council
+      - City Council Committee: Budget & Finance
+      - City Council Committee: Government Operations
+      - City Council Committee: Legislative
+      - City Council: Council Agenda Meeting with Staff
+      - West Falls Community Development Authority
+      - Historic Architectural Review Board
+      - Board of Zoning Appeals
+      - Recreation & Parks Advisory Board
+      - Economic Development Authority
+  Farmville: 1 bodies
+      - Town Council Meeting Minutes
+  Fauquier: 5 bodies
+      - Planning Commission
+      - Board of Supervisors
+      - Finance Committee
+      - Board of Zoning Appeals
+      - Broadband Authority
+  Franklin: 12 bodies
+      - Broadband Authority
+      - Fire & Emergency Medical Services (EMS) Advisory Board
+      - Electoral Board
+      - Industrial Development Authority (IDA)
+      - Social Services Board
+      - Building Code Appeals
+      - Housing
+      - Children's Services Act - CPMT
+      - Planning Commission
+      - Library Board
+      - Board of Supervisors
+      - Board of Zoning Appeals
+  Franklin: 1 bodies
+      - CC Meeting
+  Frederick: 2 bodies
+      - Board of Supervisors
+      - Planning Commission
+  Fredericksburg: 19 bodies
+      - Board of Social Services
+      - Cable Commission
+      - EDA Grant Committee
+      - Electoral Board
+      - Fredericksburg Arts Commission
+      - Fredericksburg Clean & Green Commission
+      - Local Board of Fire Prevention Code Appeals
+      - Planning Commission
+      - Economic Development Authority
+      - City Council
+      - Public Transit Advisory Board
+      - Riverfront Task Force
+      - Towing and Recovery Board
+      - City and Public Utility Review Committee (CPURC)
+      - Local Board of Building Code Appeals
+      - Wetlands Board
+      - Board of Zoning Appeals
+      - Architectural Review Board
+      - Recreation Commission
+  Goochland: 6 bodies
+      - Electoral Board
+      - Recreation Advisory Commission
+      - Finance & Audit Committee
+      - Local Board of Building Code Appeals
+      - Design Review Committee
+      - Board of Zoning Appeals
+  Grayson: 8 bodies
+      - Public Service Authority Board
+      - Emergency Services (ES)
+      - Planning Commission
+      - Board of Elections
+      - Board of Supervisors
+      - Economic Development Authority Board
+      - Board of Zoning Appeals
+      - Emergency Services
+  Greene: 6 bodies
+      - Board of Zoning Appeals
+      - Citizen's Academy
+      - Emergency Services Advisory Board
+      - Agricultural / Forestal District
+      - Board of Supervisors
+      - Planning Commission
+  Halifax: 4 bodies
+      - Board of Supervisors
+      - Board of Zoning Appeals
+      - Electoral Board
+      - Planning Commission
+  Hampton: 36 bodies
+      - Planning Commission
+      - Mayor's Committee on People with Disabilities
+      - Grievance Board
+      - Citizens Police Advisory Group
+      - Wetland Board Agendas & Minutes
+      - Commission on the Arts
+      - Finance Committee
+      - Economic Development Authority
+      - Electoral Board
+      - Redevelopment and Housing Authority Board
+      - Towing Advisory Board
+      - Hampton Employees Retirement System Board
+      - Board of Zoning Appeals Agendas and Minutes
+      - Board of Review of Real Estate Assessments
+      - Planning Commission Agendas & Minutes
+      - Building Code Board of Appeals
+      - Neighborhood Commission Agendas & Minutes
+      - Youth Commission
+      - Animal Response Team Advisory Committee
+      - Mayors Committee for People with Disabilities
+      - Senior Citizens Advisory Committee
+      - Hampton Federal Area Development Authority
+      - Parks & Recreation Advisory Board
+      - City Council Agendas & Minutes
+      - Clean City Commission
+      - Hampton Coliseum Citizens Advisory Committee
+      - War Memorial Stadium Advisory Board
+      - Citizens' Unity Commission
+      - Citizens’ Engagement Advisory and Review Commission (CEARC)
+      - Hampton VA250 Committee
+      - Military Affairs Committee
+      - Town and Gown Committee
+      - Community Policy & Management Team
+      - Hampton Re-Entry Council
+      - Purchasing & Procurement Oversight Committee Agendas & Minutes
+      - City Council Legislative Session
+  Harrisonburg: 4 bodies
+      - Planning Commission
+      - City Council
+      - City School Board
+      - City Finance Committee
+  Henrico: 2 bodies
+      - Planning Commission
+      - Board of Supervisors
+  Henry: 8 bodies
+      - Election Board
+      - CSA CPMT
+      - PSA Board of Directors
+      - Emergency Services Advisory Council
+      - Industrial Development Authority
+      - Planning Commission
+      - Board of Zoning Appeals
+      - Board of Supervisors
+  Hopewell: 8 bodies
+      - Economic Development Authority
+      - Architectural Review Board
+      - Electoral Board
+      - Finance Committee
+      - City Council
+      - Planning Commission
+      - Wetlands Board
+      - Board of Zoning Appeals
+  King George: 21 bodies
+      - Community Policy & Management Team
+      - Building & Fire Code Appeals
+      - Tourism Advisory Committee
+      - Electoral Board
+      - Landfill Advisory Committee
+      - Wireless Authority Board
+      - Ralph Bunche Advisory Committee
+      - Smoot Library Board of Trustees
+      - Local Planning Committee
+      - Zoning & Subdivision Ordinance Overhaul Work Sessions
+      - Zoning Ordinance Text Amendment Committee
+      - Comprehensive Plan Steering Committee
+      - Board of Supervisors Budget Work Sessions
+      - Board of Zoning Appeals
+      - Planning Commission
+      - Wetlands Board
+      - Social Services Administrative Board
+      - Parks & Recreation Advisory Committee
+      - Board of Supervisors
+      - Economic Development Authority
+      - Service Authority Board
+  Leesburg: 24 bodies
+      - Planning Commission
+      - Commission on Public Art
+      - Environmental Advisory Commission
+      - Residential Traffic Commission
+      - Technology and Communications Commission
+      - Performing Arts Commission
+      - Board of Architectural Review
+      - Town Council
+      - Parks and Recreation Advisory Commission
+      - Board of Zoning Appeals
+      - Diversity Commission
+      - Tree Commission
+      - Airport Commission
+      - Thomas Balch Library Commission
+      - OPEB Finance Board
+      - Economic Development Commission
+      - Leesburg Economic Development Commission
+      - Technology and Communication Commission
+      - Thomas Balch Library Advisory Commission
+      - TBL Advisory Commission
+      - Standing Residential Traffic Committee
+      - Committee for Airport Commission Restructuring
+      - GMU/NOVA Loudoun and Leesburg Planning Group
+      - Deferred Compensation Plan Board
+  Loudoun: 22 bodies
+      - Emergency Management Services Operations Committee
+      - Transportation Improvement Safety Commission
+      - Administrative Operations Committee
+      - New Comprehensive Plan Stakeholders Committee
+      - New Comprehensive Plan Stakeholders Subcommittees
+      - Fire Operations Committee
+      - Board of Zoning Appeals
+      - Fiscal Impact Committee
+      - Communications Commission
+      - Economic Development Committee
+      - Western Loudoun Rural Uses & Standards Ad Hoc Committee
+      - Finance/Government Operations and Economic Development Committee
+      - Board of Supervisors Committee of the Whole
+      - Planning Commission Uses Subcommittee
+      - Planning Commission Parking Subcommittee
+      - Ad Hoc Committee on Advisory Boards, Commissions, and Committees
+      - State Senate Special Committee on Aging
+      - Board of Supervisors
+      - Northern Virginia Transportation Authority (NVTA) Organizational Working Group
+      - Planning Commission
+      - Transportation and Land Use Committee
+      - Zoning Ordinance Committee
+  Louisa: 4 bodies
+      - Electoral Board
+      - Broadband Authority
+      - Development Review Committee
+      - Interagency Council
+  Lynchburg: 2 bodies
+      - City Council
+      - Planning Commission
+  Manassas: 37 bodies
+      - Solid Waste Committee
+      - Planning Commission Zoning Ordinance Review Committee
+      - Housing Advisory Board
+      - Washington Airport Commission
+      - Appointments Committee
+      - Utility Commission
+      - Economic Development Authority
+      - Board of Zoning Appeals
+      - Local Board of Building Code Appeals
+      - Regional Airport Commission
+      - Planning Commission CIP Committee
+      - Beautification Committee
+      - Business Council
+      - Planning Commission Comprehensive Plan Committee
+      - Towing Ordinance Advisory Board
+      - Regional Airport Operations Committee
+      - Regional Airport Executive Board
+      - Dean Task Force
+      - City Council Committee of the Whole
+      - Zoning Ordinance Review Committee
+      - Equity and Inclusion Task Force
+      - Finance Committee
+      - Land Use Committee
+      - Legislative Committee
+      - School Board
+      - Citizens Advisory Committee on Solid Waste
+      - Capital Improvement Program Committee
+      - Comprehensive Plan Committee
+      - Fire and Rescue Committee
+      - Personnel Committee
+      - Joint Finance Committee
+      - Joint Facilities Use Committee
+      - City Council
+      - Architectural Review Board
+      - Planning Commission
+      - Parks and Recreation Committee
+      - Historic Resources Board
+  Marion: 1 bodies
+      - Council
+  Martinsville: 1 bodies
+      - City Council
+  Middlesex: 10 bodies
+      - Middlesex Water Authority
+      - Board of Zoning Appeals
+      - Middlesex Broadband Authority
+      - Economic Development Authority
+      - Electoral Board
+      - Keep Middlesex Beautiful (KMB) Committee
+      - Wetlands Board
+      - Planning Commission
+      - Airport Committee
+      - Board of Supervisors
+  Montgomery: 2 bodies
+      - Planning Commission
+      - Board of Supervisors
+  Norfolk: 2 bodies
+      - City Council Agendas
+      - Architectural Review Board
+  Orange: 1 bodies
+      - Board of Supervisors
+  Petersburg: 7 bodies
+      - Anti-Poverty Commission
+      - Economic Development Authority
+      - City Council
+      - Planning Commission
+      - Community Development Block Grant (CDBG) Advisory Board
+      - Architectural Review Board
+      - Board of Zoning Appeals
+  Pittsylvania: 2 bodies
+      - Planning Commission
+      - Board of Supervisors
+  Poquoson: 2 bodies
+      - Planning Commission
+      - City Council
+  Portsmouth: 22 bodies
+      - Economic Development Authority (EDA)
+      - Social Services Advisory Commission (SSAC)
+      - Portsmouth Ports and Industrial Commission
+      - Retirement Board
+      - Civil Service Commission
+      - New Port Community Development Authority
+      - Museum & Fine Arts Commission
+      - Wetlands Board
+      - Portsmouth Behavioral Healthcare Services Advisory Board
+      - Downtown Design Committee
+      - Parks & Recreation
+      - Community Policy and Management Team (CPMT)
+      - Portsmouth Homeless Action Consortium (PHAC)
+      - Portsmouth Crime & Gun Violence Prevention Commission
+      - Complete Count Commission
+      - History Commission
+      - Portsmouth Mayor's Military Affairs Committee
+      - Board of Zoning Appeals
+      - Local Planning Committee
+      - Historic Preservation Commission
+      - Planning Commission
+      - City Council
+  Prince William: 4 bodies
+      - Planning Commission
+      - Board of Zoning Appeals
+      - Joint Planning Commission
+      - Board of County Supervisors
+  Radford: 6 bodies
+      - Library Board
+      - Planning Commission
+      - Recreation Commission
+      - Economic Development Authority
+      - Electoral Board
+      - City Council
+  Richmond: 28 bodies
+      - Finance and Economic Development Standing Committee
+      - Education and Human Services
+      - Planning Commission
+      - Organizational Development Standing Committee
+      - Governmental Operations Standing Committee
+      - Commission of Architectural Review
+      - Land Use, Housing and Transportation Standing Committee
+      - UDC
+      - Public Safety Standing Committee
+      - Finance and Economic Development Committee
+      - Urban Design Committee
+      - City Planning Commission
+      - PAC
+      - Council
+      - Public Art Commission
+      - Education Compact
+      - Working Group
+      - Governmental Operations
+      - Richmond City Council and Virginia General Assembly
+      - Collective Bargaining Working Group
+      - Land Use, Housing and Transportation Special Committee
+      - Finance Committee
+      - RVA Education Compact
+      - Board of Zoning Appeals
+      - Virginia General Assembly
+      - Finance and Economic Development & Governmental Operations
+      - City Council and VGA
+      - City Council
+  Roanoke: 5 bodies
+      - Audit Committee - RCPS
+      - Roanoke Neighborhood Advocates
+      - Audit Committee
+      - City Council
+      - Board of Zoning Appeals
+  Rockingham: 3 bodies
+      - Planning Commission
+      - Board of Supervisors
+      - Board of Zoning Appeals
+  Russell: 9 bodies
+      - Russell County Planning Commission
+      - Russell County Budget
+      - Russell County Highway and Safety Committee
+      - Russell County IDA
+      - Russell County Public Library
+      - Russell County Tourism
+      - Castlewood Water and Sewage Authority
+      - Russell County PSA
+      - Russell County Board of Supervisors
+  Salem: 1 bodies
+      - Board of Building Appeals
+  Scott: 3 bodies
+      - Electoral Board
+      - Scott County's Board of Supervisors
+      - Scott County Economic Development Authority
+  Shenandoah: 14 bodies
+      - Board of Zoning Appeals
+      - Board of Building Code Appeals
+      - Citizens Advisory Committee
+      - Parks & Recreation Advisory Committee
+      - Conservation Easement Authority
+      - Agricultural and Forestal District Advisory Committee
+      - Board of Equalization
+      - Community Policy and Management Team
+      - Tourism Council
+      - Electoral Board
+      - Board of Supervisors
+      - Economic Development Authority
+      - Water Resources Advisory Committee
+      - Planning Commission
+  Spotsylvania: 3 bodies
+      - Economic Development Authority
+      - Board of Supervisors
+      - Planning Commission
+  Suffolk: 2 bodies
+      - City Council
+      - Planning Commission
+  Surry: 8 bodies
+      - Electoral Board
+      - Planning Commission
+      - Wetlands Board
+      - Board of Supervisors
+      - Economic Development Authority
+      - Board of Zoning Appeals
+      - Board of Historic and Architectural Review
+      - Highway Transportation Safety Commission
+  Waynesboro: 3 bodies
+      - Boards and Commissions
+      - Planning Commission
+      - City Council
+  Wise: 4 bodies
+      - Wise County Industrial Development Authority
+      - Board of Supervisors
+      - Electoral Board
+      - Planning Commission
+  Woodstock: 5 bodies
+      - Committee Meetings
+      - Planning Commission Meetings
+      - Economic Development Authority
+      - Park Commission Meetings
+      - Town Council Agenda's
+  Wythe: 6 bodies
+      - Community Policy & Management Team (CPMT)
+      - Electoral Board
+      - Board of Supervisors Packages (BOS Pack)
+      - / Meetings
+      - Board of Supervisors (BOS) Agendas & Minutes
+      - Planning Commission
+  York: 16 bodies
+      - Wetlands Board
+      - Economic Development Authority
+      - Library Board
+      - Senior Center Board
+      - Local Finance Board
+      - Historic Triangle Bicycle Advisory Committee
+      - Towing Advisory Board
+      - Chesapeake Bay Board
+      - Board of Equalization
+      - Board of Zoning/Subdivision Appeals
+      - Historic Yorktown Design Committee
+      - Parks and Recreation Advisory Board
+      - Arts Commission of York County
+      - Beautification Committee
+      - Planning Commission
+      - Board of Supervisors

@@ -1,0 +1,97 @@
+name: AI tracker daily refresh
+
+# Runs twice a day (Maryland posts agendas as little as 24 hours ahead).
+# Each source runs on its own, so one failing source never blocks the others.
+# Whatever worked is committed; if anything failed or a source went stale,
+# the last step opens (or comments on) an issue labeled tracker-alert.
+on:
+  schedule:
+    - cron: "23 11,21 * * *"   # about 6:23 and 16:23 Eastern in winter
+  workflow_dispatch:
+
+concurrency:
+  group: ai-tracker
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+      issues: write
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      LEGISTAR_TOKEN: ${{ secrets.LEGISTAR_TOKEN }}       # empty today; PG's API is open
+      HAMLET_API_KEY: ${{ secrets.HAMLET_API_KEY }}       # free research access via help@myhamlet.com
+      OPENSTATES_API_KEY: ${{ secrets.OPENSTATES_API_KEY }}  # free key from open.pluralpolicy.com
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests anthropic pyflakes
+      - name: Lint
+        run: python -m pyflakes *.py
+
+      - name: County councils (Legistar)
+        id: legistar
+        continue-on-error: true
+        run: python pg_tracker.py
+      - name: Maryland state bills (Open States; skipped without a key)
+        id: state
+        if: ${{ env.OPENSTATES_API_KEY != '' }}
+        continue-on-error: true
+        run: python state_source.py
+      - name: Meeting transcripts (Hamlet; skipped without a key)
+        id: hamlet
+        if: ${{ env.HAMLET_API_KEY != '' }}
+        continue-on-error: true
+        run: python hamlet_source.py --max-minutes 20
+      - name: Claude classification (skipped without a key)
+        id: classify
+        if: ${{ env.ANTHROPIC_API_KEY != '' }}
+        continue-on-error: true
+        run: python classify.py --canary && python classify.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add tracker.json state.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Tracker: scheduled refresh"
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push; then exit 0; fi
+              sleep $((attempt * 10))
+            done
+            echo "::error::push failed"; exit 1
+          fi
+
+      - name: Health check
+        id: health
+        continue-on-error: true
+        run: python digest.py --health | tee health.txt
+
+      - name: Alert on problems
+        if: ${{ steps.legistar.outcome == 'failure' || steps.state.outcome == 'failure' || steps.hamlet.outcome == 'failure' || steps.classify.outcome == 'failure' || steps.health.outcome == 'failure' }}
+        run: |
+          gh label create tracker-alert --color B42318 --description "Tracker refresh problems" 2>/dev/null || true
+          RUN="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          {
+            echo "The scheduled refresh had problems on $(date -u +%Y-%m-%d)."
+            echo
+            echo "Step results: Legistar ${{ steps.legistar.outcome }}, Maryland ${{ steps.state.outcome }}, Hamlet ${{ steps.hamlet.outcome }}, Claude ${{ steps.classify.outcome }}."
+            echo
+            if [ -s health.txt ]; then echo "Health check:"; sed 's/^/- /' health.txt; echo; fi
+            echo "Logs: $RUN"
+          } > alert.md
+          OPEN=$(gh issue list --label tracker-alert --state open --json number --jq '.[0].number')
+          if [ -n "$OPEN" ]; then
+            gh issue comment "$OPEN" --body-file alert.md
+          else
+            gh issue create --title "Tracker refresh problems" --label tracker-alert --body-file alert.md
+          fi

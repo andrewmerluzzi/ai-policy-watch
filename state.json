@@ -1,0 +1,18 @@
+{
+  "cursors": {
+    "legistar:pg": "2026-11-25",
+    "legistar:md-annapolis-city": "2026-11-25",
+    "legistar:md-baltimore-city": "2026-11-25",
+    "legistar:md-rockville-city": "2026-11-25",
+    "legistar:va-albemarle-county": "2026-11-25",
+    "legistar:va-alexandria-city": "2026-11-25",
+    "legistar:va-hampton-city": "2026-11-25",
+    "legistar:va-harrisonburg-city": "2026-11-25",
+    "legistar:va-norfolk-city": "2026-11-25",
+    "legistar:va-richmond-city": "2026-11-25",
+    "legistar:va-vienna-city": "2026-11-25",
+    "hamlet:mdva": "2026-06-13T06:42:20.585Z",
+    "openstates:md": "2026-11-25"
+  },
+  "hamlet_floor": "2016-11-27"
+}
