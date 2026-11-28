@@ -4,6 +4,7 @@ Virginia, plus the two state legislatures.
 
 No single source reaches all of them, so local coverage comes from two places:
   * Legistar (pg_tracker.py): governments with an open Web API, listed below.
+  * Montgomery County's own legislation system (moco_source.py).
   * Hamlet (hamlet_source.py): every Maryland and Virginia location the API key
     is entitled to. Those are discovered at run time and added to the dashboard.
 local_coverage.csv lists all local governments and which source reaches each.
@@ -49,9 +50,9 @@ PLACES = [
     _legistar("VA", "Norfolk", "City", "norfolkva"),
     _legistar("VA", "Richmond", "City", "richmondva"),
     _legistar("VA", "Vienna", "City", "vienna-va"),
-    _legistar("MD", "Montgomery", "County", "montgomerycountymd", enabled=False,
-              note="The open Legistar API has no meetings after Feb 2023. Current council legislation is in the "
-                   "county's own system at apps.montgomerycountymd.gov/ccllims, which needs its own source."),
+    {"key": "moco", "name": "Montgomery County, MD", "level": "County", "kind": "mocolims", "enabled": True,
+     "note": "Council bills and resolutions from the county's own system (moco_source.py); "
+             "its open Legistar API stopped in Feb 2023."},
     _legistar("MD", "Hyattsville", "City", "hyattsville-md", enabled=False,
               note="The open Legistar API has no meetings after Jun 2025."),
     {

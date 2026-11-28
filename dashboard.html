@@ -616,7 +616,7 @@ i.md { background: var(--s-md) } i.va { background: var(--s-va) } i.one { backgr
 .topicgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch }
 @media (max-width: 820px) { .topicgrid { grid-template-columns: minmax(0, 1fr) } }
 /* home charts */
-:root { --lv-state: #0f8a77; --lv-local: #8250c4 }
+:root { --lv-state: #2f5f9e; --lv-local: #4f8fe0 }   /* Beeck blue and a brighter blue; checked for colour-blind separation */
 .glance { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 36px; align-items: start }
 .home .chart h2 { margin: 0 }
 #h-topics { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; min-width: 0 }
@@ -2490,12 +2490,13 @@ function renderSources() {
   const srcs = Object.assign({}, data.sources || {});
   KNOWN_SOURCES.forEach(k => { if (!srcs[k.key] && k.key !== "claude") srcs[k.key] = { label: k.label } });
   const when = t => { if (!t) return "Never"; const x = new Date(t); return x.toLocaleDateString("en-US", { month: "short", day: "numeric" }) + ", " + x.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }).toLowerCase() };
-  const kindOf = k => k.startsWith("legistar:") ? "Legistar" : k.startsWith("openstates:") ? "Open States" : k.startsWith("hamlet") ? "Hamlet" : k === "manual" ? "Policies and press releases" : "";
-  const covers = (k, s) => k === "manual" ? "Hand-entered records" : String(s.label || k).replace(/\s*\((Legistar|Open States|Hamlet)\)$/, "").replace(/, MD and VA$/, "");
+  const kindOf = k => k === "mocolims" ? "County LIMS" : k.startsWith("legistar:") ? "Legistar" : k.startsWith("openstates:") ? "Open States" : k.startsWith("hamlet") ? "Hamlet" : k === "manual" ? "Policies and press releases" : "";
+  const covers = (k, s) => k === "manual" ? "Hand-entered records" : String(s.label || k).replace(/\s*\((Legistar|Open States|Hamlet|county LIMS)\)$/, "").replace(/, MD and VA$/, "");
   const real = ITEMS.filter(i => !i.example && !rejected(i));
   const count = k => k.startsWith("legistar:") ? real.filter(i => i.source === "Legistar API" && (i.place || "pg") === (k === "legistar:pg" ? "pg" : k.slice(9))).length
     : k.startsWith("openstates:") ? real.filter(i => i.source === "Open States" && i.place === k.slice(11)).length
     : k.startsWith("hamlet") ? real.filter(i => String(i.source || "").startsWith("Hamlet")).length
+    : k === "mocolims" ? real.filter(i => i.source === "Montgomery County LIMS").length
     : k === "manual" ? real.filter(i => /manual entry/.test(i.source || "")).length : 0;
   const statusOfSrc = (k, s) => {
     if (s.status === "error") return /429|too many requests/i.test(s.error || "") ? { t: "Stopped partway", cls: "warn" } : { t: "Failed", cls: "warn" };
@@ -2504,7 +2505,7 @@ function renderSources() {
     return { t: "Up to date", cls: "ok" };
   };
   const rows = Object.entries(srcs).map(([k, s]) => ({ k, s, covers: covers(k, s), kind: kindOf(k), n: count(k), st: statusOfSrc(k, s) }))
-    .sort((a, b) => ["Open States", "Hamlet", "Legistar", "Policies and press releases"].indexOf(a.kind) - ["Open States", "Hamlet", "Legistar", "Policies and press releases"].indexOf(b.kind) || b.n - a.n);
+    .sort((a, b) => ["Open States", "Hamlet", "County LIMS", "Legistar", "Policies and press releases"].indexOf(a.kind) - ["Open States", "Hamlet", "County LIMS", "Legistar", "Policies and press releases"].indexOf(b.kind) || b.n - a.n);
   const ok = rows.filter(r => r.st.cls === "ok").length;
   const last = rows.map(r => r.s.last_success).filter(Boolean).sort().pop();
   const attention = rows.filter(r => r.st.cls === "warn").map(r => r.st.t === "Stopped partway"
@@ -2520,7 +2521,7 @@ function renderSources() {
     <div class="tscroll"><table class="stable"><thead><tr><th scope="col">Covers</th><th scope="col">Source</th><th scope="col" class="n">Records</th><th scope="col">Last update</th><th scope="col">Status</th></tr></thead>
     <tbody>${rows.map(r => `<tr><th scope="row">${esc(r.covers)}</th><td>${esc(r.kind)}</td><td class="n">${r.n}</td><td>${esc(when(r.s.last_success || (r.st.cls === "warn" ? r.s.last_attempt : null)))}</td><td class="st-w ${r.st.cls}">${esc(r.st.t)}</td></tr>`).join("")}
       <tr><th scope="row">AI check</th><td>Claude</td><td class="n">${nChecked}</td><td>${nChecked ? "In the team's data" : "Never"}</td><td class="st-w">${nChecked ? "Run on " + nChecked + " records" : "Not run yet"}</td></tr></tbody></table></div>
-    <p class="s-note">The records column counts what the tracker kept. Meeting agendas and transcripts: Source: Hamlet (myhamlet.com). State bills: Open States, public domain. Council records: each place's Legistar API.</p>
+    <p class="s-note">The records column counts what the tracker kept. Meeting agendas and transcripts: Source: Hamlet (myhamlet.com). State bills: Open States, public domain. Council records: each place's Legistar API, and Montgomery County's own legislation system.</p>
     <a class="s-dq" href="#c-match" data-dq>See data quality: how each record was matched</a>`;
   const loaded = dataOrigin === "file", shared = sharedMeta;
   const share = `<div class="share">
@@ -2753,6 +2754,8 @@ if (["docket", "calendar", "review", "people", "sources"].includes(h)) { state.v
 if (h === "statistics") state.page = "home";
 if (h === "map") state.page = "map";
 render();
+// a page name in the address (#map, #docket) is not a place to scroll to: always open at the top
+if (h) window.addEventListener("load", () => setTimeout(() => window.scrollTo(0, 0), 0));
 if (location.protocol.startsWith("http")) fetch("tracker.json", { cache: "no-store" })
   .then(r => r.ok ? r.json() : null).then(j => { if (j && dataOrigin === "seed") useData(j, "local", "tracker.json from this folder") }).catch(() => {});
 

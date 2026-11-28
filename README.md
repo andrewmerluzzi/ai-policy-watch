@@ -13,6 +13,8 @@ it, and blank source columns are the gaps. School boards and regional bodies are
 - `pg_tracker.py`: county and city councils from the open Legistar API. For each AI-related bill it builds a
   timeline of actions with roll-call votes, the meetings where it is on the agenda, and sponsor and
   committee cards. Meetings not tied to a bill become their own items.
+- `moco_source.py`: Montgomery County council bills and resolutions from the county's own system
+  (its Legistar API stopped in 2023). No key needed.
 - `state_source.py`: Maryland and Virginia state bills from Open States. Needs a free `OPENSTATES_API_KEY`.
 - `hamlet_source.py`: meeting agendas and transcripts from Hamlet for every Maryland and Virginia place
   the key covers. Needs `HAMLET_API_KEY`.
@@ -31,6 +33,7 @@ it, and blank source columns are the gaps. School boards and regional bodies are
     python3 -m venv .venv && source .venv/bin/activate
     pip install requests anthropic
     python pg_tracker.py --days 365
+    python moco_source.py --since 2023   # Montgomery County; later runs read only new records
     python state_source.py --probe       # once you have an Open States key
     python state_source.py --days 365
     python hamlet_source.py --days 30    # once HAMLET_API_KEY is set; about 20 minutes

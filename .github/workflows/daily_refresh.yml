@@ -39,6 +39,10 @@ jobs:
         id: legistar
         continue-on-error: true
         run: python pg_tracker.py
+      - name: Montgomery County council (county LIMS)
+        id: moco
+        continue-on-error: true
+        run: python moco_source.py
       - name: Maryland state bills (Open States; skipped without a key)
         id: state
         if: ${{ env.OPENSTATES_API_KEY != '' }}
@@ -77,7 +81,7 @@ jobs:
         run: python digest.py --health | tee health.txt
 
       - name: Alert on problems
-        if: ${{ steps.legistar.outcome == 'failure' || steps.state.outcome == 'failure' || steps.hamlet.outcome == 'failure' || steps.classify.outcome == 'failure' || steps.health.outcome == 'failure' }}
+        if: ${{ steps.legistar.outcome == 'failure' || steps.moco.outcome == 'failure' || steps.state.outcome == 'failure' || steps.hamlet.outcome == 'failure' || steps.classify.outcome == 'failure' || steps.health.outcome == 'failure' }}
         run: |
           gh label create tracker-alert --color B42318 --description "Tracker refresh problems" 2>/dev/null || true
           RUN="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
