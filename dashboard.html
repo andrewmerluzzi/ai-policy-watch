@@ -1042,6 +1042,11 @@ i.lv-state { background: var(--lv-state) } i.lv-local { background: var(--lv-loc
 .s-dq { display: inline-block; margin-top: 18px; font-size: 14px; font-weight: 600 }
 @media (max-width: 760px) { .s-tiles { grid-template-columns: 1fr } }
 :root { --ok-ink: #1f6b45; --warn-ink: #9a4d0b }
+
+/* ---- Home: the navy hero fills the first screen ---- */
+header.band:has(#hero:not([hidden])) { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column }
+header.band:has(#hero:not([hidden])) > .wrap { flex: 1; display: flex; flex-direction: column; width: 100% }
+header.band:has(#hero:not([hidden])) #hero { flex: 1; align-content: center; align-items: center }
 </style>
 
 <header class="band gutter">
@@ -1739,8 +1744,7 @@ function renderHome() {
   const all = ITEMS.filter(i => ($("show-ex").checked || !i.example) && !rejected(i));
   const n = f => all.filter(f).length, num = x => x.toLocaleString("en-US");
   const places = new Set(all.filter(i => levelOf(i) !== "State").map(i => i.place || "pg")).size;
-  $("h-figures").innerHTML = [[all.length, "records"], [n(i => levelOf(i) === "State"), "state bills"], [places, "local places"],
-    [n(i => (i.date || "") >= addDays(today, -30) && (i.date || "") <= today), "in the last 30 days"]]
+  $("h-figures").innerHTML = [[all.length, "records"], [n(i => levelOf(i) === "State"), "state bills"], [places, "local places"]]
     .map(([v, l]) => `<div><dt>${l}</dt><dd>${num(v)}</dd></div>`).join("");
 
   const count = {};
