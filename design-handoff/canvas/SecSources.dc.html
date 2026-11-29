@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sources section</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2f5f9e}a:hover{color:#0f1f3d}
+</style>
+</helmet>
+<div style="width: 1280px; box-sizing: border-box; padding: 56px 64px 72px; background: #ffffff; font-family: 'IBM Plex Sans', Arial, sans-serif; color: #0f1f3d">
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2f5f9e">All levels</p>
+<h1 style="margin: 6px 0 6px; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 34px">Sources</h1>
+<p style="margin: 0; font-size: 15px; color: #5b6578; max-width: 680px">Where every record comes from and when each source last updated. If something looks missing, check here first.</p>
+
+<div style="display: inline-flex; gap: 2px; border: 1px solid #d8dee8; border-radius: 999px; padding: 3px; margin-top: 28px">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="5">
+<button type="button" style="{{ t.style }}">{{ t.label }}<span style="margin-left: 6px; font-size: 12px; opacity: 0.75">{{ t.n }}</span></button>
+</sc-for>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 28px">
+<div style="border-top: 1px solid #d8dee8; padding-top: 12px"><div style="font-size: 13px; color: #5b6578">Up to date</div><div style="font-family: 'Libre Caslon Text', Georgia, serif; font-size: 36px; margin-top: 2px">15 of 16</div></div>
+<div style="border-top: 1px solid #d8dee8; padding-top: 12px"><div style="font-size: 13px; color: #5b6578">Last full update</div><div style="font-family: 'Libre Caslon Text', Georgia, serif; font-size: 36px; margin-top: 2px">Nov 25</div></div>
+<div style="border-top: 1px solid #d8dee8; padding-top: 12px"><div style="font-size: 13px; color: #9a4d0b; font-weight: 600">Needs attention</div><div style="font-size: 15px; line-height: 1.5; margin-top: 6px">Virginia legislature stopped partway because Open States limited the requests. Run it again tomorrow.</div></div>
+</div>
+
+<table style="width: 100%; margin-top: 32px; border-collapse: collapse; font-size: 14.5px">
+<thead>
+<tr style="border-bottom: 2px solid #0f1f3d; text-align: left; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: #5b6578">
+<th scope="col" style="padding: 10px 12px 10px 0; font-weight: 600">Covers</th>
+<th scope="col" style="padding: 10px 12px; font-weight: 600">Source</th>
+<th scope="col" style="padding: 10px 12px; font-weight: 600; text-align: right">Records</th>
+<th scope="col" style="padding: 10px 12px; font-weight: 600">Last update</th>
+<th scope="col" style="padding: 10px 0 10px 12px; font-weight: 600">Status</th>
+</tr>
+</thead>
+<tbody>
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="9">
+<tr style="border-bottom: 1px solid #d8dee8">
+<th scope="row" style="padding: 13px 12px 13px 0; text-align: left; font-weight: 600">{{ r.src }}</th>
+<td style="padding: 13px 12px; color: #3b4558">{{ r.covers }}</td>
+<td style="padding: 13px 12px; text-align: right">{{ r.n }}</td>
+<td style="padding: 13px 12px; color: #3b4558">{{ r.when }}</td>
+<td style="{{ r.stStyle }}">{{ r.status }}</td>
+</tr>
+</sc-for>
+</tbody>
+</table>
+<p style="margin: 16px 0 0; font-size: 13.5px; color: #5b6578; max-width: 760px">The records column counts only what the tracker kept after the AI check. Meeting agendas and transcripts: Source: Hamlet (myhamlet.com). State bills: Open States, public domain. Council records: each place&#39;s Legistar API.</p>
+<a href="#" style="display: inline-block; margin-top: 18px; font-size: 14px; font-weight: 600">See data quality: how each record was matched</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1120}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var tab = function (label, n, on) { return { label: label, n: n, style: 'border:0;border-radius:999px;padding:5px 14px;font:500 13.5px \'IBM Plex Sans\',Arial,sans-serif;cursor:pointer;background:' + (on ? '#0f1f3d' : 'transparent') + ';color:' + (on ? '#ffffff' : '#5b6578') }; };
+    var R = [
+      ['Virginia legislature', 'Open States', 67, 'Nov 25, 11:14 pm', false],
+      ['Maryland legislature', 'Open States', 118, 'Nov 25, 10:02 pm', true],
+      ['Meeting agendas and transcripts', 'Hamlet, Maryland and Virginia', 123, 'Nov 26, 1:14 am', true],
+      ['Prince George’s County council', 'Legistar', 29, 'Nov 25, 10:18 pm', true],
+      ['Baltimore city council', 'Legistar', 15, 'Nov 25, 10:28 pm', true],
+      ['Richmond city council', 'Legistar', 13, 'Nov 25, 11:00 pm', true],
+      ['Albemarle County board', 'Legistar', 6, 'Nov 25, 10:36 pm', true],
+      ['Rockville, Harrisonburg, Hampton, Alexandria, Annapolis, Norfolk, Vienna', 'Legistar', 13, 'Nov 25', true],
+      ['Hand-entered records', 'Policies and press releases', 2, 'Nov 25, 11:04 pm', true]
+    ];
+    return {
+      tabs: [tab('Docket', 386), tab('Calendar', 12), tab('Review queue', 93), tab('People', 107), tab('Sources', 16, true)],
+      rows: R.map(function (r) {
+        return { src: r[0], covers: r[1], n: r[2], when: r[3], status: r[4] ? 'Up to date' : 'Stopped partway',
+          stStyle: 'padding:13px 0 13px 12px;font-weight:600;color:' + (r[4] ? '#1f6b45' : '#9a4d0b') };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

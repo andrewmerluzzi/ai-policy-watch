@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI Policy Watch home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2f5f9e}a:hover{color:#0f1f3d}
+</style>
+</helmet>
+<div style="font-family: 'IBM Plex Sans', Arial, sans-serif; color: #0f1f3d; background: #ffffff; min-height: 100%">
+
+<div style="background: #0f1f3d; color: #ffffff; height: 778px; width: 1439px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px">
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,0.18)">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px">
+<img src="/_blob/1ea196b1ccb2099ccb962c0d606a90cd" alt="Beeck Center for Social Impact + Innovation" style="display: block; height: 38px; width: auto">
+<div style="width: 1px; height: 40px; background: rgba(255,255,255,0.3)"></div>
+<img src="/_blob/01b92f955d8ffb8708e211744126c083" alt="Georgetown University" style="display: block; height: 32px; width: auto">
+</div>
+<nav style="display: flex; gap: 28px; font-size: 15px">
+<a href="Main.dc.html" style="color: #ffffff; text-decoration: none; padding: 6px 0; border-bottom: 2px solid #8fb3de">Home</a>
+<a href="AllLevels.dc.html" style="color: #ffffff; text-decoration: none; padding: 6px 0">All levels</a>
+<a href="Map.dc.html" style="color: #ffffff; text-decoration: none; padding: 6px 0">Map</a>
+</nav>
+</header>
+
+<div style="display: flex; flex-wrap: wrap; gap: 48px; padding: 56px 0 64px; align-items: flex-start">
+<div style="flex: 1 1 460px; min-width: 0">
+<h1 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 64px; line-height: 1.05; letter-spacing: -0.01em; max-width: 440px">Where AI policy is being made.</h1>
+<p style="margin: 28px 0 0; font-family: 'Libre Caslon Text', Georgia, serif; font-size: 17px; line-height: 1.6; color: #c9d7ea; max-width: 400px">State bills, council actions and public meetings on AI, so we know where and when to weigh in.</p>
+<form style="display: flex; margin-top: 32px; max-width: 460px; background: #ffffff; border-radius: 999px; padding: 4px 4px 4px 20px; align-items: center">
+<label for="home-q" style="position: absolute; width: 1px; height: 1px; overflow: hidden">Search</label>
+<input id="home-q" type="search" placeholder="Search a place, bill number or sponsor" style="flex: 1; min-width: 0; border: 0; outline: none; font: 400 15px 'IBM Plex Sans', Arial, sans-serif; color: #0f1f3d; background: transparent; padding: 10px 0">
+<button type="button" style="border: 0; background: #0f1f3d; color: #ffffff; font: 600 15px 'IBM Plex Sans', Arial, sans-serif; padding: 12px 22px; border-radius: 999px; cursor: pointer">Search</button>
+</form>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; margin-top: 40px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.18)">
+<sc-for list="{{ figures }}" as="f" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Libre Caslon Text', Georgia, serif; font-size: 36px; line-height: 1">{{ f.n }}</span><span style="font-size: 13.5px; color: #c9d7ea">{{ f.label }}</span></div>
+</sc-for>
+</div>
+</div>
+
+<div style="flex: 1 1 460px; min-width: 0; border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 24px">
+<h2 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 23px">Every county and independent city</h2>
+<p style="margin: 6px 0 10px; font-size: 13.5px; color: #8fb3de">Point at a square to see the place. Select it to read its records.</p>
+<a href="Map.dc.html" style="color: #ffffff; font-size: 13.5px; font-weight: 600">See the full map</a>
+<sc-for list="{{ atlas }}" as="s" hint-placeholder-count="2">
+<div style="margin-top: 18px">
+<div style="display: flex; justify-content: space-between; padding-bottom: 6px; border-bottom: 1px solid rgba(255,255,255,0.18); font-size: 14px"><strong>{{ s.state }}</strong><span style="color: #c9d7ea; font-size: 13px">{{ s.total }}</span></div>
+<sc-for list="{{ s.rows }}" as="r" hint-placeholder-count="6">
+<div style="display: flex; gap: 12px; align-items: flex-start; padding-top: 6px">
+<span style="flex: 0 0 132px; font-size: 12.5px; color: #c9d7ea; line-height: 18px">{{ r.r }}</span>
+<div style="display: flex; flex-wrap: wrap; gap: 4px">
+<sc-for list="{{ r.cells }}" as="c" hint-placeholder-count="8">
+<span style="{{ c.style }}"></span>
+</sc-for>
+</div>
+</div>
+</sc-for>
+</div>
+</sc-for>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 20px; font-size: 12.5px; color: #c9d7ea">
+<sc-for list="{{ legend }}" as="l" hint-placeholder-count="5">
+<span style="display: inline-flex; align-items: center; gap: 6px"><span style="{{ l.style }}"></span>{{ l.label }}</span>
+</sc-for>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 32px 64px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 40px">
+<section>
+<h2 style="margin: 0; padding: 14px 0 16px; border-top: 2px solid #0f1f3d; border-bottom: 1px solid #d8dee8; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 26px">State bills pending or enacted</h2>
+<sc-for list="{{ bills }}" as="b" hint-placeholder-count="6">
+<article style="padding: 16px 0; border-bottom: 1px solid #d8dee8">
+<div style="display: flex; flex-wrap: wrap; gap: 10px; font-size: 12.5px; color: #5b6578"><span style="{{ b.stageStyle }}">{{ b.stage }}</span><strong style="color: #0f1f3d">{{ b.state }}</strong><span>{{ b.num }}</span><span>{{ b.date }}</span></div>
+<h3 style="margin: 6px 0 4px; font-family: 'Libre Caslon Text', Georgia, serif; font-size: 17px; line-height: 1.35">{{ b.title }}</h3>
+<p style="margin: 0; font-size: 13.5px; color: #5b6578">{{ b.status }}</p>
+</article>
+</sc-for>
+</section>
+<section>
+<h2 style="margin: 0; padding: 14px 0 16px; border-top: 2px solid #0f1f3d; border-bottom: 1px solid #d8dee8; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 26px">On local agendas</h2>
+<sc-for list="{{ meetings }}" as="m" hint-placeholder-count="6">
+<article style="padding: 16px 0; border-bottom: 1px solid #d8dee8">
+<div style="display: flex; flex-wrap: wrap; gap: 10px; font-size: 12.5px; color: #5b6578"><strong style="color: #0f1f3d">{{ m.place }}</strong><span>{{ m.date }}</span></div>
+<h3 style="margin: 6px 0 4px; font-family: 'Libre Caslon Text', Georgia, serif; font-size: 17px; line-height: 1.35">{{ m.body }}</h3>
+<p style="margin: 0; font-size: 13.5px; color: #3b4558; line-height: 1.5"><span style="font-weight: 600; color: #5b6578">{{ m.kind }}</span> {{ m.before }}<mark style="background: #f3e8c4; color: #0f1f3d; padding: 0 2px">{{ m.kw }}</mark>{{ m.after }}</p>
+</article>
+</sc-for>
+</section>
+</div>
+
+<section style="margin-top: 72px">
+<h2 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 40px">The bigger picture</h2>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5b6578; max-width: 640px">How AI policy activity has changed over time, and where state and local governments focus.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 48px; margin-top: 32px">
+<div style="border-top: 2px solid #0f1f3d; padding-top: 14px">
+<h3 style="margin: 0 0 14px; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 24px">What stands out</h3>
+<sc-for list="{{ findings }}" as="x" hint-placeholder-count="4">
+<div style="display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 16px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid #d8dee8">
+<span style="font-family: 'Libre Caslon Text', Georgia, serif; font-size: 30px; line-height: 1">{{ x.n }}</span>
+<span style="font-size: 15px; line-height: 1.5; color: #3b4558">{{ x.text }}</span>
+</div>
+</sc-for>
+</div>
+<div style="border-top: 2px solid #0f1f3d; padding-top: 14px">
+<h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 24px">State AI bills by session</h3>
+<div style="display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 8px; align-items: end; height: 230px; margin-top: 20px; border-bottom: 1px solid #0f1f3d">
+<sc-for list="{{ years }}" as="y" hint-placeholder-count="11">
+<div style="display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 6px">
+<span style="font-size: 12px; color: #3b4558">{{ y.n }}</span>
+<span style="{{ y.bar }}"></span>
+</div>
+</sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 8px; margin-top: 8px">
+<sc-for list="{{ years }}" as="y" hint-placeholder-count="11">
+<span style="text-align: center; font-size: 11.5px; color: #5b6578; white-space: pre-line">{{ y.year }}</span>
+</sc-for>
+</div>
+<p style="margin: 14px 0 0; font-size: 13px; color: #5b6578">* 2027 counts bills prefiled so far. The session has not started.</p>
+</div>
+</div>
+</section>
+
+<section style="margin-top: 56px">
+<h2 style="margin: 0; padding: 14px 0 16px; border-top: 2px solid #0f1f3d; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 26px">Where state and local attention differ</h2>
+<div style="display: flex; gap: 20px; font-size: 13px; color: #5b6578; padding-bottom: 12px">
+<span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #0f1f3d"></span>State bills</span>
+<span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #6f9fd8"></span>Local records</span>
+</div>
+<sc-for list="{{ topics }}" as="t" hint-placeholder-count="9">
+<div style="display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr) 90px; gap: 16px; align-items: center; padding: 7px 0; font-size: 14px">
+<span>{{ t.name }}</span>
+<div style="position: relative; height: 12px; border-bottom: 1px solid #e6eaf0">
+<span style="{{ t.bar }}"></span>
+<span style="{{ t.dotS }}"></span>
+<span style="{{ t.dotL }}"></span>
+</div>
+<span style="text-align: right; color: #5b6578; font-size: 13px">{{ t.label }}</span>
+</div>
+</sc-for>
+<p style="margin: 18px 0 0; font-size: 13.5px; color: #5b6578; max-width: 600px">Share of records carrying each topic, state then local. Widest differences come first. A record can carry several topics.</p>
+</section>
+<p style="margin: 40px 0 0; font-size: 13px; color: #5b6578; max-width: 640px">A place with no records may simply have little AI discussion, and places marked not covered have no source yet. Records matched by keyword may not be about AI until they are reviewed.</p>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2960}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var CELL = {
+      '3': 'background:#e6eef9;border:1px solid #e6eef9',
+      '2': 'background:#8fb3de;border:1px solid #8fb3de',
+      '1': 'background:#4a7cbf;border:1px solid #4a7cbf',
+      '0': 'background:#3a4a66;border:1px solid #3a4a66',
+      '-1': 'background:transparent;border:1px dashed #5a6a86'
+    };
+    var cell = function (v) { return 'display:inline-block;width:16px;height:16px;border-radius:3px;box-sizing:border-box;' + CELL[String(v)]; };
+    var raw = [{"state":"Maryland","total":"221 records","rows":[{"r":"Baltimore","c":[-1,3,-1,1,0,0]},{"r":"Suburban Washington","c":[2,1,3]},{"r":"Southern Maryland","c":[1,0,-1]},{"r":"Western Maryland","c":[-1,-1,-1]},{"r":"Upper Eastern Shore","c":[0,-1,-1,0,0]},{"r":"Lower Eastern Shore","c":[-1,-1,-1,-1]}]},{"state":"Virginia","total":"165 records","rows":[{"r":"Northern","c":[1,2,-1,-1,1,-1,1,1,0,0,1,1,-1,3,-1,1,-1,-1]},{"r":"Central","c":[2,-1,-1,-1,-1,-1,0,-1,-1,0,0,-1,0,0,-1,0,-1,-1,-1,0,0,-1,-1,2]},{"r":"Hampton Roads","c":[0,-1,2,-1,-1,-1,-1,0,0,0,0,0,-1,-1,1]},{"r":"Eastern","c":[-1,-1,-1,-1,0,-1,-1,-1,-1]},{"r":"Valley","c":[-1,-1,-1,-1,-1,1,2,-1,-1,-1,-1,0,0,-1,0,-1]},{"r":"West Central","c":[-1,-1,-1,0,-1,-1,-1,1,-1,0,1,-1,0,1,-1,0]},{"r":"Southside","c":[-1,-1,-1,-1,-1,-1,0,-1,0,0,-1,0,-1,-1,-1,0,-1,-1,-1]},{"r":"Southwest","c":[-1,0,-1,0,-1,-1,0,-1,-1,0,0,-1,-1,-1,0,0]}]}];
+    var atlas = raw.map(function (s) {
+      return { state: s.state, total: s.total, rows: s.rows.map(function (r) { return { r: r.r, cells: r.c.map(function (v) { return { style: cell(v) }; }) }; }) };
+    });
+    var legend = [[3, '20 or more'], [2, '5 to 19'], [1, '1 to 4'], [0, 'none found'], [-1, 'not covered yet']].map(function (x) { return { style: cell(x[0]).replace('16px;height:16px', '11px;height:11px'), label: x[1] }; });
+    var enacted = 'font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#1f6b45';
+    var pending = 'font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#9a4d0b';
+    var bills = [
+      { stage: 'Enacted', state: 'Maryland', num: 'SB 720 (2026)', date: 'May 26, 2026', title: 'Education: Artificial Intelligence Guidelines, Professional Development, and Collaborative (Artificial Intelligence Ready Schools Act)', status: 'Approved by the Governor, Chapter 634' },
+      { stage: 'Enacted', state: 'Maryland', num: 'SB 597 (2026)', date: 'May 26, 2026', title: 'Higher Education: Maryland Artificial Intelligence Partnership', status: 'Approved by the Governor, Chapter 633' },
+      { stage: 'Enacted', state: 'Maryland', num: 'SB 8 (2026)', date: 'May 12, 2026', title: 'Criminal Law: Identity Fraud, Artificial Intelligence and Deepfake Representations', status: 'Approved by the Governor, Chapter 445' },
+      { stage: 'Pending', state: 'Virginia', num: 'SB 365 (2027)', date: 'Jul 21, 2026', title: 'Fostering Access, Innovation, and Responsibility in Artificial Intelligence Act; established', status: 'Continued from last session' },
+      { stage: 'Enacted', state: 'Virginia', num: 'HB 1186 (2026)', date: 'Apr 13, 2026', title: 'Artificial intelligence; use of systems for student instruction', status: 'Approved by the Governor, Chapter 937 (effective 7/1/2026)' },
+      { stage: 'Enacted', state: 'Virginia', num: 'SB 394 (2026)', date: 'Apr 13, 2026', title: 'Artificial intelligence; use of systems for student instruction', status: 'Approved by the Governor, Chapter 943 (effective 7/1/2026)' }
+    ].map(function (b) { b.stageStyle = b.stage === 'Enacted' ? enacted : pending; return b; });
+    var meetings = [
+      { place: 'Spotsylvania County, VA', date: 'Oct 13, 2026', body: 'Board of Supervisors meeting', kind: 'Agenda', before: 'Approval of ', kw: 'Generative AI', after: ' Policy Agreement' },
+      { place: 'Hampton, VA', date: 'Sep 23, 2026', body: 'City Council Legislative Session', kind: 'Agenda', before: 'Tour of Hampton University’s Digital ', kw: 'Artificial Intelligence', after: ' Immersive Experience Academy' },
+      { place: 'Prince George’s County, MD', date: 'Sep 14, 2026', body: 'Education and Workforce Development Committee', kind: 'Agenda', before: '', kw: 'AI', after: ' Platforms Available to Students, Families, and Educators (PGCPS)' },
+      { place: 'Richmond, VA', date: 'Jul 28, 2026', body: 'Public Safety Standing Committee', kind: 'Agenda', before: 'A general overview of the city’s use of ', kw: 'AI', after: ', currently used only for non-emergency calls' },
+      { place: 'Richmond, VA', date: 'Jul 13, 2026', body: 'City Council meeting', kind: 'Agenda', before: 'Emerging early stage issues related to ', kw: 'artificial intelligence', after: ', data centers, and cannabis regulations' },
+      { place: 'Baltimore, MD', date: 'Jul 13, 2026', body: 'Baltimore City Council meeting', kind: 'Agenda', before: 'Rental Dwellings: Pricing ', kw: 'Algorithm', after: ' Use Disclosure' }
+    ];
+    var T = [['Energy, land use and data centers', 10, 65], ['Data privacy and security', 24, 12], ['Elections and information integrity', 10, 1], ['Government use of AI', 25, 17], ['Policing and surveillance', 25, 18], ['Health and human services', 14, 7], ['Workforce and economic development', 25, 28], ['Education', 17, 15], ['Children and youth safety', 14, 14]];
+    var pos = function (v) { return (v / 70 * 100).toFixed(1); };
+    var dot = function (v, c) { return 'position:absolute;top:0;left:calc(' + pos(v) + '% - 6px);width:12px;height:12px;border-radius:50%;background:' + c; };
+    var topics = T.map(function (t) {
+      var lo = Math.min(t[1], t[2]), hi = Math.max(t[1], t[2]);
+      return { name: t[0], label: t[1] + '% · ' + t[2] + '%',
+        bar: 'position:absolute;top:5px;height:2px;background:#aab4c4;left:' + pos(lo) + '%;width:' + (pos(hi) - pos(lo)).toFixed(1) + '%',
+        dotS: dot(t[1], '#0f1f3d'), dotL: dot(t[2], '#6f9fd8') };
+    });
+    var Y = [[2017, 3], [2018, 3], [2019, 5], [2020, 13], [2021, 8], [2022, 9], [2023, 10], [2024, 27], [2025, 42], [2026, 57], [2027, 8]];
+    var years = Y.map(function (y) { var pre = y[0] === 2027; return { year: pre ? '2027*' : String(y[0]), n: y[1], bar: 'display:block;width:100%;max-width:36px;box-sizing:border-box;height:' + Math.round(y[1] / 57 * 180) + 'px;' + (pre ? 'background:repeating-linear-gradient(45deg,#ffffff 0 3px,#8fb3de 3px 5px);border:1px solid #2f5f9e' : 'background:#2f5f9e') }; });
+    var findings = [
+      { n: '57', text: 'AI bills in the 2026 session, up from 10 in 2023. The number has grown every session since.' },
+      { n: '27', text: 'State bills have become law. Most others died in committee or have no final action yet.' },
+      { n: '65%', text: 'of local records touch energy, land use or data centers, the leading local topic by far.' },
+      { n: '17', text: 'of 34 local places put AI on a formal agenda. Elsewhere it came up only in discussion.' }
+    ];
+    return {
+      years: years, findings: findings,
+      figures: [{ n: '386', label: 'records' }, { n: '185', label: 'state bills' }, { n: '34', label: 'local places' }, { n: '14', label: 'in the last 30 days' }],
+      atlas: atlas, legend: legend, bills: bills, meetings: meetings, topics: topics
+    };
+  }
+}
+</script>
+</body>
+</html>

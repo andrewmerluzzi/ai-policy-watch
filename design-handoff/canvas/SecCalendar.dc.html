@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Calendar section</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2f5f9e}a:hover{color:#0f1f3d}
+</style>
+</helmet>
+<div style="width: 1280px; box-sizing: border-box; padding: 56px 64px 72px; background: #ffffff; font-family: 'IBM Plex Sans', Arial, sans-serif; color: #0f1f3d">
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2f5f9e">All levels</p>
+<h1 style="margin: 6px 0 6px; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 34px">Calendar</h1>
+<p style="margin: 0; font-size: 15px; color: #5b6578; max-width: 640px; width: 692px; height: 43px">Meetings and bill actions by day, so the team can see what is coming and plan when to weigh in.</p>
+
+<div style="display: inline-flex; gap: 2px; border: 1px solid #d8dee8; border-radius: 999px; padding: 3px; margin-top: 28px">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="5">
+<button type="button" style="{{ t.style }}">{{ t.label }}<span style="margin-left: 6px; font-size: 12px; opacity: 0.75">{{ t.n }}</span></button>
+</sc-for>
+</div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 40px; margin-top: 24px; align-items: start">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; border-bottom: 2px solid #0f1f3d">
+<h2 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 26px">November 2026</h2>
+<div style="display: flex; gap: 8px">
+<button type="button" aria-label="Previous month" style="width: 40px; height: 40px; border: 1px solid #0f1f3d; background: #ffffff; color: #0f1f3d; cursor: pointer; display: grid; place-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button>
+<button type="button" style="height: 40px; padding: 0 14px; border: 1px solid #0f1f3d; background: #ffffff; color: #0f1f3d; font: 600 14px 'IBM Plex Sans', Arial, sans-serif; cursor: pointer">Today</button>
+<button type="button" aria-label="Next month" style="width: 40px; height: 40px; border: 1px solid #0f1f3d; background: #ffffff; color: #0f1f3d; cursor: pointer; display: grid; place-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5b6578">
+<sc-for list="{{ weekdays }}" as="w" hint-placeholder-count="7"><span style="padding: 10px 8px">{{ w }}</span></sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border-top: 1px solid #d8dee8; border-left: 1px solid #d8dee8">
+<sc-for list="{{ cells }}" as="c" hint-placeholder-count="42">
+<button type="button" style="{{ c.style }}">
+<span style="{{ c.numStyle }}">{{ c.day }}</span>
+<span style="display: block; margin-top: 6px; font-size: 12px; line-height: 1.35; color: #0f1f3d; font-weight: 600">{{ c.m }}</span>
+<span style="display: block; font-size: 12px; line-height: 1.35; color: #5b6578">{{ c.a }}</span>
+</button>
+</sc-for>
+</div>
+</div>
+
+<aside style="border-top: 2px solid #0f1f3d; padding-top: 14px">
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #5b6578">Thursday</p>
+<h2 style="margin: 4px 0 14px; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 26px">November 19</h2>
+<sc-for list="{{ day }}" as="e" hint-placeholder-count="2">
+<a href="#" style="display: block; padding: 14px 0; border-top: 1px solid #d8dee8; color: #0f1f3d; text-decoration: none">
+<span style="display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase">{{ e.place }} <span style="color: #2f5f9e; margin-left: 8px">{{ e.kind }}</span></span>
+<span style="display: block; margin-top: 4px; font-family: 'Libre Caslon Text', Georgia, serif; font-size: 17px">{{ e.title }}</span>
+<span style="display: block; margin-top: 4px; font-size: 13.5px; color: #3b4558">{{ e.note }}</span>
+</a>
+</sc-for>
+<div style="margin-top: 18px; padding: 14px 16px; background: #f6f8fb; font-size: 13.5px; line-height: 1.5; color: #3b4558">Past meetings link to their agenda and recording. Future meetings show up as soon as an agenda is posted.</div>
+</aside>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1180}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var tab = function (label, n, on) { return { label: label, n: n, style: 'border:0;border-radius:999px;padding:5px 14px;font:500 13.5px \'IBM Plex Sans\',Arial,sans-serif;cursor:pointer;background:' + (on ? '#0f1f3d' : 'transparent') + ';color:' + (on ? '#ffffff' : '#5b6578') }; };
+    var EV = { 4: [2, 0], 9: [1, 0], 10: [1, 0], 12: [1, 0], 16: [1, 0], 17: [1, 9], 18: [1, 0], 19: [2, 0], 23: [1, 0], 24: [1, 0] };
+    var cells = [];
+    for (var n = 0; n < 42; n++) {
+      var inMonth = n >= 6 && n < 36, day = inMonth ? n - 5 : (n < 6 ? 26 + n : n - 35);
+      var e = inMonth ? EV[day] : null, sel = inMonth && day === 19, today = inMonth && day === 27;
+      cells.push({
+        day: day,
+        m: e && e[0] ? e[0] + (e[0] === 1 ? ' meeting' : ' meetings') : '',
+        a: e && e[1] ? e[1] + ' bill actions' : '',
+        style: 'display:block;text-align:left;min-height:96px;padding:8px;border:0;border-right:1px solid #d8dee8;border-bottom:1px solid #d8dee8;font:400 14px \'IBM Plex Sans\',Arial,sans-serif;cursor:pointer;color:#0f1f3d;' +
+          (sel ? 'background:#e8f0fa;box-shadow:inset 0 0 0 2px #0f1f3d;' : e ? 'background:#f6f8fb;' : 'background:#ffffff;') + (inMonth ? '' : 'color:#a2abba;'),
+        numStyle: today ? 'display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#0f1f3d;color:#ffffff;font-weight:600;font-size:13px' : 'display:inline-block;font-weight:600;font-size:13.5px;' + (inMonth ? '' : 'color:#a2abba')
+      });
+    }
+    return {
+      tabs: [tab('Docket', 386), tab('Calendar', 12, true), tab('Review queue', 93), tab('People', 107), tab('Sources', 16)],
+      weekdays: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+      cells: cells,
+      day: [
+        { place: 'Franklin County, VA', kind: 'Meeting', title: 'Board of Supervisors', note: 'Agenda: Discussion of Data Center Panel Held on October 21' },
+        { place: 'Montgomery County, MD', kind: 'Meeting', title: 'Planning Board', note: 'AI came up in four passages of the transcript. Needs review.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

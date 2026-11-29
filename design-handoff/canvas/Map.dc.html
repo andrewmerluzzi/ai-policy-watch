@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Map</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2f5f9e}a:hover{color:#0f1f3d}
+</style>
+</helmet>
+<div style="font-family: 'IBM Plex Sans', Arial, sans-serif; color: #0f1f3d; background: #ffffff; min-height: 100%">
+
+<div style="background: #0f1f3d; color: #ffffff">
+<header style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px">
+<img src="/_blob/1ea196b1ccb2099ccb962c0d606a90cd" alt="Beeck Center for Social Impact + Innovation" style="display: block; height: 38px; width: auto">
+<div style="width: 1px; height: 40px; background: rgba(255,255,255,0.3)"></div>
+<img src="/_blob/01b92f955d8ffb8708e211744126c083" alt="Georgetown University" style="display: block; height: 32px; width: auto">
+</div>
+<nav style="display: flex; gap: 28px; font-size: 15px">
+<a href="Main.dc.html" style="color: #ffffff; text-decoration: none; padding: 6px 0">Home</a>
+<a href="AllLevels.dc.html" style="color: #ffffff; text-decoration: none; padding: 6px 0">All levels</a>
+<a href="Map.dc.html" style="color: #ffffff; text-decoration: none; padding: 6px 0; border-bottom: 2px solid #8fb3de">Map</a>
+</nav>
+</header>
+</div>
+
+<main style="max-width: 1200px; margin: 0 auto; padding: 36px 32px 64px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<div>
+<h1 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 40px">Map</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5b6578">We have a source for 66 of 157 counties and independent cities, and 37 of 345 towns.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="m-state" style="font-size: 11.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5b6578">State</label>
+<select id="m-state" style="appearance: none; -webkit-appearance: none; width: 190px; padding: 9px 12px; border: 1px solid #0f1f3d; border-radius: 0; background: #ffffff; color: #0f1f3d; font: 400 14.5px 'IBM Plex Sans', Arial, sans-serif"><option>All states</option></select>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 48px; margin-top: 32px; align-items: flex-start">
+<div style="flex: 999 1 560px; min-width: 0">
+<img src="/_blob/81ba6ac43f505462f7f1e04422494a53" alt="Map of tracked counties and independent cities, with a navy circle on each place that has records, sized by the number of records" style="display: block; width: 100%; height: auto">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 16px; font-size: 13px; color: #3b4558">
+<sc-for list="{{ legend }}" as="l" hint-placeholder-count="6">
+<span style="display: inline-flex; align-items: center; gap: 7px"><span style="{{ l.style }}"></span>{{ l.label }}</span>
+</sc-for>
+</div>
+<p style="margin: 16px 0 0; font-size: 13px; color: #5b6578; max-width: 520px">Explored means at least one source covers the place. It does not mean every meeting or record there has been read. Boundaries: U.S. Census Bureau, 2024.</p>
+</div>
+<aside style="flex: 1 1 300px; min-width: 0; border-top: 2px solid #0f1f3d; padding-top: 18px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5b6578">Selected place</p>
+<h2 style="margin: 6px 0 0; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 26px">Prince George&#39;s County, MD</h2>
+<p style="margin: 6px 0 0; font-size: 14px; color: #3b4558">33 records from the county council (Legistar) and meeting transcripts (Hamlet).</p>
+<h3 style="margin: 20px 0 2px; font-size: 14px; font-weight: 700">Latest</h3>
+<sc-for list="{{ latest }}" as="x" hint-placeholder-count="3">
+<a href="AllLevels.dc.html" style="display: block; padding: 11px 0; border-bottom: 1px solid #d8dee8; color: #0f1f3d; text-decoration: none">
+<span style="display: block; font-size: 12.5px; color: #5b6578">{{ x.meta }}</span>
+<span style="display: block; margin-top: 3px; font-family: 'Libre Caslon Text', Georgia, serif; font-size: 15.5px; line-height: 1.35">{{ x.title }}</span>
+</a>
+</sc-for>
+<a href="AllLevels.dc.html" style="display: inline-block; margin-top: 14px; padding: 9px 16px; border: 1px solid #0f1f3d; color: #0f1f3d; font-size: 14px; font-weight: 600; text-decoration: none">See all 33 records</a>
+<h3 style="margin: 32px 0 6px; font-size: 14px; font-weight: 700">Most records</h3>
+<sc-for list="{{ top }}" as="t" hint-placeholder-count="6">
+<a href="AllLevels.dc.html" style="display: flex; justify-content: space-between; padding: 11px 0; border-bottom: 1px solid #d8dee8; font-size: 14.5px; color: #0f1f3d; text-decoration: none"><span>{{ t.name }}</span><span style="font-weight: 600">{{ t.n }}</span></a>
+</sc-for>
+</aside>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1060}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var box = 'display:inline-block;width:13px;height:13px;box-sizing:border-box;';
+    return {
+      legend: [
+        { style: 'display:inline-block;width:20px;height:20px;border-radius:50%;background:rgba(19,41,75,.85)', label: '20 or more records' },
+        { style: 'display:inline-block;width:13px;height:13px;border-radius:50%;background:rgba(19,41,75,.85)', label: '5 to 19' },
+        { style: 'display:inline-block;width:8px;height:8px;border-radius:50%;background:rgba(19,41,75,.85)', label: '1 to 4' },
+        { style: box + 'background:#dfe7f1', label: 'explored' },
+        { style: box + 'background:#f0f2f5;border:1px solid #d8dee8', label: 'not explored yet' }
+      ],
+      latest: [
+        { meta: 'Oct 27, 2026 \u00b7 County Council \u00b7 Letter', title: 'Proposed letter to the County Executive and Chief of Police on Flock Safety cameras and similar surveillance technologies' },
+        { meta: 'Sep 14, 2026 \u00b7 Education and Workforce Development Committee', title: 'AI Platforms Available to Students, Families, and Educators (PGCPS)' },
+        { meta: 'Aug 13, 2026 \u00b7 Education and Workforce Development Committee', title: 'AI Pathways at Local Higher Education Institutions: Bowie State University' }
+      ],
+      top: [
+        { name: 'Prince George’s County, MD', n: 33 }, { name: 'Baltimore, MD', n: 25 }, { name: 'Prince William County, VA', n: 24 },
+        { name: 'Richmond, VA', n: 14 }, { name: 'Annapolis, MD', n: 10 }, { name: 'Arlington County, VA', n: 9 }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

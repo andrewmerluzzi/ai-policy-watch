@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Docket section</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2f5f9e}a:hover{color:#0f1f3d}
+</style>
+</helmet>
+<div style="width: 1280px; box-sizing: border-box; padding: 56px 64px 72px; background: #ffffff; font-family: 'IBM Plex Sans', Arial, sans-serif; color: #0f1f3d">
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2f5f9e">All levels</p>
+<h1 style="margin: 6px 0 6px; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 34px">Docket</h1>
+<p style="margin: 0; font-size: 15px; color: #5b6578; max-width: 640px">Every record as a list, newest first. Open a record to see where it stands, its full history and what the team is doing about it.</p>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 28px">
+<div style="display: inline-flex; gap: 2px; border: 1px solid #d8dee8; border-radius: 999px; padding: 3px">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="5">
+<button type="button" style="{{ t.style }}">{{ t.label }}<span style="margin-left: 6px; font-size: 12px; opacity: 0.75">{{ t.n }}</span></button>
+</sc-for>
+</div>
+<span style="font-size: 13.5px; color: #5b6578">Sort by <strong style="color: #0f1f3d">Newest</strong></span>
+</div>
+
+<div style="margin-top: 18px; border-top: 2px solid #0f1f3d">
+<article style="display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 24px; padding: 18px 0; border-bottom: 1px solid #d8dee8">
+<div style="font-size: 13px; color: #5b6578">Nov 24, 2026</div>
+<div>
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; display: flex; gap: 12px"><span>Harrisonburg, VA</span><span style="color: #2f5f9e">Meeting</span><span style="color: #9a4d0b">Needs review</span></div>
+<h3 style="margin: 6px 0 4px; font-family: 'Libre Caslon Text', Georgia, serif; font-size: 18px">City Council meeting</h3>
+<p style="margin: 0; font-size: 14px; color: #3b4558">AI came up in three passages of the transcript.</p>
+</div>
+</article>
+
+<article style="padding: 22px 0 28px; border-bottom: 1px solid #d8dee8; background: #f6f8fb; margin: 0 -24px; padding-left: 24px; padding-right: 24px">
+<div style="display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 2px; font-size: 13px; color: #5b6578"><span>May 26, 2026</span><strong style="color: #0f1f3d">SB 720 (2026)</strong></div>
+<div>
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; display: flex; gap: 12px"><span>Maryland</span><span style="color: #2f5f9e">State bill</span><span style="color: #1f6b45">Enacted</span></div>
+<h3 style="margin: 6px 0 4px; font-family: 'Libre Caslon Text', Georgia, serif; font-size: 22px; line-height: 1.3">Education: Artificial Intelligence Guidelines, Professional Development, and Collaborative</h3>
+<p style="margin: 0; font-size: 14px; color: #3b4558">Sponsors: Hester, Attar, Brooks, Feldman, Harris, Watson</p>
+
+<ol aria-label="Stage" style="list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0">
+<sc-for list="{{ stages }}" as="s" hint-placeholder-count="5">
+<li style="border-top: 4px solid #2f5f9e; padding-top: 10px; margin-right: 4px">
+<span style="display: block; font-size: 13.5px; font-weight: 600">{{ s.name }}</span>
+<span style="display: block; font-size: 12.5px; color: #5b6578">{{ s.date }}</span>
+</li>
+</sc-for>
+</ol>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 40px; margin-top: 28px">
+<div>
+<h4 style="margin: 0 0 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #5b6578">Timeline</h4>
+<sc-for list="{{ timeline }}" as="h" hint-placeholder-count="6">
+<div style="display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid #d8dee8; font-size: 14px">
+<span style="color: #5b6578">{{ h.date }}</span>
+<span><strong style="font-weight: 600">{{ h.action }}</strong><span style="display: block; font-size: 13px; color: #5b6578">{{ h.body }}</span></span>
+</div>
+</sc-for>
+<a href="#" style="display: inline-block; margin-top: 12px; font-size: 14px; font-weight: 600">Open on Open States</a>
+</div>
+<div style="border-top: 2px solid #0f1f3d; padding-top: 14px">
+<h4 style="margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #5b6578">Team</h4>
+<label for="team-status" style="display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px">Status</label>
+<select id="team-status" style="appearance: none; -webkit-appearance: none; width: 100%; padding: 9px 12px; border: 1px solid #0f1f3d; border-radius: 0; background: #ffffff; font: 400 14.5px 'IBM Plex Sans', Arial, sans-serif; color: #0f1f3d"><option>Watching</option></select>
+<p style="margin: 14px 0 0; font-size: 13.5px; color: #5b6578">Nobody owns this yet.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px">
+<button type="button" style="padding: 9px 16px; border: 0; background: #0f1f3d; color: #ffffff; font: 600 14px 'IBM Plex Sans', Arial, sans-serif; border-radius: 999px; cursor: pointer">Take it</button>
+<button type="button" style="padding: 9px 16px; border: 1px solid #0f1f3d; background: #ffffff; color: #0f1f3d; font: 600 14px 'IBM Plex Sans', Arial, sans-serif; cursor: pointer">Add note</button>
+<button type="button" style="padding: 9px 16px; border: 1px solid #0f1f3d; background: #ffffff; color: #0f1f3d; font: 600 14px 'IBM Plex Sans', Arial, sans-serif; cursor: pointer">Draft a comment</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="3">
+<article style="display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 24px; padding: 18px 0; border-bottom: 1px solid #d8dee8">
+<div style="display: flex; flex-direction: column; gap: 2px; font-size: 13px; color: #5b6578"><span>{{ r.date }}</span><strong style="color: #0f1f3d">{{ r.num }}</strong></div>
+<div>
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; display: flex; gap: 12px"><span>{{ r.place }}</span><span style="color: #2f5f9e">{{ r.kind }}</span></div>
+<h3 style="margin: 6px 0 4px; font-family: 'Libre Caslon Text', Georgia, serif; font-size: 18px; line-height: 1.35">{{ r.title }}</h3>
+<p style="margin: 0; font-size: 14px; color: #3b4558">{{ r.text }}</p>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1500}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var tab = function (label, n, on) { return { label: label, n: n, style: 'border:0;border-radius:999px;padding:5px 14px;font:500 13.5px \'IBM Plex Sans\',Arial,sans-serif;cursor:pointer;background:' + (on ? '#0f1f3d' : 'transparent') + ';color:' + (on ? '#ffffff' : '#5b6578') }; };
+    return {
+      tabs: [tab('Docket', 386, true), tab('Calendar', 12), tab('Review queue', 93), tab('People', 107), tab('Sources', 16)],
+      stages: [{ name: 'Introduced', date: 'Feb 6' }, { name: 'Committee', date: 'Feb 26' }, { name: 'Passed one chamber', date: 'Mar 20' }, { name: 'Passed both', date: 'Apr 13' }, { name: 'Enacted', date: 'May 26' }],
+      timeline: [
+        { date: 'May 26, 2026', action: 'Approved by the Governor, Chapter 634', body: 'Office of the Governor' },
+        { date: 'Apr 13, 2026', action: 'Third reading passed', body: 'House' },
+        { date: 'Apr 1, 2026', action: 'Hearing', body: 'House Ways and Means Committee' },
+        { date: 'Mar 20, 2026', action: 'Third reading passed', body: 'Senate' },
+        { date: 'Feb 26, 2026', action: 'Hearing', body: 'Senate Education, Energy, and the Environment Committee' },
+        { date: 'Feb 6, 2026', action: 'First reading', body: 'Senate' }
+      ],
+      rows: [
+        { date: 'May 26, 2026', num: 'SB 597 (2026)', place: 'Maryland', kind: 'State bill', title: 'Higher Education: Maryland Artificial Intelligence Partnership', text: 'Approved by the Governor, Chapter 633' },
+        { date: 'May 12, 2026', num: 'SB 8 (2026)', place: 'Maryland', kind: 'State bill', title: 'Criminal Law: Identity Fraud, Artificial Intelligence and Deepfake Representations', text: 'Approved by the Governor, Chapter 445' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

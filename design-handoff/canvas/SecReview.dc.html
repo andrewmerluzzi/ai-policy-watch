@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Review queue section</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2f5f9e}a:hover{color:#0f1f3d}
+</style>
+</helmet>
+<div style="width: 1280px; box-sizing: border-box; padding: 56px 64px 72px; background: #ffffff; font-family: 'IBM Plex Sans', Arial, sans-serif; color: #0f1f3d">
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2f5f9e">All levels</p>
+<h1 style="margin: 6px 0 6px; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 34px">Review queue</h1>
+<p style="margin: 0; font-size: 15px; color: #5b6578; max-width: 680px">Records the keyword search was not sure about. Read the passages, then keep the record or mark it as not about AI. Each decision is shared with the team.</p>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 28px">
+<div style="display: inline-flex; gap: 2px; border: 1px solid #d8dee8; border-radius: 999px; padding: 3px">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="5">
+<button type="button" style="{{ t.style }}">{{ t.label }}<span style="margin-left: 6px; font-size: 12px; opacity: 0.75">{{ t.n }}</span></button>
+</sc-for>
+</div>
+<span style="font-size: 14px; color: #5b6578"><strong style="color: #0f1f3d">93</strong> waiting · <strong style="color: #0f1f3d">0</strong> checked this week</span>
+</div>
+
+<div style="display: grid; grid-template-columns: 360px minmax(0, 1fr); gap: 40px; margin-top: 24px; align-items: start">
+<div style="border-top: 2px solid #0f1f3d">
+<sc-for list="{{ queue }}" as="q" hint-placeholder-count="6">
+<button type="button" style="{{ q.style }}">
+<span style="display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase">{{ q.place }}</span>
+<span style="display: block; margin-top: 3px; font-family: 'Libre Caslon Text', Georgia, serif; font-size: 16px">{{ q.body }}</span>
+<span style="display: block; margin-top: 3px; font-size: 13px; color: #5b6578">{{ q.date }} · {{ q.why }}</span>
+</button>
+</sc-for>
+<p style="margin: 14px 0 0; font-size: 13.5px; color: #5b6578">Showing 6 of 93</p>
+</div>
+
+<div style="border-top: 2px solid #0f1f3d; padding-top: 18px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase">Montgomery County, MD <span style="color: #2f5f9e; margin-left: 8px">Meeting</span></p>
+<h2 style="margin: 6px 0 4px; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 28px">Planning Board meeting</h2>
+<p style="margin: 0; font-size: 14px; color: #5b6578">November 19, 2026 · AI came up in four passages of the transcript</p>
+
+<div style="margin-top: 20px">
+<sc-for list="{{ passages }}" as="p" hint-placeholder-count="4">
+<div style="display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid #d8dee8">
+<span style="font-size: 13px; font-weight: 600; color: #2f5f9e">{{ p.at }}</span>
+<div>
+<span style="display: block; font-size: 13px; font-weight: 600; color: #5b6578">{{ p.who }}</span>
+<q style="display: block; margin-top: 4px; font-family: 'Libre Caslon Text', Georgia, serif; font-size: 16px; line-height: 1.55; color: #0f1f3d">{{ p.text }}</q>
+</div>
+</div>
+</sc-for>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 22px; padding-top: 18px; border-top: 2px solid #0f1f3d">
+<button type="button" style="padding: 11px 20px; border: 0; background: #0f1f3d; color: #ffffff; font: 600 14.5px 'IBM Plex Sans', Arial, sans-serif; border-radius: 999px; cursor: pointer">Keep: about AI</button>
+<button type="button" style="padding: 11px 20px; border: 1px solid #0f1f3d; background: #ffffff; color: #0f1f3d; font: 600 14.5px 'IBM Plex Sans', Arial, sans-serif; cursor: pointer">Not about AI</button>
+<button type="button" style="padding: 11px 6px; border: 0; background: none; color: #2f5f9e; font: 600 14.5px 'IBM Plex Sans', Arial, sans-serif; cursor: pointer">Skip for now</button>
+<a href="#" style="margin-left: auto; font-size: 14px; font-weight: 600">Watch the recording</a>
+</div>
+<p style="margin: 14px 0 0; font-size: 12.5px; color: #5b6578">Source: Hamlet (myhamlet.com)</p>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var tab = function (label, n, on) { return { label: label, n: n, style: 'border:0;border-radius:999px;padding:5px 14px;font:500 13.5px \'IBM Plex Sans\',Arial,sans-serif;cursor:pointer;background:' + (on ? '#0f1f3d' : 'transparent') + ';color:' + (on ? '#ffffff' : '#5b6578') }; };
+    var Q = [
+      ['Harrisonburg, VA', 'City Council', 'Nov 24', '3 passages'],
+      ['Montgomery County, MD', 'Planning Board', 'Nov 19', '4 passages', true],
+      ['Leesburg, VA', 'Tree Commission', 'Nov 17', '3 passages'],
+      ['Fairfax, VA', 'City Council', 'Nov 10', '3 passages'],
+      ['Ashland, VA', 'Town Council', 'Nov 4', '4 passages'],
+      ['Leesburg, VA', 'Technology and Communications Commission', 'Nov 4', '7 passages']
+    ];
+    return {
+      tabs: [tab('Docket', 386), tab('Calendar', 12), tab('Review queue', 93, true), tab('People', 107), tab('Sources', 16)],
+      queue: Q.map(function (q) {
+        return { place: q[0], body: q[1], date: q[2], why: q[3],
+          style: 'display:block;width:100%;text-align:left;padding:14px 14px 14px 16px;border:0;border-bottom:1px solid #d8dee8;font:400 14px \'IBM Plex Sans\',Arial,sans-serif;color:#0f1f3d;cursor:pointer;' + (q[4] ? 'background:#e8f0fa' : 'background:#ffffff') };
+      }),
+      passages: [
+        { at: '0:46:03', who: 'Josh Linden', text: '…tacking on licenses for Microsoft’s AI capabilities. I was wondering, do you happen to know how many of those licenses we now have commission-wide?' },
+        { at: '4:56:32', who: 'Mitra Pedoeem', text: 'I would like us to see the Parks Department the pioneer of using the AI as much as possible and allowed within our policies.' },
+        { at: '4:59:53', who: 'Speaker not identified', text: 'Alex and I have the privilege of sitting on the commission’s AI advisory committee. We are going to be leaving this at 2 o’clock to be attending AI workforce training.' },
+        { at: '5:02:11', who: 'Artie Harris', text: 'We need to have another session to talk more in detail how you are using AI, but this is wonderful.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>People section</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2f5f9e}a:hover{color:#0f1f3d}
+</style>
+</helmet>
+<div style="width: 1280px; box-sizing: border-box; padding: 56px 64px 72px; background: #ffffff; font-family: 'IBM Plex Sans', Arial, sans-serif; color: #0f1f3d">
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2f5f9e">All levels</p>
+<h1 style="margin: 6px 0 6px; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 34px">People</h1>
+<p style="margin: 0; font-size: 15px; color: #5b6578; max-width: 680px">The legislators and officials behind the most AI activity. Use it to find who to brief before a hearing or a vote.</p>
+
+<div style="display: inline-flex; gap: 2px; border: 1px solid #d8dee8; border-radius: 999px; padding: 3px; margin-top: 28px">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="5">
+<button type="button" style="{{ t.style }}">{{ t.label }}<span style="margin-left: 6px; font-size: 12px; opacity: 0.75">{{ t.n }}</span></button>
+</sc-for>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px; margin-top: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="p-q" style="font-size: 11.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5b6578">Find a person</label>
+<input id="p-q" type="search" placeholder="Name or place" style="width: 280px; padding: 9px 12px; border: 1px solid #0f1f3d; border-radius: 0; font: 400 14.5px 'IBM Plex Sans', Arial, sans-serif; color: #0f1f3d">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="p-role" style="font-size: 11.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5b6578">Role</label>
+<select id="p-role" style="appearance: none; -webkit-appearance: none; width: 190px; padding: 9px 12px; border: 1px solid #0f1f3d; border-radius: 0; background: #ffffff; font: 400 14.5px 'IBM Plex Sans', Arial, sans-serif; color: #0f1f3d"><option>Bill sponsors</option></select>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="p-state" style="font-size: 11.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5b6578">State</label>
+<select id="p-state" style="appearance: none; -webkit-appearance: none; width: 190px; padding: 9px 12px; border: 1px solid #0f1f3d; border-radius: 0; background: #ffffff; font: 400 14.5px 'IBM Plex Sans', Arial, sans-serif; color: #0f1f3d"><option>All states</option></select>
+</div>
+</div>
+
+<table style="width: 100%; margin-top: 28px; border-collapse: collapse; font-size: 14.5px">
+<thead>
+<tr style="border-bottom: 2px solid #0f1f3d; text-align: left; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: #5b6578">
+<th scope="col" style="padding: 10px 12px 10px 0; font-weight: 600">Name</th>
+<th scope="col" style="padding: 10px 12px; font-weight: 600">Legislature</th>
+<th scope="col" style="padding: 10px 12px; font-weight: 600; text-align: right">AI bills led</th>
+<th scope="col" style="padding: 10px 12px; font-weight: 600; text-align: right">Became law</th>
+<th scope="col" style="padding: 10px 0 10px 24px; font-weight: 600">Latest bill</th>
+</tr>
+</thead>
+<tbody>
+<sc-for list="{{ people }}" as="p" hint-placeholder-count="8">
+<tr style="border-bottom: 1px solid #d8dee8">
+<th scope="row" style="padding: 14px 12px 14px 0; text-align: left; font-family: 'Libre Caslon Text', Georgia, serif; font-weight: 400; font-size: 17px">{{ p.name }}</th>
+<td style="padding: 14px 12px; color: #3b4558">{{ p.where }}</td>
+<td style="padding: 14px 12px; text-align: right; font-weight: 600">{{ p.n }}</td>
+<td style="padding: 14px 12px; text-align: right">{{ p.law }}</td>
+<td style="padding: 14px 0 14px 24px; color: #3b4558"><strong style="color: #0f1f3d; font-weight: 600">{{ p.num }}</strong> {{ p.title }}</td>
+</tr>
+</sc-for>
+</tbody>
+</table>
+<p style="margin: 16px 0 0; font-size: 13.5px; color: #5b6578">Showing 8 of 107. Names appear as the legislature lists them. Select a person to see all their bills.</p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1160}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var tab = function (label, n, on) { return { label: label, n: n, style: 'border:0;border-radius:999px;padding:5px 14px;font:500 13.5px \'IBM Plex Sans\',Arial,sans-serif;cursor:pointer;background:' + (on ? '#0f1f3d' : 'transparent') + ';color:' + (on ? '#ffffff' : '#5b6578') }; };
+    var P = [
+      ['Hester', 'Maryland', 18, 5, 'SB 720', 'AI guidelines and professional development in schools'],
+      ['Palakovich Carr', 'Maryland', 11, 0, 'HB 1057', 'AI guidelines and professional development in schools'],
+      ['Love', 'Maryland', 11, 1, 'SB 8', 'Identity fraud, AI and deepfake representations'],
+      ['Kaiser', 'Maryland', 9, 2, 'HB 883', 'AI in behavioral health care'],
+      ['Kaufman', 'Maryland', 9, 2, 'HB 995', 'Behavioral health providers’ use of AI'],
+      ['Hill', 'Maryland', 8, 1, 'HB 1399', 'Consumer reporting agencies’ use of algorithmic systems'],
+      ['Watson', 'Maryland', 8, 3, 'SB 720', 'AI guidelines and professional development in schools'],
+      ['Michelle Lopes Maldonado', 'Virginia', 8, 0, 'HB 635', 'Artificial Intelligence Chatbots Act']
+    ];
+    return {
+      tabs: [tab('Docket', 386), tab('Calendar', 12), tab('Review queue', 93), tab('People', 107, true), tab('Sources', 16)],
+      people: P.map(function (p) { return { name: p[0], where: p[1] + ' General Assembly', n: p[2], law: p[3], num: p[4], title: p[5] }; })
+    };
+  }
+}
+</script>
+</body>
+</html>

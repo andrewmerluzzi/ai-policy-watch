@@ -8,3 +8,4 @@ digest_subject.txt
 health.txt
 alert.md
 *.tmp
+.DS_Store
