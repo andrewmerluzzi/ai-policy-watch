@@ -321028,86 +321028,86 @@
   "sources": {
     "legistar:pg": {
       "label": "Prince George's County, MD council (Legistar)",
-      "last_attempt": "2026-11-27T17:46",
+      "last_attempt": "2026-11-29T19:26",
       "status": "ok",
-      "last_success": "2026-11-27T17:46",
+      "last_success": "2026-11-29T19:26",
       "items": 49
     },
     "manual": {
       "label": "Hand-entered items",
-      "last_attempt": "2026-11-27T17:47",
+      "last_attempt": "2026-11-29T19:27",
       "status": "ok",
-      "last_success": "2026-11-27T17:47",
+      "last_success": "2026-11-29T19:27",
       "items": 2
     },
     "legistar:md-annapolis-city": {
       "label": "Annapolis, MD council (Legistar)",
-      "last_attempt": "2026-11-27T17:47",
+      "last_attempt": "2026-11-29T19:27",
       "status": "ok",
-      "last_success": "2026-11-27T17:47",
+      "last_success": "2026-11-29T19:27",
       "items": 10
     },
     "legistar:md-baltimore-city": {
       "label": "Baltimore, MD council (Legistar)",
-      "last_attempt": "2026-11-27T17:47",
+      "last_attempt": "2026-11-29T19:27",
       "status": "ok",
-      "last_success": "2026-11-27T17:47",
+      "last_success": "2026-11-29T19:27",
       "items": 42
     },
     "legistar:md-rockville-city": {
       "label": "Rockville, MD council (Legistar)",
-      "last_attempt": "2026-11-27T17:47",
+      "last_attempt": "2026-11-29T19:27",
       "status": "ok",
-      "last_success": "2026-11-27T17:47",
+      "last_success": "2026-11-29T19:27",
       "items": 5
     },
     "legistar:va-albemarle-county": {
       "label": "Albemarle County, VA council (Legistar)",
-      "last_attempt": "2026-11-27T17:47",
+      "last_attempt": "2026-11-29T19:27",
       "status": "ok",
-      "last_success": "2026-11-27T17:47",
+      "last_success": "2026-11-29T19:27",
       "items": 8
     },
     "legistar:va-alexandria-city": {
       "label": "Alexandria, VA council (Legistar)",
-      "last_attempt": "2026-11-27T17:47",
+      "last_attempt": "2026-11-29T19:27",
       "status": "ok",
-      "last_success": "2026-11-27T17:47",
+      "last_success": "2026-11-29T19:27",
       "items": 55
     },
     "legistar:va-hampton-city": {
       "label": "Hampton, VA council (Legistar)",
-      "last_attempt": "2026-11-27T17:47",
+      "last_attempt": "2026-11-29T19:27",
       "status": "ok",
-      "last_success": "2026-11-27T17:47",
+      "last_success": "2026-11-29T19:27",
       "items": 17
     },
     "legistar:va-harrisonburg-city": {
       "label": "Harrisonburg, VA council (Legistar)",
-      "last_attempt": "2026-11-27T17:47",
+      "last_attempt": "2026-11-29T19:27",
       "status": "ok",
-      "last_success": "2026-11-27T17:47",
+      "last_success": "2026-11-29T19:27",
       "items": 4
     },
     "legistar:va-norfolk-city": {
       "label": "Norfolk, VA council (Legistar)",
-      "last_attempt": "2026-11-27T17:47",
+      "last_attempt": "2026-11-29T19:27",
       "status": "ok",
-      "last_success": "2026-11-27T17:47",
+      "last_success": "2026-11-29T19:27",
       "items": 0
     },
     "legistar:va-richmond-city": {
       "label": "Richmond, VA council (Legistar)",
-      "last_attempt": "2026-11-27T17:47",
+      "last_attempt": "2026-11-29T19:27",
       "status": "ok",
-      "last_success": "2026-11-27T17:47",
+      "last_success": "2026-11-29T19:27",
       "items": 43
     },
     "legistar:va-vienna-city": {
       "label": "Vienna, VA council (Legistar)",
-      "last_attempt": "2026-11-27T17:47",
+      "last_attempt": "2026-11-29T19:27",
       "status": "ok",
-      "last_success": "2026-11-27T17:47",
+      "last_success": "2026-11-29T19:27",
       "items": 3
     },
     "hamlet:mdva": {
@@ -321134,9 +321134,9 @@
     },
     "mocolims": {
       "label": "Montgomery County, MD council (county LIMS)",
-      "last_attempt": "2026-11-28T18:43",
+      "last_attempt": "2026-11-29T19:28",
       "status": "ok",
-      "last_success": "2026-11-28T18:43",
+      "last_success": "2026-11-29T19:28",
       "items": 10
     }
   },
@@ -321649,17 +321649,6 @@
       "via": "hamlet"
     }
   ],
-  "new_this_run": [
-    "moco-bill-2857",
-    "moco-bill-2892",
-    "moco-bill-2900",
-    "moco-resolution-11890",
-    "moco-resolution-12125",
-    "moco-resolution-12126",
-    "moco-resolution-12128",
-    "moco-resolution-12287",
-    "moco-resolution-12439",
-    "moco-resolution-12440"
-  ],
-  "generated": "2026-11-28T18:43"
+  "new_this_run": [],
+  "generated": "2026-11-29T19:28"
 }
