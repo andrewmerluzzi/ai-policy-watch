@@ -13,7 +13,11 @@
     "legistar:va-vienna-city": "2026-11-27",
     "hamlet:mdva": "2026-11-27T16:00:34.202Z",
     "openstates:md": "2026-11-27",
-    "openstates:va": "2026-11-27"
+    "openstates:va": "2026-11-27",
+    "mocolims": {
+      "bill": 2941,
+      "resolution": 12954
+    }
   },
   "hamlet_floor": "2016-11-27"
 }

@@ -50253,6 +50253,88 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "moco-bill-2900",
+      "place": "moco",
+      "jurisdiction": "Montgomery County, MD",
+      "level": "County",
+      "type": "Bill",
+      "number": "Bill 8-26",
+      "title": "Landlord-Tenant Relations - Prohibition Against Price Coordination and Rent-Setting Algorithms",
+      "summary": null,
+      "status": "Enacted",
+      "date": "2026-02-10",
+      "latest_action_date": "2026-11-02",
+      "sponsor": "W.Jawando",
+      "sponsors": [
+        {
+          "name": "W.Jawando",
+          "primary": true
+        },
+        {
+          "name": "K.Mink",
+          "primary": false
+        },
+        {
+          "name": "S.Evans",
+          "primary": false
+        }
+      ],
+      "committee": "Planning, Housing & Parks (PHP)",
+      "history": [
+        {
+          "date": "2026-02-10",
+          "action": "Introduction",
+          "body": "County Council",
+          "result": null
+        },
+        {
+          "date": "2026-03-10",
+          "action": "Public Hearing",
+          "body": "County Council",
+          "result": null
+        },
+        {
+          "date": "2026-10-05",
+          "action": "Committee Worksession",
+          "body": "County Council",
+          "result": null
+        },
+        {
+          "date": "2026-10-20",
+          "action": "Enacted",
+          "body": "County Council",
+          "result": null
+        },
+        {
+          "date": "2026-10-20",
+          "action": "Action",
+          "body": "County Council",
+          "result": null
+        },
+        {
+          "date": "2026-11-02",
+          "action": "Action Date Match Found FileName FileId Downloads Open # Document Type Signed into Law",
+          "body": "County Council",
+          "result": null
+        },
+        {
+          "date": "2026-11-02",
+          "action": "Signed into Law \u2013 MS Word",
+          "body": "County Council",
+          "result": null,
+          "tally": "11 yes, 0 no"
+        }
+      ],
+      "meetings": [],
+      "topics": [
+        "Government use of AI"
+      ],
+      "enacted": true,
+      "url": "https://apps.montgomerycountymd.gov/ccllims/BillDetailsPage.aspx?RecordId=2900",
+      "source": "Montgomery County LIMS",
+      "first_seen": "2026-11-28"
+    },
+    {
       "id": "md-bill-16d03b03-44b6-4a2d-8958-71998a45e8a2",
       "place": "md",
       "jurisdiction": "Maryland",
@@ -71717,6 +71799,57 @@
       "source": "Legistar API",
       "engage": false,
       "first_seen": "2026-11-25"
+    },
+    {
+      "id": "moco-bill-2892",
+      "place": "moco",
+      "jurisdiction": "Montgomery County, MD",
+      "level": "County",
+      "type": "Bill",
+      "number": "Bill 4-26",
+      "title": "Buildings - Task Force on Data Centers - Established",
+      "summary": null,
+      "status": "Worksession",
+      "date": "2026-01-20",
+      "latest_action_date": "2026-03-09",
+      "sponsor": "E.Glass",
+      "sponsors": [
+        {
+          "name": "E.Glass",
+          "primary": true
+        }
+      ],
+      "committee": "Economic Development (ECON), Transportation & Environment (T&E)",
+      "history": [
+        {
+          "date": "2026-01-20",
+          "action": "Introduction",
+          "body": "County Council",
+          "result": null
+        },
+        {
+          "date": "2026-02-24",
+          "action": "Public Hearing",
+          "body": "County Council",
+          "result": null
+        },
+        {
+          "date": "2026-03-09",
+          "action": "Action Date Match Found FileName FileId Downloads Open # Document Type Committee Worksession",
+          "body": "County Council",
+          "result": null,
+          "tally": "0 yes, 0 no"
+        }
+      ],
+      "meetings": [],
+      "topics": [
+        "Government use of AI",
+        "Energy, land use and data centers"
+      ],
+      "enacted": false,
+      "url": "https://apps.montgomerycountymd.gov/ccllims/BillDetailsPage.aspx?RecordId=2892",
+      "source": "Montgomery County LIMS",
+      "first_seen": "2026-11-28"
     },
     {
       "id": "va-bill-594ebaa4-6f6a-4b2b-bc39-89e5deb2c135",
@@ -122244,6 +122377,72 @@
       "first_seen": "2026-11-25"
     },
     {
+      "id": "moco-resolution-12439",
+      "place": "moco",
+      "jurisdiction": "Montgomery County, MD",
+      "level": "County",
+      "type": "Resolution",
+      "number": "Resolution 20-753",
+      "title": "Supplemental Appropriation #25-57 to the FY25 Capital Budget Montgomery County Government Department of Technology and Enterprise Business Solutions Digital Equity-Montgomery Connects (No. P341700) Maryland Department of Housing and Community Development Home Stretch - Public Housing Grant, $4,629,208",
+      "summary": null,
+      "status": "Upload Date Is Match Found FileName FileId Downloads Open # Document Type Adopted",
+      "date": "2025-03-21",
+      "latest_action_date": "2025-03-21",
+      "sponsor": null,
+      "sponsors": [],
+      "committee": null,
+      "history": [
+        {
+          "date": "2025-03-21",
+          "action": "Upload Date Is Match Found FileName FileId Downloads Open # Document Type Adopted",
+          "body": "County Council",
+          "result": null
+        }
+      ],
+      "meetings": [],
+      "topics": [
+        "Government use of AI",
+        "Workforce and economic development"
+      ],
+      "enacted": false,
+      "url": "https://apps.montgomerycountymd.gov/ccllims/ResolutionDetailsPage.aspx?RecordId=12439",
+      "source": "Montgomery County LIMS",
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "moco-resolution-12440",
+      "place": "moco",
+      "jurisdiction": "Montgomery County, MD",
+      "level": "County",
+      "type": "Resolution",
+      "number": "Resolution 20-754",
+      "title": "Amendment to the FY25-30 Capital Improvements Program and Special Appropriation #25-59 to the FY25 Capital Budget Montgomery County Government Department of Technology and Enterprise Business Solutions Digital Equity - Montgomery Connects Project (N0. 341700) $960,998",
+      "summary": null,
+      "status": "Upload Date Is Match Found FileName FileId Downloads Open # Document Type Adopted",
+      "date": "2025-03-21",
+      "latest_action_date": "2025-03-21",
+      "sponsor": null,
+      "sponsors": [],
+      "committee": null,
+      "history": [
+        {
+          "date": "2025-03-21",
+          "action": "Upload Date Is Match Found FileName FileId Downloads Open # Document Type Adopted",
+          "body": "County Council",
+          "result": null
+        }
+      ],
+      "meetings": [],
+      "topics": [
+        "Government use of AI",
+        "Workforce and economic development"
+      ],
+      "enacted": false,
+      "url": "https://apps.montgomerycountymd.gov/ccllims/ResolutionDetailsPage.aspx?RecordId=12440",
+      "source": "Montgomery County LIMS",
+      "first_seen": "2026-11-28"
+    },
+    {
       "id": "hamlet-aa7d09ec-0d28-4124-bc2d-bb4831182418",
       "place": "va-prince-william-county",
       "jurisdiction": "Prince William County, VA",
@@ -123463,6 +123662,72 @@
       "source": "Legistar API",
       "engage": false,
       "first_seen": "2026-11-25"
+    },
+    {
+      "id": "moco-bill-2857",
+      "place": "moco",
+      "jurisdiction": "Montgomery County, MD",
+      "level": "County",
+      "type": "Bill",
+      "number": "Bill 4-25",
+      "title": "Administration - Surveillance Technology - Acquisition and Use by the County",
+      "summary": null,
+      "status": "Worksession",
+      "date": "2025-02-11",
+      "latest_action_date": "2026-02-02",
+      "sponsor": "K.Mink, K.Stewart",
+      "sponsors": [
+        {
+          "name": "K.Mink",
+          "primary": true
+        },
+        {
+          "name": "K.Stewart",
+          "primary": true
+        },
+        {
+          "name": "M.Balcombe",
+          "primary": false
+        },
+        {
+          "name": "D.Luedtke",
+          "primary": false
+        },
+        {
+          "name": "L.Sayles",
+          "primary": false
+        }
+      ],
+      "committee": "Government Operations and Fiscal Policy (GO)",
+      "history": [
+        {
+          "date": "2025-02-11",
+          "action": "Introduction",
+          "body": "County Council",
+          "result": null
+        },
+        {
+          "date": "2025-03-18",
+          "action": "Public Hearing",
+          "body": "County Council",
+          "result": null
+        },
+        {
+          "date": "2026-02-02",
+          "action": "Action Date Match Found FileName FileId Downloads Open # Document Type Committee Worksession",
+          "body": "County Council",
+          "result": null,
+          "tally": "0 yes, 0 no"
+        }
+      ],
+      "meetings": [],
+      "topics": [
+        "Policing and surveillance"
+      ],
+      "enacted": false,
+      "url": "https://apps.montgomerycountymd.gov/ccllims/BillDetailsPage.aspx?RecordId=2857",
+      "source": "Montgomery County LIMS",
+      "first_seen": "2026-11-28"
     },
     {
       "id": "md-baltimore-city-matter-10023",
@@ -157807,6 +158072,39 @@
       "first_seen": "2026-11-25"
     },
     {
+      "id": "moco-resolution-12287",
+      "place": "moco",
+      "jurisdiction": "Montgomery County, MD",
+      "level": "County",
+      "type": "Resolution",
+      "number": "Resolution 20-597",
+      "title": "Special Appropriation #25-6 to the FY25 Operating Budget Montgomery County Government Department of Technology & Enterprise Business Solutions Department of Labor 5G Broadband Job Training Bootcamp Program Grant, $1,000,000 (Source of",
+      "summary": null,
+      "status": "Upload Date Is Match Found FileName FileId Downloads Open # Document Type Adopted",
+      "date": "2024-07-31",
+      "latest_action_date": "2024-07-31",
+      "sponsor": null,
+      "sponsors": [],
+      "committee": null,
+      "history": [
+        {
+          "date": "2024-07-31",
+          "action": "Upload Date Is Match Found FileName FileId Downloads Open # Document Type Adopted",
+          "body": "County Council",
+          "result": null
+        }
+      ],
+      "meetings": [],
+      "topics": [
+        "Government use of AI",
+        "Workforce and economic development"
+      ],
+      "enacted": false,
+      "url": "https://apps.montgomerycountymd.gov/ccllims/ResolutionDetailsPage.aspx?RecordId=12287",
+      "source": "Montgomery County LIMS",
+      "first_seen": "2026-11-28"
+    },
+    {
       "id": "hamlet-73f8927b-ade2-439d-952e-4eb0fc359855",
       "place": "va-prince-william-county",
       "jurisdiction": "Prince William County, VA",
@@ -159947,6 +160245,108 @@
       "source": "Legistar API",
       "engage": false,
       "first_seen": "2026-11-25"
+    },
+    {
+      "id": "moco-resolution-12125",
+      "place": "moco",
+      "jurisdiction": "Montgomery County, MD",
+      "level": "County",
+      "type": "Resolution",
+      "number": "Resolution 20-435",
+      "title": "Amendment to the FY23-28 Capital Improvements Program and Supplemental Appropriation #24-58 to the FY24 Capital Budget Montgomery County Government Department of Transportation Silver Spring Parking Security Camera Surveillance System (No. 502410), $2,418,000",
+      "summary": null,
+      "status": "Upload Date Is Match Found FileName FileId Downloads Open # Document Type Adopted",
+      "date": "2024-03-06",
+      "latest_action_date": "2024-03-06",
+      "sponsor": null,
+      "sponsors": [],
+      "committee": null,
+      "history": [
+        {
+          "date": "2024-03-06",
+          "action": "Upload Date Is Match Found FileName FileId Downloads Open # Document Type Adopted",
+          "body": "County Council",
+          "result": null
+        }
+      ],
+      "meetings": [],
+      "topics": [
+        "Government use of AI",
+        "Policing and surveillance",
+        "Data privacy and security"
+      ],
+      "enacted": false,
+      "url": "https://apps.montgomerycountymd.gov/ccllims/ResolutionDetailsPage.aspx?RecordId=12125",
+      "source": "Montgomery County LIMS",
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "moco-resolution-12126",
+      "place": "moco",
+      "jurisdiction": "Montgomery County, MD",
+      "level": "County",
+      "type": "Resolution",
+      "number": "Resolution 20-436",
+      "title": "Amendment to the FY23-28 Capital Improvements Program and Supplemental Appropriation #24-57 to the FY24 Capital Budget Montgomery County Government Department of Transportation Wheaton Parking Security Camera Surveillance System (No. 502411), $339,000",
+      "summary": null,
+      "status": "Upload Date Is Match Found FileName FileId Downloads Open # Document Type Adopted",
+      "date": "2024-03-06",
+      "latest_action_date": "2024-03-06",
+      "sponsor": null,
+      "sponsors": [],
+      "committee": null,
+      "history": [
+        {
+          "date": "2024-03-06",
+          "action": "Upload Date Is Match Found FileName FileId Downloads Open # Document Type Adopted",
+          "body": "County Council",
+          "result": null
+        }
+      ],
+      "meetings": [],
+      "topics": [
+        "Government use of AI",
+        "Policing and surveillance",
+        "Data privacy and security"
+      ],
+      "enacted": false,
+      "url": "https://apps.montgomerycountymd.gov/ccllims/ResolutionDetailsPage.aspx?RecordId=12126",
+      "source": "Montgomery County LIMS",
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "moco-resolution-12128",
+      "place": "moco",
+      "jurisdiction": "Montgomery County, MD",
+      "level": "County",
+      "type": "Resolution",
+      "number": "Resolution 20-434",
+      "title": "Amendment to the FY23-28 Capital Improvements Program and Supplemental Appropriation #24-54 to the FY24 Capital Budget Montgomery County Government Department of Transportation Bethesda Parking Security Camera Surveillance System (No. 502409), $2,008,000",
+      "summary": null,
+      "status": "Upload Date Is Match Found FileName FileId Downloads Open # Document Type Adopted",
+      "date": "2024-03-06",
+      "latest_action_date": "2024-03-06",
+      "sponsor": null,
+      "sponsors": [],
+      "committee": null,
+      "history": [
+        {
+          "date": "2024-03-06",
+          "action": "Upload Date Is Match Found FileName FileId Downloads Open # Document Type Adopted",
+          "body": "County Council",
+          "result": null
+        }
+      ],
+      "meetings": [],
+      "topics": [
+        "Government use of AI",
+        "Policing and surveillance",
+        "Data privacy and security"
+      ],
+      "enacted": false,
+      "url": "https://apps.montgomerycountymd.gov/ccllims/ResolutionDetailsPage.aspx?RecordId=12128",
+      "source": "Montgomery County LIMS",
+      "first_seen": "2026-11-28"
     },
     {
       "id": "hamlet-15b02cce-412f-4dd5-a7bb-c96569e154d3",
@@ -186487,6 +186887,39 @@
       ],
       "source": "Hamlet (myhamlet.com)",
       "first_seen": "2026-11-25"
+    },
+    {
+      "id": "moco-resolution-11890",
+      "place": "moco",
+      "jurisdiction": "Montgomery County, MD",
+      "level": "County",
+      "type": "Resolution",
+      "number": "Resolution 20-202",
+      "title": "Supplemental Appropriation #23-105 to the FY23 Operating Budget Montgomery County Government Department of Technology & Enterprise Business Solutions TEBS Montgomery Connects Digital Equity Broadband Grants, $6,771,332",
+      "summary": null,
+      "status": "Upload Date Is Match Found FileName FileId Downloads Open # Document Type Adopted",
+      "date": "2023-06-26",
+      "latest_action_date": "2023-06-26",
+      "sponsor": null,
+      "sponsors": [],
+      "committee": null,
+      "history": [
+        {
+          "date": "2023-06-26",
+          "action": "Upload Date Is Match Found FileName FileId Downloads Open # Document Type Adopted",
+          "body": "County Council",
+          "result": null
+        }
+      ],
+      "meetings": [],
+      "topics": [
+        "Government use of AI",
+        "Workforce and economic development"
+      ],
+      "enacted": false,
+      "url": "https://apps.montgomerycountymd.gov/ccllims/ResolutionDetailsPage.aspx?RecordId=11890",
+      "source": "Montgomery County LIMS",
+      "first_seen": "2026-11-28"
     },
     {
       "id": "md-annapolis-city-matter-6340",
@@ -320698,6 +321131,13 @@
       "status": "ok",
       "last_success": "2026-11-27T19:17",
       "items": 224
+    },
+    "mocolims": {
+      "label": "Montgomery County, MD council (county LIMS)",
+      "last_attempt": "2026-11-28T18:43",
+      "status": "ok",
+      "last_success": "2026-11-28T18:43",
+      "items": 10
     }
   },
   "places": [
@@ -321209,6 +321649,17 @@
       "via": "hamlet"
     }
   ],
-  "new_this_run": [],
-  "generated": "2026-11-27T19:19"
+  "new_this_run": [
+    "moco-bill-2857",
+    "moco-bill-2892",
+    "moco-bill-2900",
+    "moco-resolution-11890",
+    "moco-resolution-12125",
+    "moco-resolution-12126",
+    "moco-resolution-12128",
+    "moco-resolution-12287",
+    "moco-resolution-12439",
+    "moco-resolution-12440"
+  ],
+  "generated": "2026-11-28T18:43"
 }

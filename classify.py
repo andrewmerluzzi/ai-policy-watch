@@ -134,13 +134,22 @@ def finish(item, msg):
     return item
 
 
+class Throttled(Exception):
+    """The API kept refusing with 429 after every retry."""
+
+
 def classify(client, item):
     for attempt in range(3):
         try:
             msg = client.messages.create(**params_for(item))
             return finish(item, msg), msg
-        except anthropic.RateLimitError:
-            time.sleep(30 * (attempt + 1))
+        except anthropic.RateLimitError as e:
+            if attempt == 2:
+                raise Throttled() from e
+            wait = int((e.response.headers.get("retry-after") or 0)) if e.response is not None else 0
+            time.sleep(max(wait, 30 * (attempt + 1)))
+        except (anthropic.AuthenticationError, anthropic.PermissionDeniedError):
+            raise                                    # a bad key fails every record: stop the run, flag nothing
         except (json.JSONDecodeError, KeyError) as e:
             if attempt == 2:
                 item["needs_review"] = ["classification failed: %s" % e]
@@ -181,33 +190,51 @@ def main():
     with open(args.inp) as f:
         data = json.load(f)
 
-    kept, dropped, calls, cache_reads = [], 0, 0, 0
-    for item in data["items"]:
-        if item.get("source", "").endswith("(manual entry)"):
+    items = data["items"]
+    kept, dropped, calls, cache_reads, done = [], 0, 0, 0, 0
+    todo = sum(1 for i in items if not i.get("ai") and not i.get("source", "").endswith("(manual entry)"))
+
+    def save(upto):
+        """Write what is checked so far; records not reached yet stay as they were."""
+        data["items"] = kept + items[upto:]
+        with open(args.out or args.inp, "w") as f:
+            json.dump(data, f, indent=2)
+
+    stopped = False
+    for n, item in enumerate(items):
+        if item.get("source", "").endswith("(manual entry)") or (item.get("ai") and not args.all):
             kept.append(item)
             continue
-        if item.get("ai") and not args.all:
-            kept.append(item)
-            continue
-        item, msg = classify(client, item)
+        try:
+            item, msg = classify(client, item)
+        except (Throttled, anthropic.AuthenticationError, anthropic.PermissionDeniedError) as e:
+            why = "is rate limited" if isinstance(e, Throttled) else "was rejected (%s)" % type(e).__name__
+            print("Stopped: the API key %s. %d of %d checked and saved; run again to continue."
+                  % (why, done, todo), file=sys.stderr)
+            save(n)
+            stopped = True
+            break
+        done += 1
         if msg is not None:
             calls += 1
             cache_reads += getattr(msg.usage, "cache_read_input_tokens", 0) or 0
         ai = item.get("ai")
         if ai and not ai["about_ai"] and not item.get("needs_review"):
             dropped += 1
-            continue
-        kept.append(item)
+        else:
+            kept.append(item)
+        if done % 25 == 0:
+            save(n + 1)
+            print("  %d of %d checked, %d dropped as not AI" % (done, todo, dropped), file=sys.stderr)
 
-    data["items"] = kept
-    with open(args.out or args.inp, "w") as f:
-        json.dump(data, f, indent=2)
+    if not stopped:
+        save(len(items))
     print("%d calls, %d cache-read tokens, %d dropped as not AI, %d kept, %d need review"
-          % (calls, cache_reads, dropped, len(kept), sum(1 for i in kept if i.get("needs_review"))),
+          % (calls, cache_reads, dropped, len(data["items"]), sum(1 for i in data["items"] if i.get("needs_review"))),
           file=sys.stderr)
     if calls > 1 and cache_reads == 0:
         print("note: no cache reads. The fixed prompt may be below the minimum cacheable length.", file=sys.stderr)
-    return 0
+    return 2 if stopped else 0
 
 
 if __name__ == "__main__":

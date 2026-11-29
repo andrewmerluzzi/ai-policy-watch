@@ -1047,6 +1047,34 @@ i.lv-state { background: var(--lv-state) } i.lv-local { background: var(--lv-loc
 header.band:has(#hero:not([hidden])) { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column }
 header.band:has(#hero:not([hidden])) > .wrap { flex: 1; display: flex; flex-direction: column; width: 100% }
 header.band:has(#hero:not([hidden])) #hero { flex: 1; align-content: center; align-items: center }
+
+/* ---- site footer ---- */
+body { padding-bottom: 0 !important }
+.site-foot { margin-top: 72px; background: #0f1f3d; color: #ffffff; padding-left: max(32px, env(safe-area-inset-left, 0px)); padding-right: max(32px, env(safe-area-inset-right, 0px)) }
+.sf-in { max-width: 1200px; margin: 0 auto }
+.sf-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px 64px; padding: 72px 0 48px }
+.sf-about { max-width: 440px; min-width: 0 }
+.sf-logos { display: flex; align-items: center; gap: 16px }
+.sf-logos .sf-beeck { height: 34px; width: auto; display: block }
+.sf-logos .sf-gu { height: 28px; width: auto; display: block }
+.sf-vr { width: 1px; align-self: stretch; background: rgba(255,255,255,.45) }
+.sf-about p { margin: 20px 0 0; font: 400 17px/1.6 "Libre Caslon Text", Georgia, serif; color: #c9d7ea }
+.sf-cols { display: flex; flex-wrap: wrap; gap: 32px 72px }
+.sf-cols h2 { margin: 0 0 14px; font: 600 12px var(--ui); letter-spacing: .08em; text-transform: uppercase; color: #8fb3de }
+.sf-cols ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px }
+.sf-cols a { color: #ffffff; text-decoration: none; font: 400 15px/1.4 var(--ui) }
+.sf-cols a:hover { text-decoration: underline; text-underline-offset: 3px }
+.sf-cols a:focus-visible, .sf-bottom a:focus-visible { outline: 2px solid #8fb3de; outline-offset: 3px }
+.sf-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; border-top: 1px solid rgba(255,255,255,0.18); padding: 24px 0 64px; font-size: 13px; line-height: 1.55; color: #c9d7ea }
+.sf-bottom p { margin: 0; max-width: 720px; min-width: 0 }
+.sf-bottom a { color: #ffffff }
+@media (max-width: 640px) { .sf-top { padding-top: 56px } .sf-cols { gap: 28px 48px } }
+/* Hamlet credit under transcript quotes */
+.hm-credit { margin: -8px 0 0; padding: 0 0 14px 126px; font-size: 12.5px; line-height: 1.5; color: #5b6578 }
+.hm-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px }
+@media (max-width: 760px) { .hm-credit { padding-left: 0 } }
+.rv-credit { margin: 14px 0 0; font-size: 12.5px; color: #5b6578 }
+.rv-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px }
 </style>
 
 <header class="band gutter">
@@ -1209,6 +1237,32 @@ header.band:has(#hero:not([hidden])) #hero { flex: 1; align-content: center; ali
   </div>
 </div>
 </div>
+
+<footer class="site-foot">
+  <div class="sf-in">
+    <div class="sf-top">
+      <div class="sf-about">
+        <div class="sf-logos"><img class="sf-beeck" alt="Beeck Center for Social Impact + Innovation"><span class="sf-vr" aria-hidden="true"></span><img class="sf-gu" alt="Georgetown University"></div>
+        <p>AI Policy Watch follows state bills, council actions and public meetings on AI, so we know where and when to weigh in.</p>
+      </div>
+      <nav class="sf-cols" aria-label="Footer">
+        <div><h2>The tracker</h2><ul>
+          <li><a href="#" data-page="home">Home</a></li>
+          <li><a href="#" data-page="records">All levels</a></li>
+          <li><a href="#" data-page="map">Map</a></li></ul></div>
+        <div><h2>About</h2><ul>
+          <li><a href="#" data-placeholder>How the tracker works</a></li>
+          <li><a href="#sources" data-sources-link>Data sources</a></li>
+          <li><a href="https://beeckcenter.georgetown.edu" target="_blank" rel="noopener">Beeck Center</a></li>
+          <li><a href="#" data-placeholder>Contact the team</a></li></ul></div>
+      </nav>
+    </div>
+    <div class="sf-bottom">
+      <p>Data: Open States and Legistar. Meeting agendas and transcripts: Source: <a href="https://www.myhamlet.com" target="_blank" rel="noopener">Hamlet (myhamlet.com)</a>. Boundaries: U.S. Census Bureau.<span id="sf-updated"></span></p>
+      <p>&copy; <span id="sf-year"></span> Beeck Center for Social Impact + Innovation, Georgetown University</p>
+    </div>
+  </div>
+</footer>
 
 <script>
 // ---------- dates ----------
@@ -1627,6 +1681,10 @@ function groupOf(i) {
 // the place is shown as a label above the title, so drop it from the title itself
 const shortTitle = i => i.jurisdiction && String(i.title || "").startsWith(i.jurisdiction + ": ") ? i.title.slice(i.jurisdiction.length + 2) : i.title;
 const AI_TERMS = /artificial intelligence|\bA\.?I\.?\b|machine learning|algorithm\w*|automated decision\w*|generative|chatbot\w*|facial recognition|biometric\w*|large language model\w*|deepfake\w*|synthetic media|data cent(?:er|re)s?/i;
+function hamletCredit(i) {
+  const rec = i.video_url || i.url;
+  return `<p class="hm-credit">Source: <a href="https://www.myhamlet.com" target="_blank" rel="noopener">Hamlet (myhamlet.com)</a>. Automated transcript, so check the ${rec ? `<a href="${esc(rec)}" target="_blank" rel="noopener">original recording</a>` : "original recording"} before quoting.</p>`;
+}
 function foundHtml(i) {
   const all = (i.agenda_ai || []).map(a => ["Agenda", a.title]).concat((i.moments || []).map(m => ["Said at " + (m.at || "the meeting"), m.text]));
   const hit = all.find(x => AI_TERMS.test(x[1] || "")) || all.find(x => x[1]);
@@ -2118,7 +2176,7 @@ function momentsHtml(i) {
   const ag = i.agenda_ai || [], ms = i.moments || [];
   if (!ag.length && !ms.length) return "";
   return `<div class="moments">
-    <span class="eyebrow">Where AI came up${i.video_url ? ` · <a href="${esc(i.video_url)}" target="_blank" rel="noopener">Watch the recording</a>` : ""}</span>
+    <span class="eyebrow">Where AI came up${i.video_url ? ` · <a href="${esc(i.video_url)}" target="_blank" rel="noopener">Watch the original recording</a>` : ""}</span>
     ${ag.map(a => `<div class="moment"><span class="t">Agenda</span><span>${esc(a.title)}</span></div>`).join("")}
     ${ms.map(m => `<div class="moment"><span class="t">${esc(m.at || "")}</span><span>${m.speaker ? `<span class="sp">${esc(m.speaker)}:</span> ` : ""}<q>${esc(m.text)}</q></span></div>`).join("")}
     ${String(i.source || "").includes("Hamlet") ? `<span class="hint">Source: Hamlet (myhamlet.com)</span>` : ""}
@@ -2189,6 +2247,7 @@ function renderDocket() {
           ${w(i).owner ? who(w(i).owner, false) : ""}
         </div>
       </button>
+      ${!i.one_line && foundHtml(i).includes('class="from">Said at') ? hamletCredit(i) : ""}
       ${open ? detailHtml(i) : ""}
     </div>`;
   }).join("") + more : `<div class="empty">${state.juris && !base.length ? "Nothing here yet. Items for this place load when its source runs; state bills need a free Open States key (see the Sources tab)." : "Nothing matches these filters."}</div>`;
@@ -2314,7 +2373,7 @@ function renderReview() {
     + ms.map(m => `<div class="rv-pass"><span class="at">${esc(m.at || "")}</span><div><span class="who">${esc(m.speaker || "Speaker not identified")}</span><q>${esc(m.text)}</q></div></div>`).join("")
     + (!ag.length && !ms.length ? `<div class="rv-pass"><span class="at">Text</span><div><q>${esc((sel.ai && sel.ai.quote) || sel.summary || sel.title)}</q></div></div>` : "");
   const dis = canWrite ? "" : "disabled";
-  const link = sel.video_url ? `<a class="rv-link" href="${esc(sel.video_url)}" target="_blank" rel="noopener">Watch the recording</a>`
+  const link = sel.video_url ? `<a class="rv-link" href="${esc(sel.video_url)}" target="_blank" rel="noopener">Watch the original recording</a>`
     : sel.url ? `<a class="rv-link" href="${esc(sel.url)}" target="_blank" rel="noopener">Read the source</a>` : "";
   $("review").innerHTML = err + `<div class="rv">
     <div class="rv-list">${list}<p class="rv-more">Showing ${Math.min(q.length, Math.max(lim, q.indexOf(sel) + 1))} of ${q.length}${q.length > lim ? ` <button class="linkbtn" type="button" data-rv-more>Show 12 more</button>` : ""}</p></div>
@@ -2323,6 +2382,7 @@ function renderReview() {
       <h2>${esc(isMeeting(sel) ? head(sel) + (/meeting$/i.test(head(sel)) ? "" : " meeting") : shortTitle(sel))}</h2>
       <p class="rv-sub">${esc([D(sel.date).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }), why].filter(Boolean).join(" · "))}</p>
       <div class="rv-passes">${passages}</div>
+      ${hamlet && ms.length ? `<p class="rv-credit">Source: <a href="https://www.myhamlet.com" target="_blank" rel="noopener">Hamlet (myhamlet.com)</a>. Transcripts are automated, so check the original recording before quoting anyone.</p>` : ""}
       <div class="rv-act">
         <button class="btn primary" type="button" data-act="confirm" data-id="${esc(sel.id)}" ${dis}>Keep: about AI</button>
         <button class="btn" type="button" data-act="reject" data-id="${esc(sel.id)}" ${dis}>Not about AI</button>
@@ -2330,7 +2390,7 @@ function renderReview() {
         ${link}
       </div>
       ${canWrite ? "" : `<p class="rv-note">Decisions save when the page is opened on claude.ai with Contributor access.</p>`}
-      ${hamlet ? `<p class="rv-note">Source: Hamlet (myhamlet.com)</p>` : ""}
+      ${hamlet && !ms.length ? `<p class="rv-note">Source: <a href="https://www.myhamlet.com" target="_blank" rel="noopener">Hamlet (myhamlet.com)</a></p>` : ""}
     </article></div>`;
 }
 
@@ -2546,7 +2606,17 @@ function renderTabs() {
   $("n-people").textContent = sponsorRows().filter(r => r.lead.length).length;
   ["docket", "calendar", "review", "people", "sources"].forEach(v => { $("tab-" + v).setAttribute("aria-selected", state.view === v); $("view-" + v).hidden = state.view !== v });
 }
+function renderFooter() {
+  const hb = document.querySelector(".logo-beeck"), hg = document.querySelector(".logo-gu");
+  const fb = document.querySelector(".sf-beeck"), fg = document.querySelector(".sf-gu");
+  if (fb && hb && !fb.src) fb.src = hb.src;          // reuse the header's embedded white logos
+  if (fg && hg && !fg.src) fg.src = hg.src;
+  if ($("sf-year")) $("sf-year").textContent = new Date().getFullYear();
+  const last = Object.values(data.sources || {}).map(x => x && x.last_success).filter(Boolean).sort().pop();
+  if ($("sf-updated")) $("sf-updated").textContent = last ? " Last updated " + new Date(last).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) + "." : "";
+}
 function render() {
+  renderFooter();
   ITEMS = data.items.map(overlay);
   const open = state.openNote && $("note-" + state.openNote);
   const draft = open ? open.value : null, focused = open && document.activeElement === open;
@@ -2609,7 +2679,10 @@ document.addEventListener("click", e => {
   const so = e.target.closest("[data-sort]"); if (so) { state.sort = so.dataset.sort; return render() }
   const qv = e.target.closest("[data-qv]"); if (qv) { state.qv = qv.dataset.qv || null; return render() }
   const mo = e.target.closest("[data-more]"); if (mo) { state.limit += 30; return renderDocket() }
+  if (e.target.closest("[data-placeholder]")) { e.preventDefault(); return }
+  if (e.target.closest("[data-sources-link]")) { e.preventDefault(); setView("sources"); if (window.scrollTo) window.scrollTo(0, 0); return }
   const pg = e.target.closest("[data-page]");
+  if (pg && pg.tagName === "A") e.preventDefault();
   if (pg) {
     state.page = pg.dataset.page;
     if (state.page === "records") { state.view = "docket"; state.usState = state.place = state.juris = state.body = state.topic = state.type = state.qv = state.when = state.status = null }
