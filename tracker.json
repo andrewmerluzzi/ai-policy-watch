@@ -318082,8 +318082,6 @@
       "name": "Krystal Oriadha",
       "roles": [
         "Chair, County Council",
-        "Council Member, Government Operations and Fiscal Policy Committee",
-        "Vice Chair, Planning, Housing and Economic Development Committee",
         "Chair, Sitting as the Committee of the Whole"
       ],
       "sponsored": [
@@ -318104,16 +318102,13 @@
         "matter-13444",
         "matter-13752",
         "matter-14741",
-        "matter-14819",
         "matter-15515",
         "matter-15888",
         "matter-16092",
         "matter-17000",
         "matter-17125",
-        "matter-17172",
         "matter-17409",
         "matter-17758",
-        "matter-17825",
         "matter-18002",
         "matter-18120",
         "matter-18277",
@@ -318121,12 +318116,8 @@
         "matter-18474",
         "matter-18678",
         "matter-18687",
-        "matter-18764",
-        "matter-19046",
         "matter-19109",
         "matter-19189",
-        "matter-19314",
-        "matter-19407",
         "matter-19509",
         "matter-19640"
       ],
@@ -318135,69 +318126,11 @@
       "url": "https://pgccouncil.us/243/District-7"
     },
     {
-      "id": "person-247",
-      "place": "pg",
-      "name": "Thomas E. Dernoga",
-      "roles": [
-        "Council Member, County Council",
-        "Council Member, Education and Workforce Development Committee",
-        "Council Member, Planning, Housing and Economic Development Committee",
-        "Council Member, Sitting as the Committee of the Whole"
-      ],
-      "sponsored": [
-        "matter-19407",
-        "matter-19189",
-        "matter-18678",
-        "matter-18277",
-        "matter-15515",
-        "matter-13444",
-        "matter-13428",
-        "matter-13197"
-      ],
-      "committee_items": [
-        "matter-12898",
-        "matter-13197",
-        "matter-13428",
-        "matter-13444",
-        "matter-13752",
-        "matter-14741",
-        "matter-15515",
-        "matter-15888",
-        "matter-16092",
-        "matter-17000",
-        "matter-17125",
-        "matter-17409",
-        "matter-17758",
-        "matter-17825",
-        "matter-18002",
-        "matter-18120",
-        "matter-18277",
-        "matter-18341",
-        "matter-18474",
-        "matter-18678",
-        "matter-18687",
-        "matter-18716",
-        "matter-18847",
-        "matter-18850",
-        "matter-19109",
-        "matter-19189",
-        "matter-19314",
-        "matter-19415",
-        "matter-19417",
-        "matter-19509",
-        "matter-19640"
-      ],
-      "email": "TEDernoga@co.pg.md.us",
-      "phone": "(301) 952-3887",
-      "url": "https://pgccouncil.us/149/District-1"
-    },
-    {
       "id": "person-532",
       "place": "pg",
       "name": "Jolene Ivey",
       "roles": [
         "Council Member, County Council",
-        "Council Member, Government Operations and Fiscal Policy Committee",
         "Council Member, Sitting as the Committee of the Whole"
       ],
       "sponsored": [
@@ -318217,13 +318150,11 @@
         "matter-13444",
         "matter-13752",
         "matter-14741",
-        "matter-14819",
         "matter-15515",
         "matter-15888",
         "matter-16092",
         "matter-17000",
         "matter-17125",
-        "matter-17172",
         "matter-17409",
         "matter-17758",
         "matter-18002",
@@ -318233,17 +318164,62 @@
         "matter-18474",
         "matter-18678",
         "matter-18687",
-        "matter-18764",
-        "matter-19046",
         "matter-19109",
         "matter-19189",
-        "matter-19407",
         "matter-19509",
         "matter-19640"
       ],
       "email": "JIvey@co.pg.md.us",
       "phone": "(301) 952-3864",
       "url": "https://pgccouncil.us/319/At-Large-Member-Ivey"
+    },
+    {
+      "id": "person-247",
+      "place": "pg",
+      "name": "Thomas E. Dernoga",
+      "roles": [
+        "Council Member, County Council",
+        "Council Member, Sitting as the Committee of the Whole"
+      ],
+      "sponsored": [
+        "matter-19407",
+        "matter-19189",
+        "matter-18678",
+        "matter-18277",
+        "matter-15515",
+        "matter-13444",
+        "matter-13428",
+        "matter-13197"
+      ],
+      "committee_items": [
+        "matter-12898",
+        "matter-13197",
+        "matter-13428",
+        "matter-13444",
+        "matter-13752",
+        "matter-14741",
+        "matter-15515",
+        "matter-15888",
+        "matter-16092",
+        "matter-17000",
+        "matter-17125",
+        "matter-17409",
+        "matter-17758",
+        "matter-18002",
+        "matter-18120",
+        "matter-18277",
+        "matter-18341",
+        "matter-18474",
+        "matter-18678",
+        "matter-18687",
+        "matter-19109",
+        "matter-19189",
+        "matter-19509",
+        "matter-19640"
+      ],
+      "email": "TEDernoga@co.pg.md.us",
+      "phone": "(301) 952-3887",
+      "url": "https://pgccouncil.us/149/District-1"
     },
     {
       "id": "person-531",
@@ -318290,8 +318266,6 @@
       "name": "Edward P. Burroughs",
       "roles": [
         "Council Member, County Council",
-        "Vice Chair, Education and Workforce Development Committee",
-        "Chair, Government Operations and Fiscal Policy Committee",
         "Council Member, Sitting as the Committee of the Whole"
       ],
       "sponsored": [
@@ -318308,13 +318282,11 @@
         "matter-13444",
         "matter-13752",
         "matter-14741",
-        "matter-14819",
         "matter-15515",
         "matter-15888",
         "matter-16092",
         "matter-17000",
         "matter-17125",
-        "matter-17172",
         "matter-17409",
         "matter-17758",
         "matter-18002",
@@ -318324,16 +318296,8 @@
         "matter-18474",
         "matter-18678",
         "matter-18687",
-        "matter-18716",
-        "matter-18764",
-        "matter-18847",
-        "matter-18850",
-        "matter-19046",
         "matter-19109",
         "matter-19189",
-        "matter-19407",
-        "matter-19415",
-        "matter-19417",
         "matter-19509",
         "matter-19640"
       ],
@@ -318387,65 +318351,11 @@
       "url": "http://pgccouncil.us/150/District-2"
     },
     {
-      "id": "person-574",
-      "place": "pg",
-      "name": "Wala Blegay",
-      "roles": [
-        "Council Member, County Council",
-        "Council Member, Government Operations and Fiscal Policy Committee",
-        "Chair, Planning, Housing and Economic Development Committee",
-        "Council Member, Sitting as the Committee of the Whole"
-      ],
-      "sponsored": [
-        "matter-19109",
-        "matter-18678",
-        "matter-18277",
-        "matter-17172"
-      ],
-      "committee_items": [
-        "matter-12898",
-        "matter-13197",
-        "matter-13428",
-        "matter-13444",
-        "matter-13752",
-        "matter-14741",
-        "matter-14819",
-        "matter-15515",
-        "matter-15888",
-        "matter-16092",
-        "matter-17000",
-        "matter-17125",
-        "matter-17172",
-        "matter-17409",
-        "matter-17758",
-        "matter-17825",
-        "matter-18002",
-        "matter-18120",
-        "matter-18277",
-        "matter-18341",
-        "matter-18474",
-        "matter-18678",
-        "matter-18687",
-        "matter-18764",
-        "matter-19046",
-        "matter-19109",
-        "matter-19189",
-        "matter-19314",
-        "matter-19407",
-        "matter-19509",
-        "matter-19640"
-      ],
-      "email": null,
-      "phone": "(301) 952-3426",
-      "url": "https://pgccouncil.us/335/At-Large-Member-Blegay"
-    },
-    {
       "id": "person-530",
       "place": "pg",
       "name": "Sydney J. Harrison",
       "roles": [
         "Council Member, County Council",
-        "Council Member, Education and Workforce Development Committee",
         "Council Member, Sitting as the Committee of the Whole"
       ],
       "sponsored": [
@@ -318475,13 +318385,8 @@
         "matter-18474",
         "matter-18678",
         "matter-18687",
-        "matter-18716",
-        "matter-18847",
-        "matter-18850",
         "matter-19109",
         "matter-19189",
-        "matter-19415",
-        "matter-19417",
         "matter-19509",
         "matter-19640"
       ],
@@ -318490,13 +318395,55 @@
       "url": "https://pgccouncil.us/291/District-9"
     },
     {
+      "id": "person-574",
+      "place": "pg",
+      "name": "Wala Blegay",
+      "roles": [
+        "Council Member, County Council",
+        "Council Member, Sitting as the Committee of the Whole"
+      ],
+      "sponsored": [
+        "matter-19109",
+        "matter-18678",
+        "matter-18277",
+        "matter-17172"
+      ],
+      "committee_items": [
+        "matter-12898",
+        "matter-13197",
+        "matter-13428",
+        "matter-13444",
+        "matter-13752",
+        "matter-14741",
+        "matter-15515",
+        "matter-15888",
+        "matter-16092",
+        "matter-17000",
+        "matter-17125",
+        "matter-17409",
+        "matter-17758",
+        "matter-18002",
+        "matter-18120",
+        "matter-18277",
+        "matter-18341",
+        "matter-18474",
+        "matter-18678",
+        "matter-18687",
+        "matter-19109",
+        "matter-19189",
+        "matter-19509",
+        "matter-19640"
+      ],
+      "email": null,
+      "phone": "(301) 952-3426",
+      "url": "https://pgccouncil.us/335/At-Large-Member-Blegay"
+    },
+    {
       "id": "person-608",
       "place": "pg",
       "name": "Shayla Adams-Stafford",
       "roles": [
         "Council Member, County Council",
-        "Chair, Education and Workforce Development Committee",
-        "Council Member, Planning, Housing and Economic Development Committee",
         "Council Member, Sitting as the Committee of the Whole"
       ],
       "sponsored": [
@@ -318518,7 +318465,6 @@
         "matter-17125",
         "matter-17409",
         "matter-17758",
-        "matter-17825",
         "matter-18002",
         "matter-18120",
         "matter-18277",
@@ -318526,14 +318472,8 @@
         "matter-18474",
         "matter-18678",
         "matter-18687",
-        "matter-18716",
-        "matter-18847",
-        "matter-18850",
         "matter-19109",
         "matter-19189",
-        "matter-19314",
-        "matter-19415",
-        "matter-19417",
         "matter-19509",
         "matter-19640"
       ],
@@ -318563,8 +318503,6 @@
       "name": "Eric C. Olson",
       "roles": [
         "Vice Chair, County Council",
-        "Council Member, Education and Workforce Development Committee",
-        "Council Member, Planning, Housing and Economic Development Committee",
         "Vice Chair, Sitting as the Committee of the Whole"
       ],
       "sponsored": [
@@ -318585,7 +318523,6 @@
         "matter-17125",
         "matter-17409",
         "matter-17758",
-        "matter-17825",
         "matter-18002",
         "matter-18120",
         "matter-18277",
@@ -318593,14 +318530,8 @@
         "matter-18474",
         "matter-18678",
         "matter-18687",
-        "matter-18716",
-        "matter-18847",
-        "matter-18850",
         "matter-19109",
         "matter-19189",
-        "matter-19314",
-        "matter-19415",
-        "matter-19417",
         "matter-19509",
         "matter-19640"
       ],
@@ -318697,53 +318628,6 @@
       "inactive": true
     },
     {
-      "id": "person-616",
-      "place": "pg",
-      "name": "Timothy J. Adams",
-      "roles": [
-        "Council Member, County Council",
-        "Vice Chair, Government Operations and Fiscal Policy Committee",
-        "Council Member, Sitting as the Committee of the Whole"
-      ],
-      "sponsored": [
-        "matter-19109"
-      ],
-      "committee_items": [
-        "matter-12898",
-        "matter-13197",
-        "matter-13428",
-        "matter-13444",
-        "matter-13752",
-        "matter-14741",
-        "matter-14819",
-        "matter-15515",
-        "matter-15888",
-        "matter-16092",
-        "matter-17000",
-        "matter-17125",
-        "matter-17172",
-        "matter-17409",
-        "matter-17758",
-        "matter-18002",
-        "matter-18120",
-        "matter-18277",
-        "matter-18341",
-        "matter-18474",
-        "matter-18678",
-        "matter-18687",
-        "matter-18764",
-        "matter-19046",
-        "matter-19109",
-        "matter-19189",
-        "matter-19407",
-        "matter-19509",
-        "matter-19640"
-      ],
-      "email": "TJAdams@co.pg.md.us",
-      "phone": "301-952-3094",
-      "url": "http://pgccouncil.us/254/District-4"
-    },
-    {
       "id": "person-613",
       "place": "pg",
       "name": "Danielle I. Hunter",
@@ -318783,6 +318667,47 @@
       "email": "dihunter@co.pg.md.us",
       "phone": null,
       "url": "https://pgccouncil.us/603/District-6---Hunter"
+    },
+    {
+      "id": "person-616",
+      "place": "pg",
+      "name": "Timothy J. Adams",
+      "roles": [
+        "Council Member, County Council",
+        "Council Member, Sitting as the Committee of the Whole"
+      ],
+      "sponsored": [
+        "matter-19109"
+      ],
+      "committee_items": [
+        "matter-12898",
+        "matter-13197",
+        "matter-13428",
+        "matter-13444",
+        "matter-13752",
+        "matter-14741",
+        "matter-15515",
+        "matter-15888",
+        "matter-16092",
+        "matter-17000",
+        "matter-17125",
+        "matter-17409",
+        "matter-17758",
+        "matter-18002",
+        "matter-18120",
+        "matter-18277",
+        "matter-18341",
+        "matter-18474",
+        "matter-18678",
+        "matter-18687",
+        "matter-19109",
+        "matter-19189",
+        "matter-19509",
+        "matter-19640"
+      ],
+      "email": "TJAdams@co.pg.md.us",
+      "phone": "301-952-3094",
+      "url": "http://pgccouncil.us/254/District-4"
     },
     {
       "id": "md-annapolis-city-person-243",
@@ -321028,86 +320953,86 @@
   "sources": {
     "legistar:pg": {
       "label": "Prince George's County, MD council (Legistar)",
-      "last_attempt": "2026-11-30T02:47",
+      "last_attempt": "2026-12-01T00:11",
       "status": "ok",
-      "last_success": "2026-11-30T02:47",
+      "last_success": "2026-12-01T00:11",
       "items": 49
     },
     "manual": {
       "label": "Hand-entered items",
-      "last_attempt": "2026-11-30T02:49",
+      "last_attempt": "2026-12-01T00:12",
       "status": "ok",
-      "last_success": "2026-11-30T02:49",
+      "last_success": "2026-12-01T00:12",
       "items": 2
     },
     "legistar:md-annapolis-city": {
       "label": "Annapolis, MD council (Legistar)",
-      "last_attempt": "2026-11-30T02:47",
+      "last_attempt": "2026-12-01T00:11",
       "status": "ok",
-      "last_success": "2026-11-30T02:47",
+      "last_success": "2026-12-01T00:11",
       "items": 10
     },
     "legistar:md-baltimore-city": {
       "label": "Baltimore, MD council (Legistar)",
-      "last_attempt": "2026-11-30T02:48",
+      "last_attempt": "2026-12-01T00:11",
       "status": "ok",
-      "last_success": "2026-11-30T02:48",
+      "last_success": "2026-12-01T00:11",
       "items": 42
     },
     "legistar:md-rockville-city": {
       "label": "Rockville, MD council (Legistar)",
-      "last_attempt": "2026-11-30T02:48",
+      "last_attempt": "2026-12-01T00:11",
       "status": "ok",
-      "last_success": "2026-11-30T02:48",
+      "last_success": "2026-12-01T00:11",
       "items": 5
     },
     "legistar:va-albemarle-county": {
       "label": "Albemarle County, VA council (Legistar)",
-      "last_attempt": "2026-11-30T02:48",
+      "last_attempt": "2026-12-01T00:12",
       "status": "ok",
-      "last_success": "2026-11-30T02:48",
+      "last_success": "2026-12-01T00:12",
       "items": 8
     },
     "legistar:va-alexandria-city": {
       "label": "Alexandria, VA council (Legistar)",
-      "last_attempt": "2026-11-30T02:48",
+      "last_attempt": "2026-12-01T00:12",
       "status": "ok",
-      "last_success": "2026-11-30T02:48",
+      "last_success": "2026-12-01T00:12",
       "items": 55
     },
     "legistar:va-hampton-city": {
       "label": "Hampton, VA council (Legistar)",
-      "last_attempt": "2026-11-30T02:48",
+      "last_attempt": "2026-12-01T00:12",
       "status": "ok",
-      "last_success": "2026-11-30T02:48",
+      "last_success": "2026-12-01T00:12",
       "items": 17
     },
     "legistar:va-harrisonburg-city": {
       "label": "Harrisonburg, VA council (Legistar)",
-      "last_attempt": "2026-11-30T02:49",
+      "last_attempt": "2026-12-01T00:12",
       "status": "ok",
-      "last_success": "2026-11-30T02:49",
+      "last_success": "2026-12-01T00:12",
       "items": 4
     },
     "legistar:va-norfolk-city": {
       "label": "Norfolk, VA council (Legistar)",
-      "last_attempt": "2026-11-30T02:49",
+      "last_attempt": "2026-12-01T00:12",
       "status": "ok",
-      "last_success": "2026-11-30T02:49",
+      "last_success": "2026-12-01T00:12",
       "items": 0
     },
     "legistar:va-richmond-city": {
       "label": "Richmond, VA council (Legistar)",
-      "last_attempt": "2026-11-30T02:49",
+      "last_attempt": "2026-12-01T00:12",
       "status": "ok",
-      "last_success": "2026-11-30T02:49",
+      "last_success": "2026-12-01T00:12",
       "items": 43
     },
     "legistar:va-vienna-city": {
       "label": "Vienna, VA council (Legistar)",
-      "last_attempt": "2026-11-30T02:49",
+      "last_attempt": "2026-12-01T00:12",
       "status": "ok",
-      "last_success": "2026-11-30T02:49",
+      "last_success": "2026-12-01T00:12",
       "items": 3
     },
     "hamlet:mdva": {
@@ -321134,9 +321059,9 @@
     },
     "mocolims": {
       "label": "Montgomery County, MD council (county LIMS)",
-      "last_attempt": "2026-11-30T02:50",
+      "last_attempt": "2026-12-01T00:13",
       "status": "ok",
-      "last_success": "2026-11-30T02:50",
+      "last_success": "2026-12-01T00:13",
       "items": 10
     }
   },
@@ -321650,5 +321575,5 @@
     }
   ],
   "new_this_run": [],
-  "generated": "2026-11-30T02:50"
+  "generated": "2026-12-01T00:13"
 }
