@@ -33396,47 +33396,7 @@
           "event_id": null
         }
       ],
-      "meetings": [
-        {
-          "event_id": 5179,
-          "date": "2026-03-23",
-          "time": "5:00 PM",
-          "body": "Baltimore City Council",
-          "location": "Du Burns Council Chamber, 4th floor, City Hall",
-          "agenda_url": "https://baltimore.legistar1.com/baltimore/meetings/2026/3/5179_A_Baltimore_City_Council_26-03-23_Meeting_Agenda.pdf",
-          "video_url": null,
-          "url": "https://baltimore.legistar.com/MeetingDetail.aspx?LEGID=5179&GID=140&G=14BCFA42-2F78-4BCF-8819-CD3B96A3ECE2",
-          "upcoming": false,
-          "action": null,
-          "result": null
-        },
-        {
-          "event_id": 5341,
-          "date": "2026-05-06",
-          "time": "10:00 AM",
-          "body": "Public Health & Environment Committee",
-          "location": "Virtual/Du Burns Council Chamber, 4th floor, City Hall, Phone:  1-408-418-9388, Access code:\u00a02339 779 6353,\r\nPassword: Public, Link: https://bmore.webex.com/bmore/j.php?MTID=m68f2d98dbf9e47b30ab667a75c418f2a",
-          "agenda_url": "https://baltimore.legistar1.com/baltimore/meetings/2026/5/5341_A_Public_Health___Environment_Committee_26-05-06_Meeting_Agenda.pdf",
-          "video_url": null,
-          "url": "https://baltimore.legistar.com/MeetingDetail.aspx?LEGID=5341&GID=140&G=14BCFA42-2F78-4BCF-8819-CD3B96A3ECE2",
-          "upcoming": false,
-          "action": null,
-          "result": null
-        },
-        {
-          "event_id": 5391,
-          "date": "2026-09-23",
-          "time": "10:00 AM",
-          "body": "Public Health & Environment Committee",
-          "location": "Virtual/Clarence \"Du\" Burns Council Chamber;\r\nLink: https://bmore.webex.com/bmore/j.php?MTID=m964c57b906ce1660430f8366da179f54\r\nPhone: +1 (408) 418-9388; Code: 2334 383 4095",
-          "agenda_url": "https://baltimore.legistar1.com/baltimore/meetings/2026/9/5391_A_Public_Health___Environment_Committee_26-09-23_Meeting_Agenda.pdf",
-          "video_url": null,
-          "url": "https://baltimore.legistar.com/MeetingDetail.aspx?LEGID=5391&GID=140&G=14BCFA42-2F78-4BCF-8819-CD3B96A3ECE2",
-          "upcoming": false,
-          "action": null,
-          "result": null
-        }
-      ],
+      "meetings": [],
       "topics": [
         "Health and human services",
         "Energy, land use and data centers"
@@ -321055,86 +321015,86 @@
   "sources": {
     "legistar:pg": {
       "label": "Prince George's County, MD council (Legistar)",
-      "last_attempt": "2026-12-03T13:37",
+      "last_attempt": "2026-12-04T10:43",
       "status": "ok",
-      "last_success": "2026-12-03T13:37",
+      "last_success": "2026-12-04T10:43",
       "items": 49
     },
     "manual": {
       "label": "Hand-entered items",
-      "last_attempt": "2026-12-03T13:37",
+      "last_attempt": "2026-12-04T10:44",
       "status": "ok",
-      "last_success": "2026-12-03T13:37",
+      "last_success": "2026-12-04T10:44",
       "items": 2
     },
     "legistar:md-annapolis-city": {
       "label": "Annapolis, MD council (Legistar)",
-      "last_attempt": "2026-12-03T13:37",
+      "last_attempt": "2026-12-04T10:43",
       "status": "ok",
-      "last_success": "2026-12-03T13:37",
+      "last_success": "2026-12-04T10:43",
       "items": 10
     },
     "legistar:md-baltimore-city": {
       "label": "Baltimore, MD council (Legistar)",
-      "last_attempt": "2026-12-03T13:37",
+      "last_attempt": "2026-12-04T10:43",
       "status": "ok",
-      "last_success": "2026-12-03T13:37",
+      "last_success": "2026-12-04T10:43",
       "items": 42
     },
     "legistar:md-rockville-city": {
       "label": "Rockville, MD council (Legistar)",
-      "last_attempt": "2026-12-03T13:37",
+      "last_attempt": "2026-12-04T10:43",
       "status": "ok",
-      "last_success": "2026-12-03T13:37",
+      "last_success": "2026-12-04T10:43",
       "items": 5
     },
     "legistar:va-albemarle-county": {
       "label": "Albemarle County, VA council (Legistar)",
-      "last_attempt": "2026-12-03T13:37",
+      "last_attempt": "2026-12-04T10:44",
       "status": "ok",
-      "last_success": "2026-12-03T13:37",
+      "last_success": "2026-12-04T10:44",
       "items": 8
     },
     "legistar:va-alexandria-city": {
       "label": "Alexandria, VA council (Legistar)",
-      "last_attempt": "2026-12-03T13:37",
+      "last_attempt": "2026-12-04T10:44",
       "status": "ok",
-      "last_success": "2026-12-03T13:37",
+      "last_success": "2026-12-04T10:44",
       "items": 55
     },
     "legistar:va-hampton-city": {
       "label": "Hampton, VA council (Legistar)",
-      "last_attempt": "2026-12-03T13:37",
+      "last_attempt": "2026-12-04T10:44",
       "status": "ok",
-      "last_success": "2026-12-03T13:37",
+      "last_success": "2026-12-04T10:44",
       "items": 17
     },
     "legistar:va-harrisonburg-city": {
       "label": "Harrisonburg, VA council (Legistar)",
-      "last_attempt": "2026-12-03T13:37",
+      "last_attempt": "2026-12-04T10:44",
       "status": "ok",
-      "last_success": "2026-12-03T13:37",
+      "last_success": "2026-12-04T10:44",
       "items": 4
     },
     "legistar:va-norfolk-city": {
       "label": "Norfolk, VA council (Legistar)",
-      "last_attempt": "2026-12-03T13:37",
+      "last_attempt": "2026-12-04T10:44",
       "status": "ok",
-      "last_success": "2026-12-03T13:37",
+      "last_success": "2026-12-04T10:44",
       "items": 0
     },
     "legistar:va-richmond-city": {
       "label": "Richmond, VA council (Legistar)",
-      "last_attempt": "2026-12-03T13:37",
+      "last_attempt": "2026-12-04T10:44",
       "status": "ok",
-      "last_success": "2026-12-03T13:37",
+      "last_success": "2026-12-04T10:44",
       "items": 43
     },
     "legistar:va-vienna-city": {
       "label": "Vienna, VA council (Legistar)",
-      "last_attempt": "2026-12-03T13:37",
+      "last_attempt": "2026-12-04T10:44",
       "status": "ok",
-      "last_success": "2026-12-03T13:37",
+      "last_success": "2026-12-04T10:44",
       "items": 3
     },
     "hamlet:mdva": {
@@ -321161,9 +321121,9 @@
     },
     "mocolims": {
       "label": "Montgomery County, MD council (county LIMS)",
-      "last_attempt": "2026-12-03T13:38",
+      "last_attempt": "2026-12-04T10:46",
       "status": "ok",
-      "last_success": "2026-12-03T13:38",
+      "last_success": "2026-12-04T10:46",
       "items": 10
     }
   },
@@ -321677,5 +321637,5 @@
     }
   ],
   "new_this_run": [],
-  "generated": "2026-12-03T13:38"
+  "generated": "2026-12-04T10:46"
 }
