@@ -491,7 +491,8 @@ def discover(args):
         if g["kind"] == "school district" and not args.schools:
             continue                         # school boards are out of scope for now
         # Legistar is left out while its API refuses cloud servers; add it back here when that changes
-        plats = ["boarddocs"] if g["kind"] == "school district" else ["agendacenter", "civicclerk", "primegov", "escribe"]
+        # eScribe is left out too: its guessed names mostly match Canadian cities of the same name
+        plats = ["boarddocs"] if g["kind"] == "school district" else ["agendacenter", "civicclerk", "primegov"]
         for plat in plats:
             cands = [None] if plat == "agendacenter" else slugs(g)
             hit = None
