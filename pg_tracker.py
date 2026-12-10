@@ -37,6 +37,8 @@ import requests
 import store
 from places import dashboard_places, legistar_places
 
+UA = "ai-policy-watch/1.0 (Georgetown University Beeck Center; public meeting research)"
+
 PAGE = 1000  # Legistar caps $top at 1000
 
 # What counts as in scope, the topic list and the relevance levels live in topics.py.
@@ -63,7 +65,8 @@ class Legistar:
             params["token"] = self.token
         for attempt in range(4):
             try:
-                r = requests.get(self.base + path, params=params, timeout=60)
+                # Legistar refuses the default "python-requests" User-Agent (since Dec 7, 2026); name ourselves
+                r = requests.get(self.base + path, params=params, timeout=60, headers={"User-Agent": UA})
             except (requests.ConnectionError, requests.Timeout):
                 if attempt == 3:
                     raise
