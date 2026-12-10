@@ -1,6 +1,9 @@
 """
 Weekly digest and health check for the AI policy tracker.
 
+The digest is an outreach list first: meetings and response deadlines in the
+next three weeks, most important first within each day, then what is new.
+
     python digest.py                  # write digest.md and digest.html for the last 7 days
     python digest.py --send           # also email it, if SMTP settings are present
     python digest.py --health         # exit 1 if any source failed or went stale
@@ -22,22 +25,28 @@ from datetime import date, datetime, timedelta
 from email.message import EmailMessage
 
 import store
+from topics import LEVELS, level_of
 
 STALE_DAYS = 2
 
 
-def upcoming(items, days=14):
+def upcoming(items, days=21):
     today, end = date.today().isoformat(), (date.today() + timedelta(days=days)).isoformat()
     out = []
     for i in items:
+        if level_of(i) <= 1:
+            continue
         if i.get("type") == "Hearing or briefing" and today <= (i.get("date") or "") <= end:
             out.append((i["date"], "Meeting", i))
+        nxt = i.get("next") or {}
+        if i.get("type") in ("Solicitation", "Contract award") and today <= (nxt.get("date") or "") <= end:
+            out.append((nxt["date"], nxt.get("action") or "Responses due", i))
         if i.get("comment_deadline") and today <= i["comment_deadline"] <= end:
             out.append((i["comment_deadline"], "Comment deadline", i))
         for m in i.get("meetings") or []:
             if today <= m["date"] <= end:
                 out.append((m["date"], "On the agenda: %s" % (m.get("body") or "meeting"), i))
-    return sorted(out, key=lambda x: x[0])
+    return sorted(out, key=lambda x: (x[0], -level_of(x[2])))
 
 
 def health(data):
@@ -60,6 +69,11 @@ def line(i):
     return "%s%s" % (num, i.get("title") or "")
 
 
+def days_left(d):
+    n = (date.fromisoformat(d) - date.today()).days
+    return "today" if n == 0 else "tomorrow" if n == 1 else "in %d days" % n
+
+
 def build(data, since):
     items = data["items"]
     new = sorted([i for i in items if (i.get("first_seen") or "") > since and not i.get("example")],
@@ -72,8 +86,9 @@ def build(data, since):
     md = ["# AI Policy Watch: week of %s" % fmt(date.today().isoformat()), ""]
     if problems:
         md += ["**Data problems:** " + " ".join(problems), ""]
-    md += ["## Next two weeks (%d)" % len(soon)]
-    md += ["- **%s** · %s · %s · %s%s" % (fmt(d), kind, i.get("jurisdiction", ""), line(i), " ([link](%s))" % i["url"] if i.get("url") else "") for d, kind, i in soon] or ["Nothing scheduled."]
+    md += ["## Next three weeks (%d)" % len(soon)]
+    md += ["- **%s** (%s) · %s · %s · %s · %s%s" % (fmt(d), days_left(d), kind, LEVELS[level_of(i)], i.get("jurisdiction", ""), line(i),
+                                                  " ([link](%s))" % i["url"] if i.get("url") else "") for d, kind, i in soon] or ["Nothing scheduled."]
     md += ["", "## New since %s (%d)" % (fmt(since), len(new))]
     md += ["- %s · %s · %s%s" % (i.get("jurisdiction", ""), i.get("type", ""), line(i), " ([link](%s))" % i["url"] if i.get("url") else "") for i in new[:40]] or ["No new items."]
     if len(new) > 40:
@@ -87,8 +102,9 @@ def build(data, since):
          "<h2 style='font-family:Georgia,serif'>AI Policy Watch: week of %s</h2>" % fmt(date.today().isoformat())]
     if problems:
         h.append("<p style='background:#fdf0e1;padding:8px 12px;border-radius:6px'><b>Data problems:</b> %s</p>" % html.escape(" ".join(problems)))
-    h.append("<h3>Next two weeks (%d)</h3><ul>%s</ul>" % (len(soon), li(
-        "<b>%s</b> · %s · %s · %s" % (fmt(d), html.escape(k), html.escape(i.get("jurisdiction", "")), _link(i)) for d, k, i in soon)))
+    h.append("<h3>Next three weeks (%d)</h3><ul>%s</ul>" % (len(soon), li(
+        "<b>%s</b> (%s) · %s · %s · %s · %s" % (fmt(d), days_left(d), html.escape(k), LEVELS[level_of(i)], html.escape(i.get("jurisdiction", "")), _link(i))
+        for d, k, i in soon)))
     h.append("<h3>New since %s (%d)</h3><ul>%s</ul>" % (fmt(since), len(new), li(
         "%s · %s · %s" % (html.escape(i.get("jurisdiction", "")), html.escape(i.get("type", "")), _link(i)) for i in new[:40])))
     h.append("<p><b>Waiting for review:</b> %d. %d items tracked in total.</p></div>" % (len(review), len(items)))
@@ -135,7 +151,7 @@ def main():
         f.write(md)
     with open("digest.html", "w") as f:
         f.write(body_html)
-    subject = "AI Policy Watch: %d new, %d dates in the next two weeks" % (n_new, n_soon)
+    subject = "AI Policy Watch: %d new, %d dates in the next three weeks" % (n_new, n_soon)
     with open("digest_subject.txt", "w") as f:
         f.write(subject)
     print(subject, file=sys.stderr)

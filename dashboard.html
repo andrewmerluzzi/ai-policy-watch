@@ -113,6 +113,21 @@ button, select, textarea, input { font: inherit; color: inherit }
 /* coming up: an events listing, like the Beeck Center site's updates */
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow) }
 .upcoming { display: grid; gap: 14px; margin-bottom: 12px }
+.up-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px }
+.seg { display: inline-flex; border: 1px solid var(--line, #c9d2e0); border-radius: 4px; overflow: hidden }
+.seg button { font: 500 13px/1 var(--ui, inherit); padding: 8px 12px; min-height: 36px; border: 0; background: transparent; color: inherit; cursor: pointer }
+.seg button[aria-pressed="true"] { background: #0b2a5b; color: #fff }
+.cal { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border-top: 1px solid var(--line, #c9d2e0); border-left: 1px solid var(--line, #c9d2e0); margin-top: 12px }
+.cal .dh { font: 600 12px/1 var(--ui, inherit); padding: 8px 6px; border-right: 1px solid var(--line, #c9d2e0); border-bottom: 1px solid var(--line, #c9d2e0); background: #f3f5f9 }
+.cal .dc { min-height: 112px; padding: 6px; border-right: 1px solid var(--line, #c9d2e0); border-bottom: 1px solid var(--line, #c9d2e0); display: flex; flex-direction: column; gap: 4px }
+.cal .dc.past { background: #f7f8fa; color: #6b7588 }
+.cal .dc.today { box-shadow: inset 0 3px 0 #0b2a5b }
+.cal .dn { font: 600 13px/1 var(--ui, inherit) }
+.cal .ev { text-align: left; font: 400 12px/1.3 var(--ui, inherit); padding: 4px 5px; border: 1px solid #d8deea; border-radius: 3px; background: #fff; color: inherit; cursor: pointer }
+.cal .ev b { display: block; font-weight: 600 }
+.cal .ev small { color: #4a5568 }
+.cal .mo { font: 400 12px/1.2 var(--ui, inherit); color: #4a5568 }
+@media (max-width: 700px) { .cal { grid-template-columns: minmax(0, 1fr) } .cal .dh { display: none } .cal .dc.empty { display: none } .cal .dc { min-height: 0 } }
 .up-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px }
 .up-head h2 { font: 400 34px/1.1 var(--statement); margin: 0; letter-spacing: -.01em }
 .textlink { border: 0; background: none; padding: 0; color: var(--accent); font: 700 15px var(--ui); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px }
@@ -1183,7 +1198,8 @@ body { padding-bottom: 0 !important }
 <div class="wrap home">
   <section class="upnext" aria-labelledby="h-up-t">
     <div class="up-top"><h2 id="h-up-t">Coming up in the next three weeks</h2>
-      <label class="toggle"><input type="checkbox" id="up-all"> Include passing mentions</label></div>
+      <span class="up-ctl"><span class="seg" role="group" aria-label="Show as"><button type="button" data-upview="list" aria-pressed="true">List</button><button type="button" data-upview="cal" aria-pressed="false">Calendar</button></span>
+      <label class="toggle"><input type="checkbox" id="up-all"> Include passing mentions</label></span></div>
     <p class="hint" id="h-up-note"></p>
     <div id="h-up"></div>
   </section>
@@ -2794,6 +2810,7 @@ function renderUpcoming() {
   $("h-up-note").textContent = list.length
     ? `${list.length} dated ${list.length === 1 ? "record" : "records"}, soonest first.${hidden && !all ? ` ${hidden} passing ${hidden === 1 ? "mention is" : "mentions are"} hidden.` : ""} Many governments post agendas only a few days ahead, so check back often.`
     : "Nothing on the calendar in the next three weeks yet. Agendas usually appear a few days to a week before a meeting.";
+  if (state.upView === "cal") { $("h-up").innerHTML = calendarHtml(list); return }
   let day = "";
   $("h-up").innerHTML = list.slice(0, lim).map(e => {
     const i = e.i, head = e.d !== day ? `<h3 class="up-day">${esc(fmtDay(e.d))}</h3>` : ""; day = e.d;
@@ -2805,6 +2822,24 @@ function renderUpcoming() {
         <h3>${esc(shortTitle(i))}</h3>${why ? `<p>${esc(String(why).slice(0, 220))}</p>` : ""}</span>
       <span class="lv"><b>${esc(REL[relOf(i)])}</b>${esc((i.topics || []).slice(0, 2).join(", "))}</span></button>`;
   }).join("") + (list.length > lim ? `<div class="more-row"><button class="btn" type="button" data-up-more>Show ${Math.min(25, list.length - lim)} more</button><span>Showing ${lim} of ${list.length}</span></div>` : "");
+}
+
+// three weeks as a calendar grid, Monday first, starting this week
+function calendarHtml(list) {
+  const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const now = new Date(), today = iso(now), start = new Date(now.getFullYear(), now.getMonth(), now.getDate() - ((now.getDay() + 6) % 7));
+  const byDay = {};
+  list.forEach(e => (byDay[e.d] = byDay[e.d] || []).push(e));
+  const heads = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map(d => `<div class="dh">${d}</div>`).join("");
+  let cells = "";
+  for (let k = 0; k < 28; k++) {
+    const d = new Date(start.getFullYear(), start.getMonth(), start.getDate() + k), key = iso(d), evs = byDay[key] || [];
+    const label = d.getDate() === 1 || k === 0 ? d.toLocaleDateString("en-US", { month: "short", day: "numeric" }) : String(d.getDate());
+    cells += `<div class="dc${key < today ? " past" : ""}${key === today ? " today" : ""}${evs.length ? "" : " empty"}"><span class="dn">${esc(label)}</span>
+      ${evs.slice(0, 3).map(e => `<button class="ev" type="button" data-goto="${esc(e.i.id)}"><b>${esc(e.i.jurisdiction || placeName(e.i.place))}</b>${esc(e.label || "")}<br><small>${esc(REL[relOf(e.i)])}</small></button>`).join("")}
+      ${evs.length > 3 ? `<span class="mo">and ${evs.length - 3} more</span>` : ""}</div>`;
+  }
+  return `<div class="cal" role="grid" aria-label="Next three weeks">${heads}${cells}</div>`;
 }
 
 // ---------- video links and remarks ----------
@@ -3134,6 +3169,8 @@ document.addEventListener("click", e => {
   if (gv) { state.page = "places"; state.gov = gv.dataset.gov || null; state.profLimit = 40; render(); if (window.scrollTo) window.scrollTo(0, 0); return }
   if (e.target.closest("[data-pl-more]")) { state.plLimit = (state.plLimit || 50) + 50; return renderPlaces() }
   if (e.target.closest("[data-prof-more]")) { state.profLimit = (state.profLimit || 40) + 40; return renderPlaces() }
+  const uv = e.target.closest("[data-upview]");
+  if (uv) { state.upView = uv.dataset.upview; document.querySelectorAll("[data-upview]").forEach(b => b.setAttribute("aria-pressed", b === uv)); return renderUpcoming() }
   if (e.target.closest("[data-up-more]")) { state.upLimit = (state.upLimit || 25) + 25; return renderUpcoming() }
   const sv = e.target.closest("[data-saved]");
   if (sv) { const x = savedTeam.concat(savedLocal).find(y => y.id === sv.dataset.saved); if (x) { applyFilters(x.filters); state.view = "docket"; render() } return }

@@ -176,8 +176,9 @@ def primegov(tenant, start, end, row):
                     page = get(agenda_url).text
                     blocks = re.split(r'<div[^>]*class="[^"]*meeting-item[^"]*"[^>]*data-itemid', page)[1:]
                     items = [{"title": text_of(b)[:400]} for b in blocks if text_of(b)]
-                    if not items:
-                        items = [{"title": text_of(page)[:4000]}]
+                    if not items:                 # no HTML agenda: read the compiled PDF
+                        pdf = get("%s/Public/CompiledDocument?meetingTemplateId=%s&compileOutputType=1" % (base, doc.get("templateId")))
+                        items = [{"title": t} for t in document_lines(pdf)]
                 except requests.HTTPError:
                     pass
         out.append({"uid": m.get("id"), "date": d, "time": m.get("time"), "body": m.get("title"), "url": base + "/public/portal",
@@ -221,7 +222,7 @@ def granicus(tenant, start, end, row):
         items = []
         if link:
             try:
-                items = [{"title": t} for t in agenda_lines(get(link).text)]
+                items = [{"title": t} for t in document_lines(get(link))]
             except requests.HTTPError:
                 pass
         clip = re.search(r"clip_id=(\d+)", link or "")
@@ -230,6 +231,50 @@ def granicus(tenant, start, end, row):
                     "video_url": "https://%s.granicus.com/MediaPlayer.php?view_id=%s&clip_id=%s" % (client, view or "1", clip.group(1)) if clip else None,
                     "items": items})
     return out
+
+
+MAX_PDF_BYTES = 15_000_000
+MAX_PDF_PAGES = 40
+
+
+def is_pdf(r):
+    return "pdf" in r.headers.get("content-type", "").lower() or r.content[:5] == b"%PDF-"
+
+
+def pdf_lines(data):
+    """Agenda items from a PDF agenda. Items usually start with a number or letter ("4.", "B)", "7.2"),
+    so the text is cut there; long runs without numbering fall back to lines."""
+    try:
+        import io
+        from pypdf import PdfReader
+    except ImportError:                       # pypdf is optional; without it we keep the meeting title only
+        return []
+    if not data or len(data) > MAX_PDF_BYTES:
+        return []
+    try:
+        reader = PdfReader(io.BytesIO(data))
+        text = "\n".join((p.extract_text() or "") for p in reader.pages[:MAX_PDF_PAGES])
+    except Exception:  # noqa: BLE001  damaged or scanned PDFs: nothing to read
+        return []
+    text = re.sub(r"[ \t]+", " ", text)
+    parts = re.split(r"\n\s*(?=(?:[0-9]{1,2}(?:\.[0-9]{1,2})*[.)]|[A-Z][.)]|[IVX]{1,4}\.)\s)", text)
+    out = []
+    for part in parts:
+        part = re.sub(r"\s*\n\s*", " ", part).strip()
+        if len(part) > 600:                   # unnumbered stretch: keep its lines
+            out += [x.strip() for x in part.split(". ") if 12 <= len(x.strip()) <= 600]
+        elif len(part) >= 12:
+            out.append(part)
+    return [x[:400] for x in out][:400]
+
+
+def document_lines(r):
+    """Agenda items from a fetched agenda, PDF or HTML."""
+    if is_pdf(r):
+        return pdf_lines(r.content)
+    if "html" in r.headers.get("content-type", "").lower():
+        return agenda_lines(r.text)
+    return []
 
 
 def agenda_lines(page):
@@ -257,9 +302,8 @@ def agendacenter(tenant, start, end, row):
             items = []
             try:
                 r = get(base + path + "?html=true")
-                # clean HTML only when the agenda was built in CivicPlus; otherwise this is the PDF
-                if "html" in r.headers.get("content-type", ""):
-                    items = [{"title": t} for t in agenda_lines(r.text)]
+                # clean HTML when the agenda was built in CivicPlus; otherwise the same address gives the PDF
+                items = [{"title": t} for t in document_lines(r)]
             except requests.HTTPError:
                 pass
             if not items:

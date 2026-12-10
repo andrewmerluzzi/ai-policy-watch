@@ -57,7 +57,7 @@ can be retired.)
 
 ## Run locally
     python3 -m venv .venv && source .venv/bin/activate
-    pip install requests anthropic openpyxl pytest
+    pip install requests anthropic openpyxl pytest pypdf
     python db.py import tracker.json     # first time only: builds data/tracker.sqlite
     python pg_tracker.py --days 365
     python agendas.py --max-minutes 20   # upcoming agendas
