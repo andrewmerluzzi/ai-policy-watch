@@ -54,8 +54,15 @@ LEVEL = {"county": "County", "municipality": "City", "township": "City", "school
 _last = {}
 
 
+def s3_path(url):
+    """S3 bucket names with underscores fail certificate checks as hostnames; use the path form instead."""
+    m = re.match(r"https?://([^./]+_[^./]*)\.s3\.amazonaws\.com/(.*)", url)
+    return "https://s3.amazonaws.com/%s/%s" % m.groups() if m else url
+
+
 def get(url, method="GET", **kw):
     """A polite request: a pause per host, retries on rate limits and server errors."""
+    url = s3_path(url)
     host = urlsplit(url).netloc
     wait = PAUSE - (time.monotonic() - _last.get(host, 0))
     if wait > 0:
@@ -64,7 +71,12 @@ def get(url, method="GET", **kw):
     kw.setdefault("headers", {})["User-Agent"] = UA
     for attempt in range(3):
         try:
-            r = requests.request(method, url, **kw)
+            r = requests.request(method, url, allow_redirects=False, **kw)
+            hops = 0
+            while r.is_redirect and hops < 6:        # follow redirects ourselves to fix S3 addresses on the way
+                nxt = s3_path(requests.compat.urljoin(r.url, r.headers["Location"]))
+                r = requests.get(nxt, allow_redirects=False, timeout=kw["timeout"], headers=kw["headers"])
+                hops += 1
         except (requests.ConnectionError, requests.Timeout):
             if attempt == 2:
                 raise
