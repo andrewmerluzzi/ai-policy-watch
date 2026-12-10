@@ -56,7 +56,7 @@ EVA_QUERY = "shortdesc:(%s) OR longdesc:(%s) OR commcode:(208* OR 209* OR 920*)"
 AWARDED = ("Awarded", "Intent Posted")
 # Long descriptions are full of boilerplate ("submit online", "electronic bids"), so a record is kept on its
 # title: it passes the keyword net, or it plainly buys software or IT services.
-TECH_TITLE = re.compile(r"software|\bsaas\b|cloud|platform|\bapplication\b|information technology|\bIT\b (services|support)|"
+TECH_TITLE = re.compile(r"software|\bsaas\b|cloud|platform|software application|information technology|\bIT\b (services|support)|"
                         r"system (implementation|replacement|modernization)|data (processing|management|services)|"
                         r"\bgis\b|\bcrm\b|\berp\b|cyber|network|wireless|telecommunication|licens(e|ing) (renewal|management)",
                         re.I)
@@ -249,6 +249,8 @@ def main():
         GOVS[g["id"]] = g
     find = governments.matcher(["MD", "VA"])
     data, st = store.load(args.out), store.read_state()
+    # drop earlier records that the current rules would not keep
+    data["items"] = [i for i in data["items"] if i.get("source") not in ("Virginia eVA", "Bonfire") or in_scope(i.get("title"))]
     failed = []
     for key, (label, fn) in SOURCES.items():
         if args.only and key != args.only:

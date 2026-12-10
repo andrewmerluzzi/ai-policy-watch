@@ -297,6 +297,9 @@ READERS = {"legistar": legistar, "civicclerk": civicclerk, "primegov": primegov,
 
 # ---------- turning meetings into records ----------
 def build(meeting, row, gov):
+    words = " ".join(filter(None, [meeting.get("title"), meeting.get("body")] + [it["title"] for it in (meeting.get("items") or [])[:2]]))
+    if re.search(r"\b(cancel(l)?ed|postponed)\b", words, re.I):
+        return None
     hits = [it for it in meeting.get("items") or [] if is_relevant(it["title"])]
     if not hits and meeting.get("text") and is_relevant(meeting["text"]):
         hits = [{"title": meeting["text"][:400]}]
@@ -334,6 +337,8 @@ def run(args):
         rows = [r for r in rows if r["platform"] == args.platform]
     govs = {g["id"]: g for g in governments.load()}
     data, st = store.load(args.out), store.read_state()
+    data["items"] = [i for i in data["items"] if not (str(i.get("source", "")).startswith("Agenda portal")
+                     and re.search(r"\b(cancel(l)?ed|postponed)\b", i.get("title") or "", re.I))]
     start = (date.today() - timedelta(days=BEHIND)).isoformat()
     end = (date.today() + timedelta(days=AHEAD)).isoformat()
     # carry on where the last run stopped, so every portal gets its turn
