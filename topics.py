@@ -14,6 +14,7 @@ local government. Three things live here:
 Every source imports from here, so adding a term or a topic is one edit.
 """
 
+import functools
 import re
 
 # ---------- relevance scale ----------
@@ -161,8 +162,42 @@ def _rx(p):
     return r
 
 
+# Boilerplate that mentions our words without being about our subjects: meeting logistics such as an AI
+# notetaker or captioning, and standard notices about watching online or asking for accommodations.
+# Removed before matching. Claude's instructions in classify.py say the same, for what this misses.
+AI_TOOL = re.compile(r"\b(?:ai|artificial intelligence)[- ](?:notetak\w*|note[- ]tak\w*|transcri\w*|caption\w*|generated)|"
+                     r"\b(?:otter\.ai|fireflies\.ai|read\.ai|copilot notes)\b|with the (?:help|assistance) of (?:an? )?(?:ai|artificial intelligence)\b", re.I)
+LOGISTICS = re.compile(r"\b(?:will be|was|were|is|are|being|been) used\b|\bused to (?:take|record|draft|prepare|assist)|\bthis meeting\b|"
+                       r"\bminutes\b|\bmeeting notes\b|\bto assist\b|\bprepared\b", re.I)
+NOTICE = re.compile(r"\b(?:watch|view|stream)\w*\b.{0,80}\b(?:online|live|website|youtube|facebook)\b|\breasonable accommodations?\b", re.I)
+
+
+@functools.lru_cache(maxsize=8192)
+def _strip(text):
+    return strip_boilerplate_uncached(text)
+
+
+def strip_boilerplate(text):
+    return _strip(text or "")
+
+
+def strip_boilerplate_uncached(text):
+    """Drop sentences that are meeting logistics (an AI notetaker used for this meeting, minutes drafted with
+    AI help) or standard notices (how to watch online, how to ask for accommodations). A sentence that also
+    names a decision, like a contract or policy, is kept."""
+    out = []
+    for sent in re.split(r"(?<=[.;!?])\s+|\n+", text or ""):
+        if NOTICE.search(sent) and not re.search(r"\b(?:rfp|contract|policy|ordinance|resolution|redesign|procure)", sent, re.I):
+            continue
+        if AI_TOOL.search(sent) and LOGISTICS.search(sent) and not re.search(r"\bpolicy|guideline|ordinance|contract|procure", sent, re.I):
+            continue
+        out.append(sent)
+    return " ".join(out)
+
+
 def hits(text, patterns):
-    return [p for p in patterns if _rx(p).search(text or "")]
+    text = strip_boilerplate(text)
+    return [p for p in patterns if _rx(p).search(text)]
 
 
 def is_relevant(text):

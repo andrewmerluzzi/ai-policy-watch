@@ -156,3 +156,14 @@ def test_coverage_counts_meeting_sources_only():
 def test_matcher(state, name, gid):
     import governments
     assert governments.matcher(["MD", "VA"])(state, name) == gid
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("An AI notetaker will be used to take notes for this meeting.", False),
+    ("Footnote: AI-generated summary was used to assist with meeting notes", False),
+    ("Watch the meeting live online at our website.", False),
+    ("Minutes prepared with the assistance of AI. Approve contract for new permitting software", True),
+    ("Briefing on the county's AI notetaker policy for staff", True),
+])
+def test_boilerplate_ignored(text, expected):
+    assert topics.is_relevant(text) is expected

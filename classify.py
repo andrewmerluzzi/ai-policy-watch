@@ -84,6 +84,16 @@ Fields:
 - engagement: "public_hearing" if the record schedules or is a public hearing, "comment_period" if it invites
   written comment, "briefing" if it is a briefing or work session open to the public, otherwise "none".
 
+These are Off topic (level 1, in_scope false) even though our words appear in them:
+- meeting logistics: an AI notetaker, transcription or captioning tool used for the meeting, or minutes or
+  summaries drafted with AI help ("An AI notetaker will be used to take notes for this meeting");
+- standard notices: how to watch online or join remotely, how to submit comments online, how to request
+  accommodations, website addresses in a letterhead or footer;
+- "AI" or "IT" as someone's initials or part of another word or name, and Wi-Fi at a venue;
+- routine renewals and equipment (radios, vehicles, printers, phones) with no decision about technology in them;
+- a technology office or staff member named only in a roll call, a signature or a list of departments.
+A record that mentions one of these and also has a real in-scope item is judged on that item.
+
 The record follows."""
 
 
@@ -185,6 +195,7 @@ def main():
     ap.add_argument("--out", default=store.OUT, help="where to export the dashboard file")
     ap.add_argument("--canary", action="store_true")
     ap.add_argument("--all", action="store_true", help="reclassify items that already have a result")
+    ap.add_argument("--max-minutes", type=float, help="stop and save after this long; the next run continues")
     args = ap.parse_args()
 
     store.load_env()                            # ANTHROPIC_API_KEY may be in .env
@@ -203,11 +214,18 @@ def main():
         data["items"] = kept + items[upto:]
         store.save(data, args.out)
 
-    stopped = False
+    stopped = timed_out = False
+    started = time.time()
     for n, item in enumerate(items):
         if item.get("source", "").endswith("(manual entry)") or (item.get("ai") and not args.all):
             kept.append(item)
             continue
+        if args.max_minutes and time.time() - started > args.max_minutes * 60:
+            print("Stopped after %s minutes: %d of %d checked and saved; the next run continues."
+                  % (args.max_minutes, done, todo), file=sys.stderr)
+            save(n)
+            stopped = timed_out = True
+            break
         try:
             item, msg = classify(client, item)
         except (Throttled, anthropic.AuthenticationError, anthropic.PermissionDeniedError) as e:
@@ -237,7 +255,7 @@ def main():
           file=sys.stderr)
     if calls > 1 and cache_reads == 0:
         print("note: no cache reads. The fixed prompt may be below the minimum cacheable length.", file=sys.stderr)
-    return 2 if stopped else 0
+    return 2 if stopped and not timed_out else 0
 
 
 if __name__ == "__main__":

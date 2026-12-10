@@ -81,7 +81,7 @@ jobs:
         id: classify
         if: ${{ env.ANTHROPIC_API_KEY != '' }}
         continue-on-error: true
-        run: python classify.py --canary && python classify.py
+        run: python classify.py --canary && python classify.py --max-minutes 25
 
       - name: Commit
         run: |

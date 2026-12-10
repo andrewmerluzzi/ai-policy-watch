@@ -464,11 +464,15 @@ def probe(platform, slug, g):
         if platform == "primegov":
             r = requests.get("https://%s.primegov.com/api/v2/PublicPortal/ListUpcomingMeetings" % slug, timeout=20, headers={"User-Agent": UA})
             return slug if r.ok and r.text.strip().startswith("[") else None
+        if platform == "escribe":
+            r = requests.post("https://pub-%s.escribemeetings.com/MeetingsCalendarView.aspx/GetCalendarMeetings" % slug, timeout=20,
+                              json={"calendarStartDate": "2026-01-01", "calendarEndDate": "2027-12-31"}, headers={"User-Agent": UA})
+            return slug if r.ok and r.json().get("d") else None
         if platform == "boarddocs":
             r = requests.get("https://go.boarddocs.com/%s/%s/Board.nsf/Public" % (g["state"].lower(), slug), timeout=20, headers={"User-Agent": UA})
             return "%s/%s" % (g["state"].lower(), slug) if r.ok and "committeeid" in r.text else None
-        if platform == "agendacenter" and g.get("website"):
-            site = "{0.scheme}://{0.netloc}".format(urlsplit(g["website"]))
+        if platform == "agendacenter" and (g.get("website") or g.get("dotgov")):
+            site = "{0.scheme}://{0.netloc}".format(urlsplit(g["website"])) if g.get("website") else "https://www." + g["dotgov"].lower()
             r = requests.get(site + "/AgendaCenter", timeout=20, headers={"User-Agent": UA}, allow_redirects=True)
             return site if r.ok and "AgendaCenter" in r.url and "agenda" in r.text.lower() else None
     except (requests.RequestException, ValueError):
@@ -484,7 +488,10 @@ def discover(args):
         govs = govs[:args.limit]
     found = []
     for g in govs:
-        plats = ["boarddocs"] if g["kind"] == "school district" else ["agendacenter", "legistar", "civicclerk", "primegov"]
+        if g["kind"] == "school district" and not args.schools:
+            continue                         # school boards are out of scope for now
+        # Legistar is left out while its API refuses cloud servers; add it back here when that changes
+        plats = ["boarddocs"] if g["kind"] == "school district" else ["agendacenter", "civicclerk", "primegov", "escribe"]
         for plat in plats:
             cands = [None] if plat == "agendacenter" else slugs(g)
             hit = None
@@ -496,7 +503,7 @@ def discover(args):
             if hit:
                 url = hit if plat == "agendacenter" else {
                     "legistar": "https://%s.legistar.com", "civicclerk": "https://%s.portal.civicclerk.com",
-                    "primegov": "https://%s.primegov.com/public/portal", "boarddocs": "https://go.boarddocs.com/%s/Board.nsf/Public"}[plat] % hit
+                    "primegov": "https://%s.primegov.com/public/portal", "escribe": "https://pub-%s.escribemeetings.com", "boarddocs": "https://go.boarddocs.com/%s/Board.nsf/Public"}[plat] % hit
                 # a portal on the government's own website is certain; a guessed name needs a person to check it
                 found.append({"id": g["id"], "state": g["state"], "name": g["name"], "platform": plat, "tenant": hit, "url": url,
                               "enabled": "yes" if plat == "agendacenter" else "check", "note": "found by discover %s" % date.today()})
@@ -521,6 +528,7 @@ def main():
     ap.add_argument("--platform", choices=list(READERS))
     ap.add_argument("--max-minutes", type=int)
     ap.add_argument("--limit", type=int, help="discover: only the N largest governments")
+    ap.add_argument("--schools", action="store_true", help="discover: include school boards (BoardDocs)")
     ap.add_argument("--out", default=store.OUT)
     args = ap.parse_args()
     if args.cmd == "discover":

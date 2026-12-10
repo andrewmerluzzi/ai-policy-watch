@@ -1,0 +1,15 @@
+name: Legistar probe (temporary)
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"
+          for u in "https://webapi.legistar.com/v1/princegeorgescountymd/events?\$top=1" \
+                   "https://princegeorgescountymd.legistar.com/Calendar.aspx" \
+                   "https://princegeorgescountymd.legistar.com/Feed.ashx?M=Calendar&ID=0&GUID=0&Mode=All" \
+                   "https://alexandria.legistar.com/Calendar.aspx" \
+                   "https://richmondva.legistar.com/View.ashx?M=IC&ID=0&GUID=0"; do
+            echo "$(curl -s -o /dev/null -w '%{http_code} %{size_download}' -A "$UA" "$u") $u"
+          done
