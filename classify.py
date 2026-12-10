@@ -120,9 +120,10 @@ def record_text(item):
 def params_for(item, ttl=None):
     return {
         "model": MODEL,
-        "max_tokens": 800,
+        "max_tokens": 4000,              # room for Haiku's thinking plus the answer; 800 cut answers off
         "messages": [{"role": "user", "content": cached_content(FIXED, record_text(item), ttl)}],
-        "output_config": {"format": {"type": "json_schema", "schema": SCHEMA}},
+        # low effort: a sorting task needs little thinking; faster, cheaper, and keeps answers from being cut off
+        "output_config": {"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
     }
 
 

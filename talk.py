@@ -170,10 +170,10 @@ def client_or_none():
 
 def ask(client, text):
     msg = client.messages.create(
-        model=MODEL, max_tokens=3000,
+        model=MODEL, max_tokens=8000,
         messages=[{"role": "user", "content": [{"type": "text", "text": FIXED, "cache_control": {"type": "ephemeral"}},
                                                {"type": "text", "text": text}]}],
-        output_config={"format": {"type": "json_schema", "schema": SCHEMA}},
+        output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
     )
     body = next((b.text for b in msg.content if b.type == "text"), "{}")
     return json.loads(body).get("remarks", [])
