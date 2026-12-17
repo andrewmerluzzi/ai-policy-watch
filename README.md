@@ -82,9 +82,9 @@ Open the dashboard, click Load tracker.json, then on the Sources tab click
 
 ## Repository settings
 Settings > Actions > General > Workflow permissions: Read and write.
-No secrets are set today, so the scheduled runs read only the sources that need no key (Legistar,
-Montgomery County, agenda portals, procurement). Hamlet, Open States and Claude's check run only once
-their keys are added.
+Since December 10, 2026, ANTHROPIC_API_KEY, HAMLET_API_KEY and OPENSTATES_API_KEY are set, so the
+scheduled runs read every source, check new records with Claude and analyze transcripts. The SMTP secrets
+are not set, so the digest email does not go out.
 Secrets (all optional): ANTHROPIC_API_KEY, OPENSTATES_API_KEY, HAMLET_API_KEY,
 SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, DIGEST_FROM, DIGEST_TO.
 
