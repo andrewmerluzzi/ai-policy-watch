@@ -66,6 +66,16 @@ accessibility; broadband and digital equity; and data centers, including their e
 routine equipment purchases with no technology decision in them, plain CCTV or speed cameras with no analytics,
 and procedural items that only name a technology office.
 
+Data is in scope when the record is about how a government collects, cleans, combines, shares, protects, governs
+or uses data about residents or services, or builds its capacity to do so: data sharing agreements, integrated or
+linked data systems, data quality and standards, benefits and eligibility data, evaluating programs with data,
+open data and privacy. Example in scope: "We have data on the number of families that could need food assistance
+this year, and we are trying to clean it up and make it comparable with previous years." Data is out of scope when
+a record only cites a statistic, waits on a vendor's report, or reports a routine operational count (traffic,
+speeding, water use, crime totals), unless the discussion is about governing, sharing or protecting that data or
+using it to change a program. Example out of scope: "We are waiting for data from the vendor that runs the speed
+cameras to tell us how many people are speeding."
+
 Fields:
 - in_scope: true if the record itself deals with an in-scope subject.
 - involves_ai: true if artificial intelligence or automated decisions are part of it.

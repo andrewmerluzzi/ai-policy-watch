@@ -167,3 +167,22 @@ def test_matcher(state, name, gid):
 ])
 def test_boilerplate_ignored(text, expected):
     assert topics.is_relevant(text) is expected
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("We are waiting for some of the data from our vendor who runs the speed traffic cameras to tell us how many "
+     "people are speeding.", False),
+    ("We have data on the total number of families that could need food assistance this year, and we are trying "
+     "to figure out how to clean up that data and make it comparable with previous years.", True),
+    ("The data shows ridership is up 4 percent.", False),
+    ("Approve a contract amendment for water meter data collection equipment.", False),
+    ("Staff recommend a data sharing agreement with the school district on chronic absenteeism.", True),
+    ("Briefing on the CitiStat performance management program.", True),
+])
+def test_data_needs_practice_and_people(text, expected):
+    assert topics.is_relevant(text) is expected
+
+
+def test_data_sentence_tags_data_governance():
+    text = "The county will link enrollment data across programs so residents apply once."
+    assert "Data governance" in topics.tag_topics(text)

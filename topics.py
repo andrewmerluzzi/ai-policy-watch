@@ -45,9 +45,13 @@ TECH = {
         r"algorithm", r"computer vision", r"predictive analytics", r"deepfake", r"synthetic media",
     ],
     "Data governance": [
-        r"data governance", r"data sharing", r"data[- ]sharing agreement", r"chief data officer", r"data strategy",
-        r"data standards?", r"data inventory", r"data management", r"data warehouse", r"data quality",
-        r"data[- ]driven", r"data analytics", r"records management",
+        r"data governance", r"data[- ]sharing", r"data use agreement", r"chief data officer", r"data strateg",
+        r"data standards?\b", r"data inventory", r"data catalog", r"data dictionary", r"data management",
+        r"data warehouse", r"data quality", r"data[- ]driven decision", r"data analytics", r"records management",
+        r"integrated data", r"longitudinal data", r"administrative data", r"record linkage", r"data matching",
+        r"interoperab", r"master data", r"data literacy", r"data capacity", r"data equity", r"disaggregated data",
+        r"data moderni[sz]", r"evidence[- ]based (policy|decision)", r"performance management",
+        r"(?-i:\b[A-Z][a-z]+Stat\b)",
     ],
     "Open data": [
         r"open data", r"open government", r"data portal", r"transparency portal", r"public dashboard",
@@ -125,9 +129,14 @@ STRONG = [
     r"generative", r"chatbot", r"large language model", r"(?-i:\bLLMs?\b)", r"ChatGPT", r"(?-i:Copilot)",
     r"facial recognition", r"biometric", r"predictive (policing|analytics)", r"deepfake", r"synthetic media",
     r"computer vision",
-    # data
-    r"data governance", r"open data", r"chief data officer", r"data[- ]sharing agreement", r"data strategy",
-    r"data portal", r"data privacy", r"personally identifiable", r"data breach",
+    # data: only phrases about data practice. A plain "data" goes through data_sentence() below.
+    r"data governance", r"open data", r"chief data officer", r"data[- ]sharing", r"data use agreement",
+    r"data strateg", r"data standards?\b", r"data quality", r"data inventory", r"data catalog", r"data dictionary",
+    r"integrated data", r"longitudinal data", r"administrative data", r"record linkage", r"data matching",
+    r"interoperab", r"master data", r"data literacy", r"data capacity", r"data equity", r"disaggregated data",
+    r"data moderni[sz]", r"evidence[- ]based (policy|decision)", r"performance management",
+    r"(?-i:\b[A-Z][a-z]+Stat\b)", r"data[- ]driven decision", r"data portal", r"data privacy",
+    r"data protection", r"personally identifiable", r"data breach",
     # digital services and technology
     r"digital services?", r"digital transformation", r"customer relationship management",
     r"website (redesign|modernization|replacement)", r"enterprise resource planning", r"(?-i:\bERP\b)",
@@ -146,7 +155,7 @@ STRONG = [
 WEAK = [
     r"surveillance", r"automated", r"camera", r"privacy", r"personal (data|information)", r"cyber",
     r"information technology", r"software", r"digital", r"technology", r"online", r"website",
-    r"\bdata\b", r"analytics", r"dashboard", r"portal", r"platform", r"modernization", r"innovation",
+    r"analytics", r"dashboard", r"portal", r"platform", r"modernization", r"innovation",
     r"accessibility", r"internet", r"fiber", r"contract", r"procure", r"license agreement", r"subscription",
 ]
 # Spoken words are long and loose: transcripts use only these.
@@ -200,9 +209,34 @@ def hits(text, patterns):
     return [p for p in patterns if _rx(p).search(text)]
 
 
+# A plain "data" counts only when one sentence also says something is being done with it (cleaned, shared,
+# linked, protected...) and names the people or services it is about (families, benefits, enrollment...).
+# "We have data on families who may need food assistance and need to clean it up" counts;
+# "we are waiting on the speed camera vendor's data" does not.
+DATA_WORD = re.compile(r"\bdata\b", re.I)
+DATA_NOT = re.compile(r"\bdata cent(?:er|re)s?\b|\bdata (?:points?|shows?|showed|suggests?|indicates?)\b", re.I)
+DATA_PRACTICE = re.compile(
+    r"\b(?:clean\w*|standardi[sz]\w*|comparab\w*|integrat\w*|link\w*|match\w*|shar\w*|govern\w*|quality|"
+    r"warehouse\w*|systems?|infrastructure|dashboards?|analy[sz]\w*|privacy|protect\w*|secur\w*|collect\w*|"
+    r"track\w*|measur\w*|outcomes?|evaluat\w*|duplicat\w*|accura\w*|consolidat\w*|migrat\w*|reporting requirements?)\b", re.I)
+DATA_PEOPLE = re.compile(
+    r"\b(?:famil\w*|residents?|clients?|households?|individuals?|participants?|applicants?|recipients?|students?|"
+    r"patients?|tenants?|people|constituents?|benefits?|eligib\w*|enrol\w*|caseloads?|(?-i:SNAP|WIC|TANF)|medicaid|"
+    r"unemployment|child ?care|housing|homeless\w*|food|assistance|services?|programs?|equity)\b", re.I)
+
+
+def data_sentence(text):
+    """True if one sentence uses "data" about working with data on people or services."""
+    for sent in re.split(r"(?<=[.;!?])\s+|\n+", strip_boilerplate(text)):
+        sent = DATA_NOT.sub(" ", sent)
+        if DATA_WORD.search(sent) and DATA_PRACTICE.search(sent) and DATA_PEOPLE.search(sent):
+            return True
+    return False
+
+
 def is_relevant(text):
-    """The keyword net: one strong term, or two different weak terms."""
-    if hits(text, STRONG):
+    """The keyword net: one strong term, a data sentence, or two different weak terms."""
+    if hits(text, STRONG) or data_sentence(text):
         return True
     return len(hits(text, WEAK)) >= 2
 
@@ -211,6 +245,8 @@ def tag_topics(text):
     """Every topic whose keywords appear. Technology topics come first; a record
     with no technology topic gets the closest one the net matched."""
     tech = [t for t, pats in TECH.items() if hits(text, pats)]
+    if "Data governance" not in tech and data_sentence(text):
+        tech.append("Data governance")
     areas = [t for t, pats in AREAS.items() if hits(text, pats)]
     if not tech:
         tech = ["Government use of AI"] if hits(text, STRONG[:17]) else ["Digital service delivery"]
