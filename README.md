@@ -33,7 +33,7 @@ can be retired.)
   the video. Needs `ANTHROPIC_API_KEY` and Hamlet transcripts.
 - `video.py`: links to a moment in a meeting video.
 - `places.py`: the Legistar places and the two states, and the naming shared by all sources.
-- `pg_tracker.py`: county and city councils from the open Legistar API. For each AI-related bill it builds a
+- `pg_tracker.py`: county and city councils from the open Legistar API. For each in-scope bill it builds a
   timeline of actions with roll-call votes, the meetings where it is on the agenda, and sponsor and
   committee cards. Meetings not tied to a bill become their own items.
 - `moco_source.py`: Montgomery County council bills and resolutions from the county's own system

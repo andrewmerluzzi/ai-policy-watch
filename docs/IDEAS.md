@@ -15,13 +15,13 @@ move it into an issue and delete it here.
    This is the "what they are not discussing" question.
 4. **Diffusion and timing studies.** Do neighbors copy each other? Do state laws change local behavior? Does a
    news event like a chatbot failure cause a spike in local discussion?
-5. **A recurring local AI policy index,** published quarterly with maps. Useful for press, funders and the
+5. **A recurring local index of AI, data and digital services policy,** published quarterly with maps. Useful for press, funders and the
    Beeck Center's visibility.
 6. **Incident log.** Track local cases where an AI or automated system went wrong, and what governments said
    afterward.
 7. **Ask the corpus, with citations.** For example: "What have Virginia counties said about AI in hiring?" For
    staff, students and partners. The SQLite full-text index (`db.py search`) is the first piece of this.
-8. **Briefings for state legislators:** "Here is what localities in your district are doing on AI and data."
+8. **Briefings for state legislators:** "Here is what localities in your district are doing on AI, data and digital services."
 9. **Partner feeds** for groups like NACo, NLC, the state municipal leagues and NASCIO. A shared service that
    extends the Center's reach.
 10. **Showing the Center's impact.** Log outreach, then watch whether a jurisdiction later adopts a policy or

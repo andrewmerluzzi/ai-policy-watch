@@ -1173,7 +1173,7 @@ body { padding-bottom: 0 !important }
     </nav>
     <div class="hero home-hero" id="hero">
       <div class="intro">
-        <h1>Where AI and data policy is being made.</h1>
+        <h1>Where policy on AI, data and digital services is being made.</h1>
         <p class="lede" id="brief"></p>
         <form class="h-search" id="h-search" role="search">
           <label class="sr" for="h-q">Search records</label>
@@ -1209,7 +1209,7 @@ body { padding-bottom: 0 !important }
   </div>
   <section class="big" aria-labelledby="h-big-t">
     <h2 id="h-big-t" class="big-h">The bigger picture</h2>
-    <p class="big-sub">How AI policy activity has changed over time, and where state and local governments focus.</p>
+    <p class="big-sub">How activity on AI, data and digital services has changed over time, and where state and local governments focus.</p>
     <div class="split">
       <section aria-labelledby="h-finds-t"><h2 id="h-finds-t">What stands out</h2><div id="h-finds" class="finds-list"></div></section>
       <section class="chart" id="c-years"></section>
@@ -1252,7 +1252,7 @@ body { padding-bottom: 0 !important }
     <section class="chart" id="c-places"></section>
     <section class="chart" id="c-coverage"></section>
   </div>
-  <p class="foot">Records are items that matched keywords in Open States, Legistar or Hamlet (Source: Hamlet, myhamlet.com). The sources reach back different lengths of time and cover different places, so these figures describe what the tracker holds. They do not measure how much each government discusses AI.</p>
+  <p class="foot">Records are items that matched keywords in Open States, Legistar or Hamlet (Source: Hamlet, myhamlet.com). The sources reach back different lengths of time and cover different places, so these figures describe what the tracker holds. They do not measure how much each government discusses these topics.</p>
   <div id="tip" role="status" hidden></div>
 </div>
 </main>
@@ -1337,7 +1337,7 @@ body { padding-bottom: 0 !important }
       </section>
 
       <section class="card sheet" id="view-people" role="tabpanel" aria-labelledby="tab-people" hidden>
-        <div class="sheet-head"><span>The legislators and officials behind the most AI activity. Use it to find who to brief before a hearing or a vote.</span></div>
+        <div class="sheet-head"><span>The legislators and officials behind the most bills on AI, data and digital services. Use it to find who to brief before a hearing or a vote.</span></div>
         <div class="f-grid p-filters">
           <div class="f"><label class="f-lab" for="p-q">Find a person</label><input id="p-q" type="search" placeholder="Name or place" autocomplete="off"></div>
           <div class="f"><span class="f-lab">Role</span><select id="p-role" aria-label="Role"><option value="lead">Bill sponsors</option><option value="any">Sponsors and co-sponsors</option></select></div>
@@ -1354,7 +1354,7 @@ body { padding-bottom: 0 !important }
         <p class="hint" style="margin:0;padding:0 16px 14px"><button class="textlink" type="button" id="loadbtn">Load a tracker.json file</button><input type="file" id="file" accept="application/json,.json" hidden></p>
       </section>
 
-      <p class="foot">Built at the Beeck Center for Social Impact + Innovation, Georgetown University. Prototype. County items come from the open Legistar API and state bills from Open States, screened by keyword rules (Claude screening runs once an Anthropic API key is set). Executive orders and school board policies are entered by hand. Items marked Example are made up to show how hearings, timelines and the review queue look. Team status, owners, notes and Claude checks are shared with everyone who can edit this page.</p>
+      <p class="foot">Built at the Beeck Center for Social Impact + Innovation, Georgetown University. Prototype. County items come from the open Legistar API and state bills from Open States, screened by keyword rules and then checked by Claude. Executive orders and school board policies are entered by hand. Items marked Example are made up to show how hearings, timelines and the review queue look. Team status, owners, notes and Claude checks are shared with everyone who can edit this page.</p>
     </div>
   </div>
 </div>
@@ -1365,7 +1365,7 @@ body { padding-bottom: 0 !important }
     <div class="sf-top">
       <div class="sf-about">
         <div class="sf-logos"><img class="sf-beeck" alt="Beeck Center for Social Impact + Innovation"><span class="sf-vr" aria-hidden="true"></span><img class="sf-gu" alt="Georgetown University"></div>
-        <p>AI Policy Watch follows state bills, council actions and public meetings on AI, so we know where and when to weigh in.</p>
+        <p>AI Policy Watch follows state bills, council actions and public meetings on AI, data and digital services, so we know where and when to weigh in.</p>
       </div>
       <nav class="sf-cols" aria-label="Footer">
         <div><h2>The tracker</h2><ul>
@@ -1829,7 +1829,6 @@ function groupOf(i) {
 }
 // the place is shown as a label above the title, so drop it from the title itself
 const shortTitle = i => i.jurisdiction && String(i.title || "").startsWith(i.jurisdiction + ": ") ? i.title.slice(i.jurisdiction.length + 2) : i.title;
-const AI_TERMS = /artificial intelligence|\bA\.?I\.?\b|machine learning|algorithm\w*|automated decision\w*|generative|chatbot\w*|facial recognition|biometric\w*|large language model\w*|deepfake\w*|synthetic media|data cent(?:er|re)s?/i;
 // everything in scope (a short form of STRONG in topics.py), for highlighting what matched
 const SCOPE_TERMS = /artificial intelligence|\bA\.?I\b|machine learning|algorithm\w*|automated decision\w*|generative|chatbot\w*|facial recognition|biometric\w*|large language model\w*|ChatGPT|Copilot|deepfake\w*|synthetic media|data cent(?:er|re)s?|hyperscale|data governance|open data|chief data officer|data[- ]sharing|data strategy|data portal|data privacy|data breach|digital services?|digital transformation|customer relationship management|website (?:redesign|modernization|replacement)|enterprise resource planning|\bERP\b|software as a service|\bSaaS\b|permitting (?:software|system)|human[- ]centered design|chief (?:information|technology|innovation) officer|cyber ?security|cyber ?attack|ransomware|\bWCAG\b|(?:web|digital) accessibility|broadband|digital (?:equity|divide|inclusion|literacy)|license plate reader|\bA?LPR\b|surveillance technology|ShotSpotter|Flock Safety|real[- ]time crime cent\w*/i;
 function hamletCredit(i) {
@@ -1980,12 +1979,12 @@ function renderHome() {
   const bills = newest(all.filter(i => levelOf(i) === "State")).map(i => [i, billStage(i)]).filter(x => x[1]);
   const perState = ["Maryland", "Virginia"].flatMap(st => bills.filter(x => stateName(x[0]) === st)
     .sort((a, b) => (b[1] === "Pending") - (a[1] === "Pending")
-      || MATCHES[0][1].test(b[0].title || "") - MATCHES[0][1].test(a[0].title || "")).slice(0, 3));     // then bills whose title names AI
+      || SCOPE_TERMS.test(b[0].title || "") - SCOPE_TERMS.test(a[0].title || "")).slice(0, 3));     // then bills whose title names a key term
   $("h-bills").innerHTML = perState.map(([i, stage]) => card(i, `<span class="stagetag ${stage.toLowerCase()}">${stage}</span>`, i.status ? `<p class="status">${esc(i.status)}</p>` : "")).join("")
     || `<p class="foot">No pending or enacted state bills found.</p>`;
   // 3. formal agenda items first; remarks from transcripts only fill any space left
   const marked = newest(all.filter(i => levelOf(i) !== "State" && isMeeting(i) && foundHtml(i).includes("<mark>")));
-  const onAgenda = i => (i.agenda_ai || []).some(a => AI_TERMS.test(a.title || ""));
+  const onAgenda = i => (i.agenda_ai || []).some(a => SCOPE_TERMS.test(a.title || ""));
   const dc = i => (i.check || {}).verdict === "datacenter";
   const picks = [...marked.filter(i => !dc(i) && onAgenda(i)), ...marked.filter(i => !dc(i) && !onAgenda(i)), ...marked.filter(dc).slice(0, 2)].slice(0, 6);
   $("h-meet").innerHTML = picks.map(i => card(i, onAgenda(i) ? "" : `<span class="stagetag">Remark</span>`, foundHtml(i))).join("")
@@ -1994,11 +1993,12 @@ function renderHome() {
   drawTopics(all);
   renderFinds(all);
 
-  $("h-note").textContent = "A place with no records may simply have little AI discussion, and places marked not covered have no source yet. Records matched by keyword may not be about AI until they are reviewed.";
+  $("h-note").textContent = "A place with no records may simply have little discussion of AI, data or digital services, and places marked not covered have no source yet. A record matched by keyword may turn out to be off topic once it is reviewed.";
 }
 // ---------- statistics ----------
 const SERIES = [["Maryland", "md"], ["Virginia", "va"]];
 const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
+const lc = t => t.charAt(0).toLowerCase() + t.slice(1);   // keeps AI in capitals
 function renderFinds(all) {
   const bills = all.filter(i => levelOf(i) === "State"), local = all.filter(i => levelOf(i) !== "State");
   const yearOf = i => (String(i.number || "").match(/\((\d{4})/) || [])[1];
@@ -2007,12 +2007,12 @@ function renderFinds(all) {
   const enacted = bills.filter(i => outcomeOf(i) === "Enacted").length;
   const top = TOPIC_ORDER.map(t => [t, local.filter(i => (i.topics || []).includes(t)).length]).sort((a, b) => b[1] - a[1])[0];
   const placesAll = new Set(local.map(i => i.place || i.jurisdiction));
-  const placesAI = new Set(local.filter(i => (i.agenda_ai || []).some(a => AI_TERMS.test(a.title || ""))).map(i => i.place || i.jurisdiction));
+  const placesAI = new Set(local.filter(i => (i.agenda_ai || []).some(a => SCOPE_TERMS.test(a.title || ""))).map(i => i.place || i.jurisdiction));
   const rows = [
-    last && [byYear(last), `AI bills in the ${last} session${base ? `, up from ${base} in ${last - 3}` : ""}.`],
+    last && [byYear(last), `state bills in the ${last} session${base ? `, up from ${base} in ${last - 3}` : ""}.`],
     [enacted, "State bills have become law. Most others died in committee or have no final action yet."],
-    top && local.length && [pct(top[1], local.length) + "%", `of local records touch ${top[0].toLowerCase()}, the leading local topic.`],
-    placesAll.size && [placesAI.size, `of ${placesAll.size} local places put AI on a formal agenda. Elsewhere it came up only in discussion.`],
+    top && local.length && [pct(top[1], local.length) + "%", `of local records touch ${lc(top[0])}, the leading local topic.`],
+    placesAll.size && [placesAI.size, `of ${placesAll.size} local places put AI, data or digital services on a formal agenda. Elsewhere these came up only in discussion.`],
   ].filter(Boolean);
   $("h-finds").innerHTML = rows.map(([n, t]) => `<div class="fd"><b>${esc(String(n))}</b><span>${esc(t)}</span></div>`).join("");
 }
@@ -2023,8 +2023,9 @@ function outcomeOf(i) {
   if (c.has("withdrawal") || /withdrawn/i.test(t)) return "Withdrawn";
   return "Not enacted, or still pending";
 }
-const MATCHES = [["Names AI", /artificial intelligence|\bA\.?I\.?\b|machine learning|generative|chatbot|large language model/i],
-  ["Another AI technology", /algorithm|automated decision|facial recognition|biometric|deepfake|synthetic media|predictive (policing|analytics)/i],
+const MATCHES = [["AI and automated decisions", /artificial intelligence|\bA\.?I\.?\b|machine learning|generative|chatbot|large language model|algorithm|automated decision|facial recognition|biometric|deepfake|synthetic media|predictive (policing|analytics)|license plate reader|surveillance technology|ShotSpotter|Flock Safety|real[- ]time crime cent/i],
+  ["Data", /\bdata\b(?!\s*cent(er|re))|privacy|personally identifiable|interoperab|record linkage|evidence[- ]based|performance management/i],
+  ["Digital services and technology", /digital|online (portal|services?|permit|application)|website|\b311\b|customer relationship management|enterprise resource planning|\bERP\b|software|\bSaaS\b|permitting (software|system)|human[- ]centered design|chief (information|technology|innovation) officer|information technology|cyber|ransomware|\bWCAG\b|accessibility|broadband/i],
   ["Data centers only", /data cent(er|re)/i]];
 const matchOf = i => { const t = [i.title, i.summary, i.full_text, ...(i.agenda_ai || []).map(a => a.title), ...(i.moments || []).map(m => m.text)].join(" ");
   return (MATCHES.find(m => m[1].test(t)) || ["No key term in the saved text"])[0] };
@@ -2063,7 +2064,7 @@ function renderStats() {
   const totals = byYear.map(([y, v]) => [y, v.reduce((x, n) => x + n, 0)]), tmax = Math.max(1, ...totals.map(r => r[1]));
   const who = state.statsState || "all states", colour = series.length === 1 ? series[0][1] : "one";
   const thisYear = today.slice(0, 4), future = totals.some(([y]) => y > thisYear);
-  card("c-years", "State AI bills by session", "",
+  card("c-years", "State bills by session", "",
     totals.length ? `<div class="cols">${totals.map(([y, n]) =>
       `<div class="col"><div class="stack"><div class="cbar" tabindex="0" data-tip="${esc(who)}, ${y} session: ${n} bills${y > thisYear ? ", prefiled so far" : ""}"><span>${n || ""}</span><i class="${colour}${y > thisYear ? " pre" : ""}" style="height:${(n / tmax * 100).toFixed(2)}%"></i></div></div><em>${y}${y > thisYear ? "*" : ""}</em></div>`).join("")}</div>`
       + (future ? `<p class="cnote">* Bills prefiled so far. The session has not started.</p>` : "")
@@ -2112,9 +2113,9 @@ function renderStats() {
   const peak = byYear.map(([y, v]) => [y, v.reduce((a, b) => a + b, 0)]).sort((a, b) => b[1] - a[1])[0];
   if (peak) finds.push(`The ${peak[0]} session has the most matched state bills (${peak[1]}).`);
   const topOf = k => [...topics].sort((a, b) => b[1][k] - a[1][k])[0];
-  if (bills.length && local.length) finds.push(`The leading topic is ${topOf(0)[0].toLowerCase()} for state bills (${pct(topOf(0)[1][0], bills.length)}%) and ${topOf(1)[0].toLowerCase()} for local records (${pct(topOf(1)[1][1], local.length)}%).`);
-  const dc = mc[1][1][2];
-  if (local.length) finds.push(`${pct(dc, local.length)}% of local records match data centers and no other key term. These may be land use items with no AI question.`);
+  if (bills.length && local.length) finds.push(`The leading topic is ${lc(topOf(0)[0])} for state bills (${pct(topOf(0)[1][0], bills.length)}%) and ${lc(topOf(1)[0])} for local records (${pct(topOf(1)[1][1], local.length)}%).`);
+  const dc = mc[1][1][names.indexOf("Data centers only")];
+  if (local.length) finds.push(`${pct(dc, local.length)}% of local records match data centers and no other key term. These may be land use items with nothing on AI, data or digital services.`);
   const gap = [...cov].sort((a, b) => a[2] / a[3] - b[2] / b[3])[0];
   if (gap) {   // several regions can tie, so name all of them
     const low = cov.filter(c => c[2] / c[3] === gap[2] / gap[3]).map(c => `${c[1].includes(c[0]) ? c[1] : c[1] + " " + c[0]} (${c[2]} of ${c[3]} places)`);
@@ -2460,7 +2461,7 @@ function renderCalendar() {
     if (e.kind === "action") return [i.number, e.label].filter(Boolean).join(": ");
     const ag = (i.agenda_ai || [])[0], n = (i.moments || []).length;
     if (ag) return "Agenda: " + ag.title;
-    if (n) return `AI came up in ${n === 1 ? "one passage" : n + " passages"} of the transcript.`;
+    if (n) return `Came up in ${n === 1 ? "one passage" : n + " passages"} of the transcript.`;
     return i.body || "";
   };
   let side;
@@ -2609,7 +2610,7 @@ function draftHtml(i) {
   return `<div class="draft">
     <span class="eyebrow">Draft a comment with Claude</span>
     <div class="draft-row">
-      <input id="angle-${id}" type="text" placeholder="Our angle, e.g. support with a public inventory of AI tools" value="${esc(d.angle || "")}">
+      <input id="angle-${id}" type="text" placeholder="Our angle, e.g. support, and ask that residents can see how it works" value="${esc(d.angle || "")}">
       <button class="btn sm primary" type="button" data-act="draft-run" data-id="${id}" ${d.busy ? "disabled" : ""}>${d.busy ? "Writing" : (d.text ? "Write again" : "Write draft")}</button>
       ${d.busy ? `<button class="btn sm" type="button" data-act="draft-stop">Stop</button>` : ""}
     </div>
@@ -2638,7 +2639,7 @@ function draftPrompt(i, angle) {
 
 Rules: plain, direct language. Full sentences, no bullet points, no em dashes, and never use the construction "not X, but Y". Do not invent facts, statistics, studies or quotes; where evidence would help, write [CITE: what to find] as a placeholder. Open with who we are in one sentence, state our position, give two or three concrete recommendations the body could act on, and close by offering to brief staff. Address it to the body by name. Output only the comment text.
 
-Our angle: ${angle || "constructive, supportive of responsible AI use with transparency, human oversight and public accountability"}
+Our angle: ${angle || "constructive, supportive of responsible use of technology and data, with transparency, human oversight and public accountability"}
 
 The item:
 ${facts}`;
@@ -2697,7 +2698,7 @@ function renderPeople() {
   const latest = r => r.bills.slice().sort((a, b) => (b.latest_action_date || b.date || "").localeCompare(a.latest_action_date || a.date || ""))[0];
   const num = i => String(i.number || "").replace(/\s*\(.*\)$/, "");
   $("people").innerHTML = rows.length ? `<div class="tscroll"><table class="ptable">
-    <thead><tr><th scope="col">Name</th><th scope="col">Legislature</th><th scope="col" class="n">${role === "lead" ? "AI bills led" : "AI bills"}</th><th scope="col" class="n">Became law</th><th scope="col" class="lt">Latest bill</th></tr></thead>
+    <thead><tr><th scope="col">Name</th><th scope="col">Legislature</th><th scope="col" class="n">${role === "lead" ? "Bills led" : "Bills"}</th><th scope="col" class="n">Became law</th><th scope="col" class="lt">Latest bill</th></tr></thead>
     <tbody>${shown.map(r => { const l = latest(r); return `<tr>
       <th scope="row"><button type="button" class="plink" data-person="${esc(r.name)}">${esc(r.name)}</button></th>
       <td>${esc(r.where)}</td><td class="n"><b>${r.bills.length}</b></td><td class="n">${r.law}</td>
@@ -2743,7 +2744,7 @@ function renderSources() {
     </div>
     <div class="tscroll"><table class="stable"><thead><tr><th scope="col">Covers</th><th scope="col">Source</th><th scope="col" class="n">Records</th><th scope="col">Last update</th><th scope="col">Status</th></tr></thead>
     <tbody>${rows.map(r => `<tr><th scope="row">${esc(r.covers)}</th><td>${esc(r.kind)}</td><td class="n">${r.n}</td><td>${esc(when(r.s.last_success || (r.st.cls === "warn" ? r.s.last_attempt : null)))}</td><td class="st-w ${r.st.cls}">${esc(r.st.t)}</td></tr>`).join("")}
-      <tr><th scope="row">AI check</th><td>Claude</td><td class="n">${nChecked}</td><td>${nChecked ? "In the team's data" : "Never"}</td><td class="st-w">${nChecked ? "Run on " + nChecked + " records" : "Not run yet"}</td></tr></tbody></table></div>
+      <tr><th scope="row">Claude check</th><td>Claude</td><td class="n">${nChecked}</td><td>${nChecked ? "In the team's data" : "Never"}</td><td class="st-w">${nChecked ? "Run on " + nChecked + " records" : "Not run yet"}</td></tr></tbody></table></div>
     <p class="s-note">The records column counts what the tracker kept. Meeting agendas and transcripts: Source: Hamlet (myhamlet.com). State bills: Open States, public domain. Council records: each place's Legistar API, and Montgomery County's own legislation system.</p>
     <a class="s-dq" href="#c-match" data-dq>See data quality: how each record was matched</a>
     ${coverageTable()}${leadTimeTable()}`;
@@ -2967,7 +2968,7 @@ function renderPlaces() {
 }
 function aiPolicy(g, items) {
   if (g.ai_policy && g.ai_policy.status) return g.ai_policy;
-  const pol = items.filter(i => /policy|executive order|resolution|ordinance/i.test(i.type || "") && /\b(AI|A\.I\.|artificial intelligence|generative)\b/.test(i.title || "")
+  const pol = items.filter(i => /policy|executive order|resolution|ordinance/i.test(i.type || "") && /\b(AI|A\.I\.|artificial intelligence|generative|open data|data governance|data[- ]sharing|data privacy|privacy|digital services?|digital accessibility|web accessibility|cyber ?security|technology use)\b/i.test(i.title || "")
     && /adopt|enact|in effect|approved|passed|signed/i.test(i.status || "")).sort((a, b) => (b.date || "").localeCompare(a.date || ""))[0];
   return pol ? { status: "adopted", item_id: pol.id, title: pol.title, date: pol.date } : { status: "none found" };
 }
@@ -2990,7 +2991,7 @@ function renderProfile(id) {
       ${fact("Website", g.website ? `<a href="${esc(g.website)}" target="_blank" rel="noopener">${esc(g.website.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))}</a>` : "", "")}
     </dl>
     <div class="cols">
-      <section><h2>AI policy</h2>${pol.status === "adopted" || pol.status === "yes"
+      <section><h2>Policy on AI, data or digital services</h2>${pol.status === "adopted" || pol.status === "yes"
         ? `<p>Adopted${pol.date ? " " + esc(fmt(pol.date)) : ""}: ${pol.item_id ? `<button class="linkbtn" type="button" data-goto="${esc(pol.item_id)}">${esc(pol.title || "the policy")}</button>` : pol.url ? `<a href="${esc(pol.url)}" target="_blank" rel="noopener">${esc(pol.title || "the policy")}</a>` : esc(pol.title || "")}</p>`
         : `<p>None found in the records we hold.${(g.sources || []).length ? "" : " No source reaches this government yet, so this says little."}</p>`}
         ${pol.note ? `<p class="hint">${esc(pol.note)}</p>` : ""}</section>

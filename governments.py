@@ -355,7 +355,8 @@ def load(states=None):
 
 def attach(data):
     """The governments list for the export: the master list, the sources that
-    reach each government, and its AI policy if a record shows one."""
+    reach each government, and an adopted policy on AI, data or digital
+    services if a record shows one."""
     govs = load()
     if not govs:
         return []
@@ -372,7 +373,7 @@ def attach(data):
         if g is None or g.get("ai_policy"):
             continue
         if re.search(r"policy|executive order|resolution|ordinance", it.get("type") or "", re.I) \
-                and re.search(r"\b(AI|A\.I\.|artificial intelligence|generative)\b", it.get("title") or "") \
+                and re.search(r"\b(AI|A\.I\.|artificial intelligence|generative|open data|data governance|data[- ]sharing|data privacy|privacy|digital services?|digital accessibility|web accessibility|cyber ?security|technology use)\b", it.get("title") or "", re.I) \
                 and re.search(r"adopt|enact|in effect|approved|passed|signed", it.get("status") or "", re.I):
             g["ai_policy"] = {"status": "adopted", "item_id": it["id"], "title": it.get("title"), "date": it.get("date")}
     return govs
