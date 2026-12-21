@@ -1,27 +1,27 @@
 {
   "cursors": {
-    "legistar:pg": "2026-12-20",
-    "legistar:md-annapolis-city": "2026-12-20",
-    "legistar:md-baltimore-city": "2026-12-20",
-    "legistar:md-rockville-city": "2026-12-20",
-    "legistar:va-albemarle-county": "2026-12-20",
-    "legistar:va-alexandria-city": "2026-12-20",
-    "legistar:va-hampton-city": "2026-12-20",
-    "legistar:va-harrisonburg-city": "2026-12-20",
-    "legistar:va-norfolk-city": "2026-12-20",
-    "legistar:va-richmond-city": "2026-12-20",
-    "legistar:va-vienna-city": "2026-12-20",
+    "legistar:pg": "2026-12-21",
+    "legistar:md-annapolis-city": "2026-12-21",
+    "legistar:md-baltimore-city": "2026-12-21",
+    "legistar:md-rockville-city": "2026-12-21",
+    "legistar:va-albemarle-county": "2026-12-21",
+    "legistar:va-alexandria-city": "2026-12-21",
+    "legistar:va-hampton-city": "2026-12-21",
+    "legistar:va-harrisonburg-city": "2026-12-21",
+    "legistar:va-norfolk-city": "2026-12-21",
+    "legistar:va-richmond-city": "2026-12-21",
+    "legistar:va-vienna-city": "2026-12-21",
     "hamlet:mdva": "2026-12-20T01:35:08.821Z",
-    "openstates:md": "2026-12-20",
-    "openstates:va": "2026-12-20",
+    "openstates:md": "2026-12-21",
+    "openstates:va": "2026-12-21",
     "mocolims": {
       "bill": 2941,
       "resolution": 12999
     },
-    "agendas:position": 0,
+    "agendas:position": 116,
     "procurement:eva": "2026-12-20",
-    "procurement:bonfire": "2026-12-20",
-    "procurement:usaspending": "2026-12-20"
+    "procurement:bonfire": "2026-12-21",
+    "procurement:usaspending": "2026-12-21"
   },
   "hamlet_floor": "2016-11-27"
 }
